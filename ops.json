@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "uuid": "92c2d1cc-d41b-3467-9a9a-15256e42060c",
+    "name": "Mastonmo",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "6e3e25ba-1535-402e-bc8e-77b83c926ced",
+    "name": "Mastonmo",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]
