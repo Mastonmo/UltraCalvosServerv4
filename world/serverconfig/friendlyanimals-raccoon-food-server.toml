@@ -1,0 +1,17 @@
+
+[raccoonFoodOfferings]
+	#Adult raccoons occasionally approach nearby players with one ordinary food item.
+	enabled = true
+	#Minimum loaded-world wait per raccoon, including new raccoons and interrupted deliveries.
+	#Range: 60 ~ 86400
+	cooldownSeconds = 600
+	#Shared recipient cooldown prevents a pack delivering all at once.
+	#Range: 30 ~ 86400
+	playerCooldownSeconds = 120
+	#Chance per 30-second check after the raccoon's cooldown; zero disables attempts.
+	#Range: 0.0 ~ 1.0
+	chance = 0.25
+	#Maximum search and delivery pursuit distance in blocks.
+	#Range: 2 ~ 16
+	range = 8
+

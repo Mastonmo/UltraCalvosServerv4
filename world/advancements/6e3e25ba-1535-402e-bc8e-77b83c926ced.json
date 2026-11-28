@@ -1,0 +1,33 @@
+{
+  "takesapillage:root": {
+    "criteria": {
+      "always": "2026-11-27 13:11:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-11-27 13:11:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:dark_forest": "2026-11-27 13:11:17 +0100"
+    },
+    "done": false
+  },
+  "create:root": {
+    "criteria": {
+      "0": "2026-11-27 22:38:40 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-11-27 22:38:40 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}
