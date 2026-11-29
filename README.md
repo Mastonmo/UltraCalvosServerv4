@@ -40,6 +40,10 @@ git clone https://github.com/Mastonmo/UltraCalvosServerv4
 2. Ejecuta el programa `PULLEAR SERVER.bat`
 3. Si todo ha ido bien, puedes iniciar el servidor
 
+## ¿Cómo puedo apagar el servidor? No puedo hacer stop
+
+Para evitar el uso de la consola, esta ha quedado bloqueada, para poder cerrar el servidor necesitas ejecutar `stop.bat` y este se encarga de cerrar el servidor
+
 ## ¿Cómo actualizar el mundo para subirlo a GitHub? (Quiero cerrar el server)
 
 1. Abre la carpeta del servidor
