@@ -1,0 +1,1013 @@
+---- Minecraft Crash Report ----
+// Who set us up the TNT?
+
+Time: 2026-11-30 13:55:15
+Description: Watching Server
+
+java.lang.Error: ServerHangWatchdog detected that a single server tick took 60.00 seconds (should be max 0.05)
+	at jdk.internal.misc.Unsafe.park(Native Method) ~[?:?] {}
+	at java.util.concurrent.locks.LockSupport.park(LockSupport.java:223) ~[?:?] {re:mixin}
+	at java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1885) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364) ~[?:?] {re:mixin,re:computing_frames}
+	at java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310) ~[?:?] {re:mixin,re:computing_frames}
+	at java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1919) ~[?:?] {re:mixin}
+	at java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2138) ~[?:?] {re:mixin}
+	at net.minecraft.world.level.levelgen.structure.StructureCheck.m_226733_(StructureCheck.java:120) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.faster_structure_location.StructureCheckMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_StructureCheck,pl:mixin:A}
+	at net.minecraft.world.level.levelgen.structure.StructureCheck.m_226729_(StructureCheck.java:84) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.faster_structure_location.StructureCheckMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_StructureCheck,pl:mixin:A}
+	at net.minecraft.world.level.StructureManager.m_220473_(StructureManager.java:165) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:moogs_structures-common.mixins.json:structures.StructureManagerMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_StructureManager,pl:mixin:A}
+	at net.minecraft.world.level.chunk.ChunkGenerator.m_223198_(ChunkGenerator.java:248) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:moogs_structures-common.mixins.json:structures.ChunkGeneratorMixin,pl:mixin:APP:moogs_structures-common.mixins.json:structures.DisableVanillaStructureMixin,pl:mixin:APP:bettermineshafts.mixins.json:DisableVanillaMineshaftsMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_ChunkGenerator,pl:mixin:A}
+	at net.minecraft.world.level.chunk.ChunkGenerator.m_223188_(ChunkGenerator.java:235) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:moogs_structures-common.mixins.json:structures.ChunkGeneratorMixin,pl:mixin:APP:moogs_structures-common.mixins.json:structures.DisableVanillaStructureMixin,pl:mixin:APP:bettermineshafts.mixins.json:DisableVanillaMineshaftsMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_ChunkGenerator,pl:mixin:A}
+	at net.minecraft.world.level.chunk.ChunkGenerator.m_223037_(ChunkGenerator.java:175) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:moogs_structures-common.mixins.json:structures.ChunkGeneratorMixin,pl:mixin:APP:moogs_structures-common.mixins.json:structures.DisableVanillaStructureMixin,pl:mixin:APP:bettermineshafts.mixins.json:DisableVanillaMineshaftsMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_ChunkGenerator,pl:mixin:A}
+	at net.minecraft.server.commands.LocateCommand.m_214471_(LocateCommand.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:moogs_structures-common.mixins.json:structures.LocateCommandMixin,pl:mixin:APP:bettermineshafts.mixins.json:LocateVanillaMineshaftCommandMixin,pl:mixin:APP:mes-common.mixins.json:structures.LocateCommandMixin,pl:mixin:A}
+	at net.minecraft.server.commands.LocateCommand.m_257140_(LocateCommand.java:70) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:moogs_structures-common.mixins.json:structures.LocateCommandMixin,pl:mixin:APP:bettermineshafts.mixins.json:LocateVanillaMineshaftCommandMixin,pl:mixin:APP:mes-common.mixins.json:structures.LocateCommandMixin,pl:mixin:A}
+	at net.minecraft.server.commands.LocateCommand$$Lambda/0x000000009efbe250.run(Unknown Source) ~[?:?] {}
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2376!/:?] {}
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:cupboard.mixins.json:CommandExceptionLoggingMixin,pl:mixin:A}
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:bugfix.forge_vehicle_packets.ServerGamePacketListenerImplMixin,pl:mixin:APP:baguettelib.forge.mixins.json:PacketHandlerMixin,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerAbilitiesPacketMixin,pl:mixin:APP:mixins.artifacts.common.json:item.umbrella.server.ServerGamePacketListenerImplMixin,pl:mixin:APP:supplementaries-common.mixins.json:ServerGamePacketListenerMixin,pl:mixin:APP:securitycraft.mixins.json:passcode.ServerGamePacketListenerImplMixin,pl:mixin:APP:packetfixer.v1_19_4.forge.mixins.json:v1_19_4_forge.ServerGamePacketListenerImplMixin,pl:mixin:APP:expandability-common.mixins.json:swimming.server.ServerGamePacketListenerImplMixin,pl:mixin:APP:quickskin.mixins.json:nickname.ServerGamePacketListenerLeaveMessageMixin,pl:mixin:APP:quickskin.mixins.json:armor.ServerEquipmentFilterMixin,pl:mixin:A}
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:bugfix.forge_vehicle_packets.ServerGamePacketListenerImplMixin,pl:mixin:APP:baguettelib.forge.mixins.json:PacketHandlerMixin,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerAbilitiesPacketMixin,pl:mixin:APP:mixins.artifacts.common.json:item.umbrella.server.ServerGamePacketListenerImplMixin,pl:mixin:APP:supplementaries-common.mixins.json:ServerGamePacketListenerMixin,pl:mixin:APP:securitycraft.mixins.json:passcode.ServerGamePacketListenerImplMixin,pl:mixin:APP:packetfixer.v1_19_4.forge.mixins.json:v1_19_4_forge.ServerGamePacketListenerImplMixin,pl:mixin:APP:expandability-common.mixins.json:swimming.server.ServerGamePacketListenerImplMixin,pl:mixin:APP:quickskin.mixins.json:nickname.ServerGamePacketListenerLeaveMessageMixin,pl:mixin:APP:quickskin.mixins.json:armor.ServerEquipmentFilterMixin,pl:mixin:A}
+	at net.minecraft.server.network.ServerGamePacketListenerImpl$$Lambda/0x000000009f50df08.run(Unknown Source) ~[?:?] {}
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.BlockableEventLoop$$Lambda/0x000000009f4d2e60.get(Unknown Source) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:classloading,re:mixin}
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:computing_frames,re:classloading}
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.mixinextras$bridge$m_18701_$242(MinecraftServer.java) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer$$Lambda/0x000000009f2720b0.call(Unknown Source) ~[?:?] {}
+	at net.minecraft.server.MinecraftServer.wrapOperation$zce000$managedBlock(MinecraftServer.java:1856) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer$$Lambda/0x000000009f0c3b98.run(Unknown Source) ~[?:?] {}
+	at java.lang.Thread.runWith(Thread.java:1487) ~[?:?] {re:mixin}
+	at java.lang.Thread.run(Thread.java:1474) ~[?:?] {re:mixin}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server Watchdog
+Suspected Mods: NONE
+Stacktrace:
+	at jdk.internal.misc.Unsafe.park(Native Method) ~[?:?] {}
+	at java.util.concurrent.locks.LockSupport.park(LockSupport.java:223) ~[?:?] {re:mixin}
+	at java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1885) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364) ~[?:?] {re:mixin,re:computing_frames}
+	at java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310) ~[?:?] {re:mixin,re:computing_frames}
+	at java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1919) ~[?:?] {re:mixin}
+	at java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2138) ~[?:?] {re:mixin}
+	at net.minecraft.world.level.levelgen.structure.StructureCheck.m_226733_(StructureCheck.java:120) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.faster_structure_location.StructureCheckMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_StructureCheck,pl:mixin:A}
+	at net.minecraft.world.level.levelgen.structure.StructureCheck.m_226729_(StructureCheck.java:84) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.faster_structure_location.StructureCheckMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_StructureCheck,pl:mixin:A}
+	at net.minecraft.world.level.StructureManager.m_220473_(StructureManager.java:165) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:moogs_structures-common.mixins.json:structures.StructureManagerMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_StructureManager,pl:mixin:A}
+	at net.minecraft.world.level.chunk.ChunkGenerator.m_223198_(ChunkGenerator.java:248) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:moogs_structures-common.mixins.json:structures.ChunkGeneratorMixin,pl:mixin:APP:moogs_structures-common.mixins.json:structures.DisableVanillaStructureMixin,pl:mixin:APP:bettermineshafts.mixins.json:DisableVanillaMineshaftsMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_ChunkGenerator,pl:mixin:A}
+	at net.minecraft.world.level.chunk.ChunkGenerator.m_223188_(ChunkGenerator.java:235) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:moogs_structures-common.mixins.json:structures.ChunkGeneratorMixin,pl:mixin:APP:moogs_structures-common.mixins.json:structures.DisableVanillaStructureMixin,pl:mixin:APP:bettermineshafts.mixins.json:DisableVanillaMineshaftsMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_ChunkGenerator,pl:mixin:A}
+	at net.minecraft.world.level.chunk.ChunkGenerator.m_223037_(ChunkGenerator.java:175) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:moogs_structures-common.mixins.json:structures.ChunkGeneratorMixin,pl:mixin:APP:moogs_structures-common.mixins.json:structures.DisableVanillaStructureMixin,pl:mixin:APP:bettermineshafts.mixins.json:DisableVanillaMineshaftsMixin,pl:mixin:APP:shipwreckfix.mixins.json:Mixin_ChunkGenerator,pl:mixin:A}
+	at net.minecraft.server.commands.LocateCommand.m_214471_(LocateCommand.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:moogs_structures-common.mixins.json:structures.LocateCommandMixin,pl:mixin:APP:bettermineshafts.mixins.json:LocateVanillaMineshaftCommandMixin,pl:mixin:APP:mes-common.mixins.json:structures.LocateCommandMixin,pl:mixin:A}
+	at net.minecraft.server.commands.LocateCommand.m_257140_(LocateCommand.java:70) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:moogs_structures-common.mixins.json:structures.LocateCommandMixin,pl:mixin:APP:bettermineshafts.mixins.json:LocateVanillaMineshaftCommandMixin,pl:mixin:APP:mes-common.mixins.json:structures.LocateCommandMixin,pl:mixin:A}
+	at net.minecraft.server.commands.LocateCommand$$Lambda/0x000000009efbe250.run(Unknown Source) ~[?:?] {}
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2376!/:?] {}
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:classloading,pl:mixin:APP:cupboard.mixins.json:CommandExceptionLoggingMixin,pl:mixin:A}
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:bugfix.forge_vehicle_packets.ServerGamePacketListenerImplMixin,pl:mixin:APP:baguettelib.forge.mixins.json:PacketHandlerMixin,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerAbilitiesPacketMixin,pl:mixin:APP:mixins.artifacts.common.json:item.umbrella.server.ServerGamePacketListenerImplMixin,pl:mixin:APP:supplementaries-common.mixins.json:ServerGamePacketListenerMixin,pl:mixin:APP:securitycraft.mixins.json:passcode.ServerGamePacketListenerImplMixin,pl:mixin:APP:packetfixer.v1_19_4.forge.mixins.json:v1_19_4_forge.ServerGamePacketListenerImplMixin,pl:mixin:APP:expandability-common.mixins.json:swimming.server.ServerGamePacketListenerImplMixin,pl:mixin:APP:quickskin.mixins.json:nickname.ServerGamePacketListenerLeaveMessageMixin,pl:mixin:APP:quickskin.mixins.json:armor.ServerEquipmentFilterMixin,pl:mixin:A}
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:bugfix.forge_vehicle_packets.ServerGamePacketListenerImplMixin,pl:mixin:APP:baguettelib.forge.mixins.json:PacketHandlerMixin,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerAbilitiesPacketMixin,pl:mixin:APP:mixins.artifacts.common.json:item.umbrella.server.ServerGamePacketListenerImplMixin,pl:mixin:APP:supplementaries-common.mixins.json:ServerGamePacketListenerMixin,pl:mixin:APP:securitycraft.mixins.json:passcode.ServerGamePacketListenerImplMixin,pl:mixin:APP:packetfixer.v1_19_4.forge.mixins.json:v1_19_4_forge.ServerGamePacketListenerImplMixin,pl:mixin:APP:expandability-common.mixins.json:swimming.server.ServerGamePacketListenerImplMixin,pl:mixin:APP:quickskin.mixins.json:nickname.ServerGamePacketListenerLeaveMessageMixin,pl:mixin:APP:quickskin.mixins.json:armor.ServerEquipmentFilterMixin,pl:mixin:A}
+	at net.minecraft.server.network.ServerGamePacketListenerImpl$$Lambda/0x000000009f50df08.run(Unknown Source) ~[?:?] {}
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.BlockableEventLoop$$Lambda/0x000000009f4d2e60.get(Unknown Source) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:classloading,re:mixin}
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,re:computing_frames,re:classloading}
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.mixinextras$bridge$m_18701_$242(MinecraftServer.java) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer$$Lambda/0x000000009f2720b0.call(Unknown Source) ~[?:?] {}
+	at net.minecraft.server.MinecraftServer.wrapOperation$zce000$managedBlock(MinecraftServer.java:1856) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:A}
+	at net.minecraft.server.MinecraftServer$$Lambda/0x000000009f0c3b98.run(Unknown Source) ~[?:?] {}
+-- Thread Dump --
+Details:
+	Threads: "Reference Handler" daemon prio=10 Id=14 RUNNABLE
+	at java.base@25.0.5.0.3/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
+	at java.base@25.0.5.0.3/java.lang.ref.Reference.processPendingReferences(Reference.java:246)
+	at java.base@25.0.5.0.3/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:208)
+
+
+"Finalizer" daemon prio=8 Id=15 WAITING on java.lang.ref.ReferenceQueue$Lock@45ed52ec
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@45ed52ec
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:351)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:137)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:215)
+	at java.base@25.0.5.0.3/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:165)
+
+
+"Signal Dispatcher" daemon prio=9 Id=16 RUNNABLE
+
+
+"Attach Listener" daemon prio=5 Id=17 RUNNABLE
+
+
+"Common-Cleaner" daemon prio=8 Id=24 TIMED_WAITING on java.lang.ref.ReferenceQueue$Lock@4b2aa421
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@4b2aa421
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+	at java.base@25.0.5.0.3/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:146)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"Notification Thread" daemon prio=9 Id=25 RUNNABLE
+
+
+"Thread-0" daemon prio=5 Id=42 TIMED_WAITING
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at TRANSFORMER/modernfix@5.27.92+mc1.20.1/org.embeddedt.modernfix.forge.config.NightConfigWatchThrottler$1$1.iterator(NightConfigWatchThrottler.java:49)
+	at MC-BOOTSTRAP/com.electronwill.nightconfig.core@3.6.4/com.electronwill.nightconfig.core.file.FileWatcher$WatcherThread.run(FileWatcher.java:162)
+
+
+"InnocuousThread-1" daemon prio=5 Id=43 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"InnocuousThread-2" daemon prio=5 Id=44 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@75a9cc24
+
+
+"InnocuousThread-3" daemon prio=5 Id=45 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@4449a60b
+
+
+"InnocuousThread-4" daemon prio=5 Id=46 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@da5d5e1
+
+
+"InnocuousThread-5" daemon prio=5 Id=47 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@7d7d8911
+
+
+"InnocuousThread-6" daemon prio=5 Id=48 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@460eb276
+
+
+"InnocuousThread-7" daemon prio=5 Id=49 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@4ffe3d42
+
+
+"InnocuousThread-8" daemon prio=5 Id=50 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@6cd7f381
+
+
+"InnocuousThread-9" daemon prio=5 Id=51 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@7df3da0b
+
+
+"InnocuousThread-10" daemon prio=5 Id=52 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@4e5d5ac1
+
+
+"InnocuousThread-11" daemon prio=5 Id=53 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@70777a65
+
+
+"InnocuousThread-12" daemon prio=5 Id=54 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@236fd411
+
+
+"InnocuousThread-13" daemon prio=5 Id=55 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp.getQueuedCompletionStatus(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.Iocp$EventHandlerTask.run(Iocp.java:323)
+	at java.base@25.0.5.0.3/sun.nio.ch.AsynchronousChannelGroupImpl$1.run(AsynchronousChannelGroupImpl.java:108)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@402f61f5
+
+
+"JNA Cleaner" daemon prio=5 Id=56 WAITING on java.lang.ref.ReferenceQueue$Lock@4f15399c
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@4f15399c
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:351)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:137)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:215)
+	at MC-BOOTSTRAP/com.sun.jna@5.12.1/com.sun.jna.internal.Cleaner$1.run(Cleaner.java:58)
+
+
+"Timer hack thread" daemon prio=5 Id=57 TIMED_WAITING
+	at java.base@25.0.5.0.3/java.lang.Thread.sleepNanos0(Native Method)
+	at java.base@25.0.5.0.3/java.lang.Thread.sleepNanos(Thread.java:509)
+	at java.base@25.0.5.0.3/java.lang.Thread.sleep(Thread.java:540)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.Util$9.run(Util.java:672)
+
+
+"FileSystemWatchService" daemon prio=5 Id=70 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus0(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus(WindowsNativeDispatcher.java:993)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsWatchService$Poller.run(WindowsWatchService.java:585)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"FileSystemWatchService" daemon prio=5 Id=72 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus0(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus(WindowsNativeDispatcher.java:993)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsWatchService$Poller.run(WindowsWatchService.java:585)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"MezzConfig File Watcher server" daemon prio=5 Id=73 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@a17ae1a
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@a17ae1a
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedBlockingDeque.pollFirst(LinkedBlockingDeque.java:516)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedBlockingDeque.poll(LinkedBlockingDeque.java:684)
+	at java.base@25.0.5.0.3/sun.nio.fs.AbstractWatchService.poll(AbstractWatchService.java:108)
+	at TRANSFORMER/mezz_config@0.6.10/net.mezzdev.config.modshade.net.mezzdev.filewatcher.FileWatcherThread.runIteration(FileWatcherThread.java:271)
+	at TRANSFORMER/mezz_config@0.6.10/net.mezzdev.config.modshade.net.mezzdev.filewatcher.FileWatcherThread.run(FileWatcherThread.java:221)
+
+
+"DFU cleaning thread" daemon prio=1 Id=78 TIMED_WAITING
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at TRANSFORMER/modernfix@5.27.92+mc1.20.1/org.embeddedt.modernfix.dfu.DFUBlaster$CleanerThread.run(DFUBlaster.java:61)
+
+
+"FileSystemWatchService" daemon prio=5 Id=79 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus0(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus(WindowsNativeDispatcher.java:993)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsWatchService$Poller.run(WindowsWatchService.java:585)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"FileSystemWatchService" daemon prio=5 Id=80 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus0(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus(WindowsNativeDispatcher.java:993)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsWatchService$Poller.run(WindowsWatchService.java:585)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"WorldEdit Session Manager" prio=5 Id=85 TIMED_WAITING on java.util.TaskQueue@2542f786
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.util.TaskQueue@2542f786
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.util.TimerThread.mainLoop(Timer.java:569)
+	at java.base@25.0.5.0.3/java.util.TimerThread.run(Timer.java:522)
+
+
+"Yggdrasil Key Fetcher" daemon prio=5 Id=87 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@3bd744a3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@3bd744a3
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.5.0.3/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+	at java.base@25.0.5.0.3/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	...
+
+
+"Java2D Disposer" daemon prio=10 Id=102 WAITING on java.lang.ref.ReferenceQueue$Lock@5d68439c
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@5d68439c
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:351)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:137)
+	at java.base@25.0.5.0.3/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:215)
+	at java.desktop@25.0.5.0.3/sun.java2d.Disposer.run(Disposer.java:133)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"AWT-Shutdown" prio=5 Id=103 WAITING on java.lang.Object@6a385155
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.Object@6a385155
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:351)
+	at java.desktop@25.0.5.0.3/sun.awt.AWTAutoShutdown.run(AWTAutoShutdown.java:289)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"AWT-Windows" daemon prio=6 Id=104 RUNNABLE (in native)
+	at java.desktop@25.0.5.0.3/sun.awt.windows.WToolkit.eventLoop(Native Method)
+	at java.desktop@25.0.5.0.3/sun.awt.windows.WToolkit.run(WToolkit.java:272)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"AWT-EventQueue-0" prio=6 Id=106 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@58746553
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@58746553
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.desktop@25.0.5.0.3/java.awt.EventQueue.getNextEvent(EventQueue.java:552)
+	at java.desktop@25.0.5.0.3/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:190)
+	...
+
+
+"TimerQueue" daemon prio=5 Id=108 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@466c0cbd
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@466c0cbd
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.5.0.3/java.util.concurrent.DelayQueue.take(DelayQueue.java:255)
+	at java.desktop@25.0.5.0.3/javax.swing.TimerQueue.run(TimerQueue.java:158)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@5907d0a2
+
+
+"Thread-6" daemon prio=5 Id=107 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@6e764fdc
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@6e764fdc
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+	at MC-BOOTSTRAP/logging@1.1.1/com.mojang.logging.LogQueues.getNextLogEvent(LogQueues.java:41)
+	...
+
+
+"Server thread" prio=8 Id=101 WAITING on java.util.concurrent.CompletableFuture$Signaller@1553f1bc
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.CompletableFuture$Signaller@1553f1bc
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223)
+	at java.base@25.0.5.0.3/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1885)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.5.0.3/java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1919)
+	at java.base@25.0.5.0.3/java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2138)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.world.level.levelgen.structure.StructureCheck.m_226733_(StructureCheck.java:120)
+	...
+
+
+"DestroyJavaVM" prio=5 Id=112 RUNNABLE
+
+
+"Server console handler" daemon prio=8 Id=113 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/java.io.FileInputStream.readBytes(Native Method)
+	at java.base@25.0.5.0.3/java.io.FileInputStream.read(FileInputStream.java:281)
+	at java.base@25.0.5.0.3/java.lang.System$In.read(System.java:1872)
+	at java.base@25.0.5.0.3/java.io.BufferedInputStream.read1(BufferedInputStream.java:328)
+	at java.base@25.0.5.0.3/java.io.BufferedInputStream.read(BufferedInputStream.java:388)
+	-  locked java.io.BufferedInputStream@72b6a174
+	at java.base@25.0.5.0.3/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:279)
+	at java.base@25.0.5.0.3/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:322)
+	at java.base@25.0.5.0.3/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:186)
+	-  locked java.io.InputStreamReader@5499527b
+	...
+
+
+"D3D Screen Updater" daemon prio=7 Id=114 TIMED_WAITING on java.lang.Object@8cdef9b
+	at java.base@25.0.5.0.3/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.Object@8cdef9b
+	at java.base@25.0.5.0.3/java.lang.Object.wait(Object.java:389)
+	at java.desktop@25.0.5.0.3/sun.java2d.d3d.D3DScreenUpdateManager.run(D3DScreenUpdateManager.java:416)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"Netty Server IO #0" daemon prio=8 Id=115 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.WEPoll.wait(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.WEPollSelectorImpl.doSelect(WEPollSelectorImpl.java:108)
+	at java.base@25.0.5.0.3/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+	-  locked io.netty.channel.nio.SelectedSelectionKeySet@219312f
+	-  locked sun.nio.ch.WEPollSelectorImpl@4f15e839
+	at java.base@25.0.5.0.3/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:147)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.SelectedSelectionKeySetSelector.select(SelectedSelectionKeySetSelector.java:68)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.NioEventLoop.select(NioEventLoop.java:879)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:526)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	...
+
+
+"FileSystemWatchService" daemon prio=8 Id=116 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus0(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus(WindowsNativeDispatcher.java:993)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsWatchService$Poller.run(WindowsWatchService.java:585)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"Thread-8" daemon prio=8 Id=117 TIMED_WAITING
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at MC-BOOTSTRAP/com.electronwill.nightconfig.core@3.6.4/com.electronwill.nightconfig.core.file.FileWatcher$WatcherThread.run(FileWatcher.java:190)
+
+
+"FileSystemWatchService" daemon prio=8 Id=118 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus0(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus(WindowsNativeDispatcher.java:993)
+	at java.base@25.0.5.0.3/sun.nio.fs.WindowsWatchService$Poller.run(WindowsWatchService.java:585)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.5.0.3/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"SecurityCraft Passcode Hashing" daemon prio=8 Id=119 TIMED_WAITING
+	at java.base@25.0.5.0.3/java.lang.Thread.sleepNanos0(Native Method)
+	at java.base@25.0.5.0.3/java.lang.Thread.sleepNanos(Thread.java:509)
+	at java.base@25.0.5.0.3/java.lang.Thread.sleep(Thread.java:540)
+	at TRANSFORMER/securitycraft@1.10.2.1/net.geforcemods.securitycraft.util.PasscodeUtils$HashingThread.run(PasscodeUtils.java:146)
+
+
+"RCON Listener #1" prio=8 Id=125 RUNNABLE
+	at java.base@25.0.5.0.3/sun.nio.ch.Net.poll(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.NioSocketImpl.park(NioSocketImpl.java:190)
+	at java.base@25.0.5.0.3/sun.nio.ch.NioSocketImpl.timedAccept(NioSocketImpl.java:706)
+	at java.base@25.0.5.0.3/sun.nio.ch.NioSocketImpl.accept(NioSocketImpl.java:748)
+	at java.base@25.0.5.0.3/java.net.ServerSocket.implAccept(ServerSocket.java:593)
+	at java.base@25.0.5.0.3/java.net.ServerSocket.platformImplAccept(ServerSocket.java:560)
+	at java.base@25.0.5.0.3/java.net.ServerSocket.implAccept(ServerSocket.java:536)
+	at java.base@25.0.5.0.3/java.net.ServerSocket.implAccept(ServerSocket.java:482)
+	...
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@45e39d19
+
+
+"Server Watchdog" daemon prio=8 Id=126 RUNNABLE
+	at java.management@25.0.5.0.3/sun.management.ThreadImpl.dumpThreads0(Native Method)
+	at java.management@25.0.5.0.3/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:505)
+	at java.management@25.0.5.0.3/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:493)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:41)
+	at java.base@25.0.5.0.3/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.5.0.3/java.lang.Thread.run(Thread.java:1474)
+
+
+"LanServerPinger #1" daemon prio=8 Id=127 TIMED_WAITING
+	at java.base@25.0.5.0.3/java.lang.Thread.sleepNanos0(Native Method)
+	at java.base@25.0.5.0.3/java.lang.Thread.sleepNanos(Thread.java:509)
+	at java.base@25.0.5.0.3/java.lang.Thread.sleep(Thread.java:540)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.client.server.LanServerPinger.run(LanServerPinger.java:48)
+
+
+"SimpleLogin-Worker-0" prio=5 Id=131 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@5bf70554
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@5bf70554
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.5.0.3/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+	at java.base@25.0.5.0.3/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	...
+
+
+"SimpleLogin-Worker-1" prio=5 Id=132 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@5bf70554
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@5bf70554
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.5.0.3/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1161)
+	at java.base@25.0.5.0.3/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	...
+
+
+"Netty Server IO #1" daemon prio=8 Id=133 RUNNABLE (in native)
+	at java.base@25.0.5.0.3/sun.nio.ch.WEPoll.wait(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.WEPollSelectorImpl.doSelect(WEPollSelectorImpl.java:108)
+	at java.base@25.0.5.0.3/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+	-  locked io.netty.channel.nio.SelectedSelectionKeySet@3ca19886
+	-  locked sun.nio.ch.WEPollSelectorImpl@438dbf41
+	at java.base@25.0.5.0.3/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:147)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.SelectedSelectionKeySetSelector.select(SelectedSelectionKeySetSelector.java:68)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.NioEventLoop.select(NioEventLoop.java:879)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:526)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	...
+
+
+"Netty Server IO #2" daemon prio=8 Id=134 RUNNABLE
+	at java.base@25.0.5.0.3/sun.nio.ch.WEPoll.wait(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.WEPollSelectorImpl.doSelect(WEPollSelectorImpl.java:108)
+	at java.base@25.0.5.0.3/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+	-  locked io.netty.channel.nio.SelectedSelectionKeySet@777a4674
+	-  locked sun.nio.ch.WEPollSelectorImpl@4b48cd84
+	at java.base@25.0.5.0.3/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.SelectedSelectionKeySetSelector.select(SelectedSelectionKeySetSelector.java:62)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.NioEventLoop.select(NioEventLoop.java:883)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:526)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	...
+
+
+"QuickSkin-ServerCacheIo-1" daemon prio=8 Id=135 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@2ea816d7
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@2ea816d7
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.5.0.3/java.util.concurrent.ArrayBlockingQueue.take(ArrayBlockingQueue.java:421)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	...
+
+
+"Worker-Main-17" daemon prio=4 Id=136 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-18" daemon prio=4 Id=137 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-19" daemon prio=4 Id=138 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-20" daemon prio=4 Id=139 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-21" daemon prio=4 Id=140 TIMED_WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-22" daemon prio=4 Id=141 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-23" daemon prio=4 Id=142 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-24" daemon prio=4 Id=143 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-25" daemon prio=4 Id=144 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-26" daemon prio=4 Id=145 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-27" daemon prio=4 Id=146 WAITING on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@4d167bf3
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Netty Server IO #3" daemon prio=8 Id=151 RUNNABLE
+	at java.base@25.0.5.0.3/sun.nio.ch.WEPoll.wait(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.WEPollSelectorImpl.doSelect(WEPollSelectorImpl.java:108)
+	at java.base@25.0.5.0.3/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+	-  locked io.netty.channel.nio.SelectedSelectionKeySet@7d43af7f
+	-  locked sun.nio.ch.WEPollSelectorImpl@55cd2676
+	at java.base@25.0.5.0.3/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.SelectedSelectionKeySetSelector.select(SelectedSelectionKeySetSelector.java:62)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.NioEventLoop.select(NioEventLoop.java:883)
+	at MC-BOOTSTRAP/io.netty.transport@4.1.82.Final/io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:526)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	...
+
+
+"QuickSkin-ServerTextureIngress-1" daemon prio=8 Id=152 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@58af1f45
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@58af1f45
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.5.0.3/java.util.concurrent.ArrayBlockingQueue.take(ArrayBlockingQueue.java:421)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	...
+
+
+"QuickSkin-ServerTextureIngress-2" daemon prio=8 Id=153 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@58af1f45
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@58af1f45
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.5.0.3/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.5.0.3/java.util.concurrent.ArrayBlockingQueue.take(ArrayBlockingQueue.java:421)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	...
+
+
+"IO-Worker-35" prio=8 Id=159 RUNNABLE
+	at java.base@25.0.5.0.3/sun.nio.ch.FileDispatcherImpl.force0(Native Method)
+	at java.base@25.0.5.0.3/sun.nio.ch.FileDispatcherImpl.force(FileDispatcherImpl.java:92)
+	at java.base@25.0.5.0.3/sun.nio.ch.FileChannelImpl.implForce(FileChannelImpl.java:620)
+	at java.base@25.0.5.0.3/sun.nio.ch.FileChannelImpl.force(FileChannelImpl.java:635)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.world.level.chunk.storage.RegionFile.close(RegionFile.java:450)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.world.level.chunk.storage.RegionFileStorage.m_63711_(RegionFileStorage.java:38)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.world.level.chunk.storage.RegionFileStorage.m_196956_(RegionFileStorage.java:62)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.world.level.chunk.storage.IOWorker.m_223499_(IOWorker.java:223)
+	...
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@43130bd
+
+
+"IO-Worker-41" prio=8 Id=165 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@365fa429
+	at java.base@25.0.5.0.3/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@365fa429
+	at java.base@25.0.5.0.3/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.5.0.3/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.5.0.3/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.5.0.3/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	...
+
+
+
+Stacktrace:
+	at net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?] {re:classloading}
+	at java.lang.Thread.run(Thread.java:1474) ~[?:?] {re:mixin}
+
+
+-- Performance stats --
+Details:
+	Random tick rate: 3
+	Level stats: ResourceKey[minecraft:dimension / minecraft:overworld]: players: 2, entities: 317,317,190,1250,1250,0,0 [minecraft:falling_block:47,minecraft:skeleton:30,artifacts:mimic:27,minecraft:zombie:19,minecraft:chicken:18], block_entities: 277 [minecraft:campfire:94,minecraft:furnace:42,minecraft:mob_spawner:35,minecraft:blast_furnace:33,minecraft:sculk_sensor:24], block_ticks: 25733, fluid_ticks: 175, chunk_source: Chunks[S] W: 4811 E: 317,317,190,1250,1250,0,0,
+ResourceKey[minecraft:dimension / minecraft:the_end]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0,
+ResourceKey[minecraft:dimension / minecraft:the_nether]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Minecraft Version ID: 1.20.1
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 25.0.5.0.3, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+	Memory: 470112552 bytes (448 MiB) / 3808428032 bytes (3632 MiB) up to 6442450944 bytes (6144 MiB)
+	CPUs: 12
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 5 2600X Six-Core Processor           
+	Identifier: AuthenticAMD Family 23 Model 8 Stepping 2
+	Microarchitecture: Zen+
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 6
+	Number of logical CPUs: 12
+	Graphics card #0 name: Meta Virtual Monitor
+	Graphics card #0 vendor: Meta Inc.
+	Graphics card #0 VRAM (MB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: DriverVersion=11.1.45.729
+	Graphics card #1 name: NVIDIA GeForce GTX 1650
+	Graphics card #1 vendor: NVIDIA (0x10de)
+	Graphics card #1 VRAM (MB): 4095.00
+	Graphics card #1 deviceId: 0x1f82
+	Graphics card #1 versionInfo: DriverVersion=32.0.16.1714
+	Memory slot #0 capacity (MB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 3.20
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MB): 8192.00
+	Memory slot #1 clockSpeed (GHz): 3.20
+	Memory slot #1 type: DDR4
+	Virtual memory max (MB): 29824.99
+	Virtual memory used (MB): 24913.57
+	Swap memory total (MB): 13989.38
+	Swap memory used (MB): 1406.92
+	JVM Flags: 1 total; -Xmx6G
+	Server Running: true
+	Player Count: 2 / 20; [ServerPlayer['Mastonmo'/214, l='ServerLevel[world]', x=6.50, y=81.37, z=-17.50], ServerPlayer['RedVicky03'/241, l='ServerLevel[world]', x=-1534.28, y=238.71, z=13641.15]]
+	Data Packs: vanilla, mod:kuma_api, mod:netherportalfix, mod:geckolib, mod:doggytalents (incompatible), mod:sophisticatedcore (incompatible), mod:duckling (incompatible), mod:modernfix (incompatible), mod:yungsapi, mod:gravestonecurioscompat, mod:bookshelf, mod:sophisticatedbackpacks (incompatible), mod:takesapillage (incompatible), mod:ironshulkerbox, mod:fdbosses (incompatible), mod:balm, mod:createbetterfps, mod:baguettelib, mod:paraglider (incompatible), mod:cloth_config (incompatible), mod:embeddium, mod:farmersdelight, mod:simplecorelib, mod:chunky (incompatible), mod:curios (incompatible), mod:create_repair, mod:camera, mod:worldedit (incompatible), mod:inventoryprofilesnext (incompatible), mod:architectury (incompatible), mod:cupboard (incompatible), mod:refurbished_furniture, mod:itemphysic, mod:moogs_structures, mod:framework, mod:t_and_t (incompatible), mod:bettermineshafts, mod:journeymap_api (incompatible), mod:playerrevive, mod:mezz_config (incompatible), mod:tradingpost, mod:fastload, mod:trashslot, mod:mss, mod:jei, mod:commonnetworking (incompatible), mod:pingwheel (incompatible), mod:reap, mod:waystones, mod:clumps (incompatible), mod:journeymap (incompatible), mod:christmasfestivity, mod:comforts (incompatible), mod:artifacts, mod:glitchcore (incompatible), mod:farsight_view (incompatible), mod:watut, mod:puzzlesaccessapi, mod:forge, mod:ironchest, mod:cofh_core, mod:libipn (incompatible), mod:terrablender, mod:biomesoplenty, mod:moonlight (incompatible), mod:gardens_of_the_dead, mod:mixinsquared (incompatible), mod:shipwreckfix (incompatible), mod:jade (incompatible), mod:fdlib (incompatible), mod:creativecore, mod:spectrelib (incompatible), mod:special_drops, mod:simplelogin (incompatible), mod:kotlinforforge (incompatible), mod:flywheel, mod:ponder (incompatible), mod:create, mod:supplementaries, mod:amendments (incompatible), mod:mes (incompatible), mod:bucketlib, mod:simpleores, mod:pamhc2foodcore (incompatible), mod:culinarycompat, mod:gravestone, mod:nocubes_craftable_md, mod:polymorph (incompatible), mod:friendlyanimals, mod:securitycraft, mod:coroutil (incompatible), mod:appleskin (incompatible), mod:ferritecore (incompatible), mod:puzzleslib, mod:charmofundying (incompatible), mod:packetfixer (incompatible), mod:expandability (incompatible), mod:createaddition (incompatible), mod:xpbook, mod:cristellib (incompatible), Supplementaries Generated Pack, T&T Waystone Patch Pack (incompatible), builtin/culinarycompat_overrides, create:dynamic_data, create_repair:dynamic_data, file/nivelmenu_1.20.1.zip, mod:unknown, mod:quickskin
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	Is Modded: Definitely; Server brand changed to 'forge'
+	Type: Dedicated Server (map_server.txt)
+	ModLauncher: 10.0.9+10.0.9+main.dcd20f30
+	ModLauncher launch target: forgeserver
+	ModLauncher naming: srg
+	ModLauncher services: 
+		mixin-0.8.5.jar mixin PLUGINSERVICE 
+		eventbus-6.2.33.jar eventbus PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar slf4jfixer PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar object_holder_definalize PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar runtime_enum_extender PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar capability_token_subclass PLUGINSERVICE 
+		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-10.0.9.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-10.0.9.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@1.0
+		kotlinforforge@4.11.0
+		lowcodefml@null
+		javafml@null
+	Mod List: 
+		kuma-api-forge-20.1.10+1.20.1.jar                 |KumaAPI                       |kuma_api                      |20.1.10             |DONE      |Manifest: NOSIGNATURE
+		netherportalfix-forge-1.20-13.0.1.jar             |NetherPortalFix               |netherportalfix               |13.0.1              |DONE      |Manifest: NOSIGNATURE
+		geckolib-forge-1.20.1-4.7.1.2.jar                 |GeckoLib 4                    |geckolib                      |4.7.1.2             |DONE      |Manifest: NOSIGNATURE
+		DoggyTalentsNext-1.20.1-1.18.50.jar               |Doggy Talents Next            |doggytalents                  |1.18.50             |DONE      |Manifest: NOSIGNATURE
+		sophisticatedcore-1.20.1-1.2.57.978.jar           |Sophisticated Core            |sophisticatedcore             |1.2.57.978          |DONE      |Manifest: NOSIGNATURE
+		duckling-3.0.0-forge.jar                          |Duckling                      |duckling                      |3.0.0               |DONE      |Manifest: NOSIGNATURE
+		modernfix-forge-5.27.92-mc1.20.1.jar              |ModernFix                     |modernfix                     |5.27.92+mc1.20.1    |DONE      |Manifest: NOSIGNATURE
+		YungsApi-1.20-Forge-4.0.6.jar                     |YUNG's API                    |yungsapi                      |1.20-Forge-4.0.6    |DONE      |Manifest: NOSIGNATURE
+		gravestonecurioscompat-1.20.1-Forge-4.2.1.jar     |Gravestone Curios Compatibilit|gravestonecurioscompat        |4.2.1               |DONE      |Manifest: NOSIGNATURE
+		Bookshelf-Forge-1.20.1-20.2.13.jar                |Bookshelf                     |bookshelf                     |20.2.13             |DONE      |Manifest: eb:c4:b1:67:8b:f9:0c:db:dc:4f:01:b1:8e:61:64:39:4c:10:85:0b:a6:c4:c7:48:f0:fa:95:f2:cb:08:3a:e5
+		sophisticatedbackpacks-1.20.1-3.23.15.1236.jar    |Sophisticated Backpacks       |sophisticatedbackpacks        |3.23.15.1236        |DONE      |Manifest: NOSIGNATURE
+		takesapillage-1.0.3-1.20.1.jar                    |It Takes A Pillage            |takesapillage                 |1.0.3               |DONE      |Manifest: NOSIGNATURE
+		ironshulkerbox-1.20.1-5.3.2.jar                   |Iron Shulker Boxes            |ironshulkerbox                |1.20.1-5.3.2        |DONE      |Manifest: NOSIGNATURE
+		fdbosses-3.2-1.20.1.jar                           |Qliphoth Awakening            |fdbosses                      |3.2                 |DONE      |Manifest: NOSIGNATURE
+		balm-forge-1.20.1-7.3.27-all.jar                  |Balm                          |balm                          |7.3.27              |DONE      |Manifest: NOSIGNATURE
+		createbetterfps-1.20.1-1.1.3.jar                  |CreateBetterFps               |createbetterfps               |1.1.3               |DONE      |Manifest: NOSIGNATURE
+		baguettelib-1.20.1-Forge-2.0.7.jar                |BaguetteLib                   |baguettelib                   |2.0.7               |DONE      |Manifest: NOSIGNATURE
+		Paraglider-forge-20.1.3.jar                       |Paraglider                    |paraglider                    |20.1.3              |DONE      |Manifest: NOSIGNATURE
+		cloth-config-11.1.136-forge.jar                   |Cloth Config v10 API          |cloth_config                  |11.1.136            |DONE      |Manifest: NOSIGNATURE
+		embeddium-0.3.31+mc1.20.1.jar                     |Embeddium                     |embeddium                     |0.3.31+mc1.20.1     |DONE      |Manifest: NOSIGNATURE
+		FarmersDelight-1.20.1-1.3.4.jar                   |Farmer's Delight              |farmersdelight                |1.20.1-1.3.4        |DONE      |Manifest: NOSIGNATURE
+		SimpleCoreLib-1.20.1-6.0.1.2.jar                  |SimpleCoreLib                 |simplecorelib                 |1.20.1-6.0.1.2      |DONE      |Manifest: NOSIGNATURE
+		Chunky-1.3.146.jar                                |Chunky                        |chunky                        |1.3.146             |DONE      |Manifest: NOSIGNATURE
+		unknown-1.0.3.jar                                 |???                           |unknown                       |1.0.3               |DONE      |Manifest: NOSIGNATURE
+		curios-forge-5.14.1+1.20.1.jar                    |Curios API                    |curios                        |5.14.1+1.20.1       |DONE      |Manifest: NOSIGNATURE
+		create_repair-forge-1.20.1-1.3.0-all.jar          |Create Repair: Unofficial Crea|create_repair                 |1.3.0               |DONE      |Manifest: NOSIGNATURE
+		camera-forge-1.20.1-1.0.20.jar                    |Camera Mod                    |camera                        |1.20.1-1.0.20       |DONE      |Manifest: NOSIGNATURE
+		worldedit-mod-7.2.15.jar                          |WorldEdit                     |worldedit                     |7.2.15+6463-5ca4dff |DONE      |Manifest: NOSIGNATURE
+		InventoryProfilesNext-forge-1.20-1.10.14.jar      |Inventory Profiles Next       |inventoryprofilesnext         |1.10.14             |DONE      |Manifest: NOSIGNATURE
+		architectury-9.2.14-forge.jar                     |Architectury                  |architectury                  |9.2.14              |DONE      |Manifest: NOSIGNATURE
+		cupboard-1.20.1-2.7.jar                           |Cupboard utilities            |cupboard                      |1.20.1-2.7          |DONE      |Manifest: NOSIGNATURE
+		refurbished_furniture-forge-1.20.1-1.0.12.jar     |MrCrayfish's Furniture Mod: Re|refurbished_furniture         |1.0.12              |DONE      |Manifest: 0d:78:5f:44:c0:47:0c:8c:e2:63:a3:04:43:d4:12:7d:b0:7c:35:37:dc:40:b1:c1:98:ec:51:eb:3b:3c:45:99
+		ItemPhysic_FORGE_v1.8.17_mc1.20.1.jar             |ItemPhysic                    |itemphysic                    |1.8.17              |DONE      |Manifest: NOSIGNATURE
+		MoogsStructureLib-forge-1.20-3.4.2.jar            |Moog's Structure Lib          |moogs_structures              |3.4.2               |DONE      |Manifest: NOSIGNATURE
+		framework-forge-1.20.1-0.7.12.jar                 |Framework                     |framework                     |0.7.12              |DONE      |Manifest: 0d:78:5f:44:c0:47:0c:8c:e2:63:a3:04:43:d4:12:7d:b0:7c:35:37:dc:40:b1:c1:98:ec:51:eb:3b:3c:45:99
+		Towns-and-Towers-1.12-Fabric+Forge.jar            |Towns and Towers              |t_and_t                       |0.0NONE             |DONE      |Manifest: NOSIGNATURE
+		YungsBetterMineshafts-1.20-Forge-4.0.4.jar        |YUNG's Better Mineshafts      |bettermineshafts              |1.20-Forge-4.0.4    |DONE      |Manifest: NOSIGNATURE
+		journeymap-api-forge-1.20.1-2.0.0.jar             |JourneyMap API                |journeymap_api                |1.20.1-2.0.0        |DONE      |Manifest: NOSIGNATURE
+		PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar           |PlayerRevive                  |playerrevive                  |2.0.31              |DONE      |Manifest: NOSIGNATURE
+		Quick-Skin-Forge-1.20.1-5.0.2.jar                 |Quick Skin                    |quickskin                     |5.0.2               |DONE      |Manifest: NOSIGNATURE
+		mezz_config-1.20.1-forge-0.6.10.jar               |MezzConfig                    |mezz_config                   |0.6.10              |DONE      |Manifest: NOSIGNATURE
+		TradingPost-v8.0.2-1.20.1-Forge.jar               |Trading Post                  |tradingpost                   |8.0.2               |DONE      |Manifest: 9a:09:85:98:65:c4:8c:11:c5:49:f6:d6:33:23:39:df:8d:b4:ff:92:84:b8:bd:a5:83:9f:ac:7f:2a:d1:4b:6a
+		Fastload-Reforged-mc1.20.1-3.4.0.jar              |Fastload-Reforged             |fastload                      |3.4.0               |DONE      |Manifest: NOSIGNATURE
+		trashslot-forge-1.20-15.1.2.jar                   |TrashSlot                     |trashslot                     |15.1.2              |DONE      |Manifest: NOSIGNATURE
+		MoogsSoaringStructures-universal-1.20-2.2.0.jar   |MoogsSoaringStructures        |mss                           |2.2.0               |DONE      |Manifest: NOSIGNATURE
+		jei-1.20.1-forge-15.74.0.234.jar                  |Just Enough Items             |jei                           |15.74.0.234         |DONE      |Manifest: NOSIGNATURE
+		common-networking-forge-1.0.6-1.20.1.jar          |Common Networking             |commonnetworking              |1.0.6-1.20.1        |DONE      |Manifest: NOSIGNATURE
+		Ping-Wheel-1.12.1-forge-1.20.1.jar                |Ping Wheel                    |pingwheel                     |1.12.1              |DONE      |Manifest: NOSIGNATURE
+		reap-forge-1.20.1-1.1.2.jar                       |Reap Mod                      |reap                          |1.20.1-1.1.2        |DONE      |Manifest: NOSIGNATURE
+		waystones-forge-1.20.1-14.1.11.jar                |Waystones                     |waystones                     |14.1.11             |DONE      |Manifest: NOSIGNATURE
+		Clumps-forge-1.20.1-12.0.0.4.jar                  |Clumps                        |clumps                        |12.0.0.4            |DONE      |Manifest: NOSIGNATURE
+		journeymap-forge-1.20.1-6.0.7.jar                 |Journeymap                    |journeymap                    |1.20.1-6.0.7        |DONE      |Manifest: NOSIGNATURE
+		christmasfestivity-1.20.1-1.6.3-forge.jar         |Christmas Festivity           |christmasfestivity            |1.20.1-1.6.3-forge  |DONE      |Manifest: NOSIGNATURE
+		comforts-forge-6.4.0+1.20.1.jar                   |Comforts                      |comforts                      |6.4.0+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		artifacts-forge-9.5.16.jar                        |Artifacts                     |artifacts                     |9.5.16              |DONE      |Manifest: NOSIGNATURE
+		GlitchCore-forge-1.20.1-0.0.1.1.jar               |GlitchCore                    |glitchcore                    |0.0.1.1             |DONE      |Manifest: NOSIGNATURE
+		farsight-1.20.1-5.8.jar                           |Farsight mod                  |farsight_view                 |1.20.1-5.8          |DONE      |Manifest: NOSIGNATURE
+		watut-forge-1.20.1-1.2.3.jar                      |What Are They Up To           |watut                         |1.20.1-1.2.3        |DONE      |Manifest: NOSIGNATURE
+		puzzlesaccessapi-forge-20.1.1.jar                 |Puzzles Access Api            |puzzlesaccessapi              |20.1.1              |DONE      |Manifest: NOSIGNATURE
+		forge-1.20.1-47.4.28-universal.jar                |Forge                         |forge                         |47.4.28             |DONE      |Manifest: NOSIGNATURE
+		ironchest-1.20.1-14.4.4.jar                       |Iron Chests                   |ironchest                     |1.20.1-14.4.4       |DONE      |Manifest: NOSIGNATURE
+		server-1.20.1-20230612.114412-srg.jar             |Minecraft                     |minecraft                     |1.20.1              |DONE      |Manifest: NOSIGNATURE
+		cofh_core-1.20.1-11.0.2.56.jar                    |CoFH Core                     |cofh_core                     |11.0.2              |DONE      |Manifest: NOSIGNATURE
+		libIPN-forge-1.20-4.0.2.jar                       |libIPN                        |libipn                        |4.0.2               |DONE      |Manifest: NOSIGNATURE
+		TerraBlender-forge-1.20.1-3.0.1.10.jar            |TerraBlender                  |terrablender                  |3.0.1.10            |DONE      |Manifest: NOSIGNATURE
+		BiomesOPlenty-forge-1.20.1-19.0.0.96.jar          |Biomes O' Plenty              |biomesoplenty                 |19.0.0.96           |DONE      |Manifest: NOSIGNATURE
+		moonlight-1.20-2.16.39-forge.jar                  |Moonlight Library             |moonlight                     |1.20-2.16.39        |DONE      |Manifest: NOSIGNATURE
+		gardens-of-the-dead-forge-4.0.4.jar               |Gardens of the Dead           |gardens_of_the_dead           |4.0.4               |DONE      |Manifest: NOSIGNATURE
+		mixinsquared-forge-0.3.7-beta.3.jar               |MixinSquared                  |mixinsquared                  |0.3.7-beta.3        |DONE      |Manifest: NOSIGNATURE
+		shipwreckfix-1.20.1-1.0-SNAPSHOT.jar              |Shipwreck Fix                 |shipwreckfix                  |1.0-SNAPSHOT        |DONE      |Manifest: NOSIGNATURE
+		Jade-1.20.1-Forge-11.13.3.jar                     |Jade                          |jade                          |11.13.3+forge       |DONE      |Manifest: NOSIGNATURE
+		fdlib-1.0.9-1.20.1.jar                            |FDLib                         |fdlib                         |1.0.9               |DONE      |Manifest: NOSIGNATURE
+		CreativeCore_FORGE_v2.12.42_mc1.20.1.jar          |CreativeCore                  |creativecore                  |2.12.42             |DONE      |Manifest: NOSIGNATURE
+		spectrelib-forge-0.13.17+1.20.1.jar               |SpectreLib                    |spectrelib                    |0.13.17+1.20.1      |DONE      |Manifest: NOSIGNATURE
+		Special Drops 1.0.0 - 1.20.1.jar                  |Special Drops                 |special_drops                 |1.0.0               |DONE      |Manifest: NOSIGNATURE
+		SimpleLogin-1.20.1-1.0.2-all.jar                  |Simple Login                  |simplelogin                   |1.0.1               |DONE      |Manifest: NOSIGNATURE
+		kffmod-4.11.0.jar                                 |Kotlin For Forge              |kotlinforforge                |4.11.0              |DONE      |Manifest: NOSIGNATURE
+		flywheel-forge-1.20.1-1.0.5.jar                   |Flywheel                      |flywheel                      |1.0.5               |DONE      |Manifest: NOSIGNATURE
+		Ponder-Forge-1.20.1-1.0.91.jar                    |Ponder                        |ponder                        |1.0.91              |DONE      |Manifest: NOSIGNATURE
+		create-1.20.1-6.0.8.jar                           |Create                        |create                        |6.0.8               |DONE      |Manifest: NOSIGNATURE
+		supplementaries-1.20-3.1.30.jar                   |Supplementaries               |supplementaries               |1.20-3.1.30         |DONE      |Manifest: NOSIGNATURE
+		amendments-1.20-2.2.6.jar                         |Amendments                    |amendments                    |1.20-2.2.6          |DONE      |Manifest: NOSIGNATURE
+		mes-1.3.4-1.20-forge.jar                          |Moog's End Structures         |mes                           |1.3.4-1.20-forge    |DONE      |Manifest: NOSIGNATURE
+		bucketlib-1.20.1-2.3.6.0.jar                      |BucketLib                     |bucketlib                     |1.20.1-2.3.6.0      |DONE      |Manifest: NOSIGNATURE
+		SimpleOres2-1.20.1-6.0.0.3.jar                    |Simple Ores                   |simpleores                    |1.20.1-6.0.0.3      |DONE      |Manifest: NOSIGNATURE
+		pamhc2foodcore-1.20.4-1.0.5.jar                   |Pam's HarvestCraft 2 - Food Co|pamhc2foodcore                |1.0.5               |DONE      |Manifest: NOSIGNATURE
+		culinarycompat-1.2.0.jar                          |Culinary Compat!              |culinarycompat                |1.2.0               |DONE      |Manifest: NOSIGNATURE
+		gravestone-forge-1.20.1-1.0.35.jar                |Gravestone Mod                |gravestone                    |1.20.1-1.0.35       |DONE      |Manifest: NOSIGNATURE
+		nocube's_craftable_music_discs_0.9.0_forge_1.20.1.|NoCube's Craftable Music Discs|nocubes_craftable_md          |0.9                 |DONE      |Manifest: NOSIGNATURE
+		polymorph-forge-0.49.11+1.20.1.jar                |Polymorph                     |polymorph                     |0.49.11+1.20.1      |DONE      |Manifest: NOSIGNATURE
+		friendlyanimals-1.4.1-mc1.20.1-forge.jar          |Friendly Animals              |friendlyanimals               |1.4.1               |DONE      |Manifest: NOSIGNATURE
+		[1.20.1] SecurityCraft v1.10.2.1.jar              |SecurityCraft                 |securitycraft                 |1.10.2.1            |DONE      |Manifest: NOSIGNATURE
+		coroutil-forge-1.20.1-1.3.7.jar                   |CoroUtil                      |coroutil                      |1.20.1-1.3.7        |DONE      |Manifest: NOSIGNATURE
+		appleskin-forge-mc1.20.1-2.5.1.jar                |AppleSkin                     |appleskin                     |2.5.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		ferritecore-6.0.1-forge.jar                       |Ferrite Core                  |ferritecore                   |6.0.1               |DONE      |Manifest: 41:ce:50:66:d1:a0:05:ce:a1:0e:02:85:9b:46:64:e0:bf:2e:cf:60:30:9a:fe:0c:27:e0:63:66:9a:84:ce:8a
+		PuzzlesLib-v8.1.32-1.20.1-Forge.jar               |Puzzles Lib                   |puzzleslib                    |8.1.32              |DONE      |Manifest: 9a:09:85:98:65:c4:8c:11:c5:49:f6:d6:33:23:39:df:8d:b4:ff:92:84:b8:bd:a5:83:9f:ac:7f:2a:d1:4b:6a
+		charmofundying-forge-6.5.0+1.20.1.jar             |Charm of Undying              |charmofundying                |6.5.0+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		packetfixer-3.3.2-1.18-1.20.4-merged.jar          |PacketFixer                   |packetfixer                   |3.3.2               |DONE      |Manifest: NOSIGNATURE
+		expandability-forge-9.0.4.jar                     |ExpandAbility                 |expandability                 |9.0.4               |DONE      |Manifest: NOSIGNATURE
+		createaddition-1.20.1-1.3.3.jar                   |Create Crafts & Additions     |createaddition                |1.20.1-1.3.3        |DONE      |Manifest: NOSIGNATURE
+		xptome-1.20.1-2.2.1.jar                           |XP Tome                       |xpbook                        |2.2.1               |DONE      |Manifest: NOSIGNATURE
+		cristellib-1.1.6-forge.jar                        |Cristel Lib                   |cristellib                    |1.1.6               |DONE      |Manifest: NOSIGNATURE
+	Crash Report UUID: 76f4b87e-00cc-4580-b575-70b98f470945
+	FML: 47.4
+	Forge: net.minecraftforge:47.4.28
