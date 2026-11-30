@@ -6,8 +6,20 @@
     "bypassesPlayerLimit": false
   },
   {
+    "uuid": "102e3b1a-e463-3558-8846-9d0a7aa9fe1e",
+    "name": "RedVicky03",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
     "uuid": "6e3e25ba-1535-402e-bc8e-77b83c926ced",
     "name": "Mastonmo",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "4a8c4311-b682-335c-b668-14ef8142a922",
+    "name": "Goldensio",
     "level": 4,
     "bypassesPlayerLimit": false
   }

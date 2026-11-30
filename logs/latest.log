@@ -1,29 +1,29 @@
-[28nov2026 14:02:36.551] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
-[28nov2026 14:02:36.556] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 25.0.5.0.3 by Oracle Corporation; OS Windows 10 arch amd64 version 10.0
-[28nov2026 14:02:37.491] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
-[28nov2026 14:02:37.540] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
-[28nov2026 14:02:38.040] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Locator {mods folder locator at D:\Serv minecraft\UltraCalvos Server v4\mods} returned 1 files which are client-side-only mods, but we're on a dedicated server. They will be skipped!
-[28nov2026 14:02:38.167] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.28\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
-[28nov2026 14:02:38.172] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.28\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[28nov2026 14:02:38.177] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.28\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[28nov2026 14:02:38.181] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.28\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[28nov2026 14:02:38.608] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: terrablender. Using Mod File: D:\Serv minecraft\UltraCalvos Server v4\mods\TerraBlender-forge-1.20.1-3.0.1.10.jar
-[28nov2026 14:02:38.608] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 21 dependencies adding them to mods collection
-[28nov2026 14:02:38.621] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFile/]: fdbosses-3.2-1.20.1.jar contains an invalid 'accessTransformers' TOML entry. Should be e.g. accessTransformers = ["META-INF/accesstransformer.cfg", "META-INF/extra_at.cfg"] or accessTransformers = [] for no ATs. Falling back to default.
-[28nov2026 14:02:38.652] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFile/]: fdlib-1.0.9-1.20.1.jar contains an invalid 'accessTransformers' TOML entry. Should be e.g. accessTransformers = ["META-INF/accesstransformer.cfg", "META-INF/extra_at.cfg"] or accessTransformers = [] for no ATs. Falling back to default.
-[28nov2026 14:02:40.787] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[28nov2026 14:02:40.799] [main/ERROR] [mixin/]: Mixin config gravestonecurioscompat.mixins.json does not specify "minVersion" property
-[28nov2026 14:02:41.002] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [de.maxhenkel.camera.MixinConnector]
-[28nov2026 14:02:41.003] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments []
-[28nov2026 14:02:41.154] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.27.92+mc1.20.1: 110 options available, 0 override(s) found
-[28nov2026 14:02:41.155] [main/INFO] [ModernFix/]: Applying Nashorn fix
-[28nov2026 14:02:41.181] [main/INFO] [ModernFix/]: Applied Forge config corruption patch
-[28nov2026 14:02:41.204] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 147 options available, 0 override(s) found
-[28nov2026 14:02:41.224] [main/WARN] [mixin/]: Reference map 'trashslot.refmap.json' for trashslot.mixins.json could not be read. If this is a development environment you can ignore this message
-[28nov2026 14:02:41.230] [main/WARN] [mixin/]: Reference map 'puzzlesaccessapi.common.refmap.json' for puzzlesaccessapi.common.mixins.json could not be read. If this is a development environment you can ignore this message
-[28nov2026 14:02:41.272] [main/WARN] [mixin/]: Reference map 'mes-forge-refmap.json' for mes-forge.mixins.json could not be read. If this is a development environment you can ignore this message
-[28nov2026 14:02:41.279] [main/WARN] [mixin/]: Reference map 'coroutil.refmap.json' for coroutil.mixins.json could not be read. If this is a development environment you can ignore this message
-[28nov2026 14:02:41.326] [main/INFO] [Puzzles Lib/]: Loading 102 mods:
+[30nov2026 00:13:08.000] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
+[30nov2026 00:13:08.005] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 25.0.5.0.3 by Oracle Corporation; OS Windows 10 arch amd64 version 10.0
+[30nov2026 00:13:11.767] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[30nov2026 00:13:11.826] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[30nov2026 00:13:12.359] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Locator {mods folder locator at D:\Serv minecraft\UltraCalvos Server v4\mods} returned 1 files which are client-side-only mods, but we're on a dedicated server. They will be skipped!
+[30nov2026 00:13:12.511] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.28\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[30nov2026 00:13:12.586] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.28\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[30nov2026 00:13:12.629] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.28\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[30nov2026 00:13:12.667] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.28\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[30nov2026 00:13:13.100] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: terrablender. Using Mod File: D:\Serv minecraft\UltraCalvos Server v4\mods\TerraBlender-forge-1.20.1-3.0.1.10.jar
+[30nov2026 00:13:13.100] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 21 dependencies adding them to mods collection
+[30nov2026 00:13:13.114] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFile/]: fdbosses-3.2-1.20.1.jar contains an invalid 'accessTransformers' TOML entry. Should be e.g. accessTransformers = ["META-INF/accesstransformer.cfg", "META-INF/extra_at.cfg"] or accessTransformers = [] for no ATs. Falling back to default.
+[30nov2026 00:13:13.150] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFile/]: fdlib-1.0.9-1.20.1.jar contains an invalid 'accessTransformers' TOML entry. Should be e.g. accessTransformers = ["META-INF/accesstransformer.cfg", "META-INF/extra_at.cfg"] or accessTransformers = [] for no ATs. Falling back to default.
+[30nov2026 00:13:15.570] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[30nov2026 00:13:15.584] [main/ERROR] [mixin/]: Mixin config gravestonecurioscompat.mixins.json does not specify "minVersion" property
+[30nov2026 00:13:15.816] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [de.maxhenkel.camera.MixinConnector]
+[30nov2026 00:13:15.818] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments []
+[30nov2026 00:13:16.107] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.27.92+mc1.20.1: 110 options available, 0 override(s) found
+[30nov2026 00:13:16.108] [main/INFO] [ModernFix/]: Applying Nashorn fix
+[30nov2026 00:13:16.128] [main/INFO] [ModernFix/]: Applied Forge config corruption patch
+[30nov2026 00:13:16.162] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 147 options available, 0 override(s) found
+[30nov2026 00:13:16.187] [main/WARN] [mixin/]: Reference map 'trashslot.refmap.json' for trashslot.mixins.json could not be read. If this is a development environment you can ignore this message
+[30nov2026 00:13:16.194] [main/WARN] [mixin/]: Reference map 'puzzlesaccessapi.common.refmap.json' for puzzlesaccessapi.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[30nov2026 00:13:16.230] [main/WARN] [mixin/]: Reference map 'mes-forge-refmap.json' for mes-forge.mixins.json could not be read. If this is a development environment you can ignore this message
+[30nov2026 00:13:16.237] [main/WARN] [mixin/]: Reference map 'coroutil.refmap.json' for coroutil.mixins.json could not be read. If this is a development environment you can ignore this message
+[30nov2026 00:13:16.295] [main/INFO] [Puzzles Lib/]: Loading 102 mods:
 	- amendments 1.20-2.2.6
 	- appleskin 2.5.1+mc1.20.1
 	- architectury 9.2.14
@@ -127,254 +127,255 @@
 	- worldedit 7.2.15+6463-5ca4dff
 	- xpbook 2.2.1
 	- yungsapi 1.20-Forge-4.0.6
-[28nov2026 14:02:41.407] [main/INFO] [dev.tonimatas.packetfixer.mixins.v1_19_4_forge.MixinPlugin/]: Packet Fixer forge 1.19.4-1.20.1 has been applied successfully.
-[28nov2026 14:02:41.415] [main/WARN] [mixin/]: Reference map 'cristellib-forge-refmap.json' for cristellib.mixins.json could not be read. If this is a development environment you can ignore this message
-[28nov2026 14:02:42.517] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/MultiPlayerGameMode for invalid dist DEDICATED_SERVER
-[28nov2026 14:02:42.518] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/MultiPlayerGameMode (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/MultiPlayerGameMode for invalid dist DEDICATED_SERVER)
-[28nov2026 14:02:42.520] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.multiplayer.MultiPlayerGameMode was not found mixins.cofhcore.json:MultiPlayerGameModeMixin
-[28nov2026 14:02:42.552] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/player/KeyboardInput (java.lang.ClassNotFoundException: net.minecraft.client.player.KeyboardInput)
-[28nov2026 14:02:42.552] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.player.KeyboardInput was not found fdlib.mixins.json:KeyboardInputMixin
-[28nov2026 14:02:42.698] [main/INFO] [culinarycompat-mixin/]: FD addItem returns ItemStack; applying cutting board cap mixin
-[28nov2026 14:02:42.701] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/tile/MilkJarBlockEntity$MilkJarItemProvider (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.tile.MilkJarBlockEntity$MilkJarItemProvider)
-[28nov2026 14:02:42.701] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.tile.MilkJarBlockEntity$MilkJarItemProvider was not found culinarycompat.mixins.json:cfb.MilkJarProvider
-[28nov2026 14:02:42.704] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/KitchenMultiBlock (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.KitchenMultiBlock)
-[28nov2026 14:02:42.704] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.KitchenMultiBlock was not found culinarycompat.mixins.json:cfb.Multiblock
-[28nov2026 14:02:42.705] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/tile/SinkBlockEntity$SinkItemProvider (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.tile.SinkBlockEntity$SinkItemProvider)
-[28nov2026 14:02:42.705] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.tile.SinkBlockEntity$SinkItemProvider was not found culinarycompat.mixins.json:cfb.SinkProvider
-[28nov2026 14:02:42.706] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/menu/RecipeBookMenu (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.menu.RecipeBookMenu)
-[28nov2026 14:02:42.707] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.menu.RecipeBookMenu was not found culinarycompat.mixins.json:cfb.RecipeBook
-[28nov2026 14:02:42.708] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/registry/CookingRegistry (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.registry.CookingRegistry)
-[28nov2026 14:02:42.709] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.registry.CookingRegistry was not found culinarycompat.mixins.json:cfb.Registry
-[28nov2026 14:02:42.711] [main/WARN] [mixin/]: Error loading class: com/axedgaming/endersdelight/block/entity/EndstoneStoveBlockEntity (java.lang.ClassNotFoundException: com.axedgaming.endersdelight.block.entity.EndstoneStoveBlockEntity)
-[28nov2026 14:02:42.711] [main/WARN] [mixin/]: @Mixin target com.axedgaming.endersdelight.block.entity.EndstoneStoveBlockEntity was not found culinarycompat.mixins.json:compat.EndersDelight
-[28nov2026 14:02:42.713] [main/WARN] [mixin/]: Error loading class: cn/foggyhillside/ends_delight/blockentitiy/EndStoveBlockEntity (java.lang.ClassNotFoundException: cn.foggyhillside.ends_delight.blockentitiy.EndStoveBlockEntity)
-[28nov2026 14:02:42.714] [main/WARN] [mixin/]: @Mixin target cn.foggyhillside.ends_delight.blockentitiy.EndStoveBlockEntity was not found culinarycompat.mixins.json:compat.EndsDelight
-[28nov2026 14:02:42.881] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER
-[28nov2026 14:02:42.882] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer (java.lang.RuntimeException: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER)
-[28nov2026 14:02:42.884] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER
-[28nov2026 14:02:42.884] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer (java.lang.RuntimeException: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER)
-[28nov2026 14:02:43.018] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
-[28nov2026 14:02:44.318] [main/INFO] [net.minecraft.server.Bootstrap/]: ModernFix reached bootstrap stage (10.02 s after launch)
-[28nov2026 14:02:44.455] [main/WARN] [mixin/]: @Final field delegatesByName:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
-[28nov2026 14:02:44.456] [main/WARN] [mixin/]: @Final field delegatesByValue:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
-[28nov2026 14:02:45.612] [main/INFO] [net.minecraft.server.Bootstrap/]: Vanilla bootstrap took 1290 milliseconds
-[28nov2026 14:02:46.926] [main/WARN] [mixin/]: @Inject(@At("INVOKE_ASSIGN")) Shift.BY=2 on refurbished_furniture.common.mixins.json:LevelChunkMixin::handler$zmo000$refurbishedFurniture$AfterRemoveBlockEntity exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
-[28nov2026 14:02:47.713] [main/WARN] [mixin/]: Static binding violation: PRIVATE @Overwrite method m_47505_ in modernfix-modernfix.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
-[28nov2026 14:02:48.105] [modloading-worker-0/INFO] [com.leclowndu93150.corpsecurioscompat.Main/]: Hello from Gravestone Curios Compat!
-[28nov2026 14:02:48.159] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:pufferfish_bucket is now minecraft:bucket.
-[28nov2026 14:02:48.159] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:salmon_bucket is now minecraft:bucket.
-[28nov2026 14:02:48.163] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:cod_bucket is now minecraft:bucket.
-[28nov2026 14:02:48.164] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:tropical_fish_bucket is now minecraft:bucket.
-[28nov2026 14:02:48.164] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:axolotl_bucket is now minecraft:bucket.
-[28nov2026 14:02:48.165] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:powder_snow_bucket is now minecraft:bucket.
-[28nov2026 14:02:48.166] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:tadpole_bucket is now minecraft:bucket.
-[28nov2026 14:02:48.171] [modloading-worker-0/INFO] [mod.alexndr.simplecorelib.SimpleCoreLib/]: Hello from SimpleCoreLib!
-[28nov2026 14:02:48.229] [modloading-worker-0/INFO] [ch.voidlee.repair.Repair/]: Create Repair 1.3.0 initializing! Commit hash: ec9335230e00794f01bee08db2242e6a0bcb81e3
-[28nov2026 14:02:48.231] [modloading-worker-0/INFO] [ch.voidlee.repair.Repair/]: Create Repair modifies Create heavily to fix bugs! This should be regarded to any log-consumers.
-[28nov2026 14:02:48.232] [modloading-worker-0/WARN] [ch.voidlee.repair.Repair/]: Create Repair requires Fabric Mixin for some of its fixes, which isn't present. The mod will work fine, but those fixes will be disabled. This can be resolved by installing either Mixinbooster (recommended) or Sinytra Connector
-[28nov2026 14:02:48.307] [modloading-worker-0/INFO] [com.cupboard.Cupboard/]: Loaded config for: cupboard.json
-[28nov2026 14:02:48.514] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing common components for tradingpost:main
-[28nov2026 14:02:48.521] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
-[28nov2026 14:02:48.534] [modloading-worker-0/INFO] [pingwheel/]: [Ping-Wheel] Init
-[28nov2026 14:02:48.541] [modloading-worker-0/INFO] [pingwheel/]: [Ping-Wheel] Loaded ServerConfig(defaultChannelMode=auto, playerTrackingEnabled=true, msToRegenerate=1000, rateLimit=5)
-[28nov2026 14:02:48.582] [modloading-worker-0/INFO] [coroutil/]: forge loader environment detected
-[28nov2026 14:02:48.598] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
-[28nov2026 14:02:48.599] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
-[28nov2026 14:02:48.657] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id gardens_of_the_dead:networking_channel/bc2f24ca5d503301bb3abf7b928d614e
-[28nov2026 14:02:48.667] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/42a7ad70b1cc371599a0eff744096b8a
-[28nov2026 14:02:48.670] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/74a5e841822a3a87854ae896a33430d6
-[28nov2026 14:02:48.672] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/eb3d1e2748533430848cadf0f37c7e9c
-[28nov2026 14:02:48.675] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/91c8520f19f93b3e8b6a727568e194ab
-[28nov2026 14:02:48.678] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/8c2784d778293fd482ed84b8aa5fedb9
-[28nov2026 14:02:48.681] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/ea038224ea783d40b2863f52239e2604
-[28nov2026 14:02:48.684] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/97ad64b7ecaf33209991c4f031501a58
-[28nov2026 14:02:48.737] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.8 initializing! Commit hash: 1a1a9a2819b4f89f78caec41b55ed8cb222fa24b
-[28nov2026 14:02:48.805] [modloading-worker-0/INFO] [mod.alexndr.simpleores.SimpleOres/]: Hello from Simple Ores!
-[28nov2026 14:02:48.936] [modloading-worker-0/INFO] [Inventory Profiles Next/]: [Inventory Profiles Next] Inventory Profiles Next - init in Kotlin
-[28nov2026 14:02:48.958] [modloading-worker-0/INFO] [be.florens.expandability.ExpandAbility/]: ExpandAbility here, who dis?
-[28nov2026 14:02:48.975] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing common components for puzzleslib:main
-[28nov2026 14:02:48.980] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
-[28nov2026 14:02:48.981] [modloading-worker-0/INFO] [libIPN/]: [libIPN] libIPN - init in Kotlin
-[28nov2026 14:02:52.743] [main/INFO] [Moonlight/]: Initialized block sets in 16ms
-[28nov2026 14:02:52.863] [main/INFO] [ModernFix/]: Bypassed Mojang DFU
-[28nov2026 14:02:52.864] [main/INFO] [ModernFix/]: Instantiating Mojang DFU
-[28nov2026 14:02:53.901] [modloading-worker-0/INFO] [com.farsight.FarsightMod/]: farsight_view mod initialized
-[28nov2026 14:02:53.922] [modloading-worker-0/WARN] [io.github.smokahs.culinarycompat.CulinaryCompat/]: Culinary Compat running without pamhc2crops, pamhc2trees, pamhc2foodextended. Install for all compat recipes/tags.
-[28nov2026 14:02:53.972] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [doggytalents] Starting version check at https://raw.githubusercontent.com/DashieDev/DoggyTalentsNext/0d05eaff7c4b588831ca6480f737187f44dda820/check_for_update/update.json
-[28nov2026 14:02:54.104] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [doggytalents] Found status: BETA Current: 1.18.50 Target: 1.17.2
-[28nov2026 14:02:54.105] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [bookshelf] Starting version check at https://updates.blamejared.com/get?n=bookshelf&gv=1.20.1
-[28nov2026 14:02:54.272] [modloading-worker-0/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.forge.ForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@7d3a4415]
-[28nov2026 14:02:54.276] [modloading-worker-0/INFO] [com.sk89q.worldedit.forge.ForgeWorldEdit/]: WorldEdit for Forge (version 7.2.15+6463-5ca4dff) is loaded
-[28nov2026 14:02:54.318] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_skin
-[28nov2026 14:02:54.318] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_cape
-[28nov2026 14:02:54.319] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance
-[28nov2026 14:02:54.321] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_texture
-[28nov2026 14:02:54.322] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_appearance_snapshot
-[28nov2026 14:02:54.322] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_animation_metadata
-[28nov2026 14:02:54.323] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:texture_chunk
-[28nov2026 14:02:54.324] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_server_config
-[28nov2026 14:02:54.324] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:protocol_hello
-[28nov2026 14:02:54.325] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance_v2
-[28nov2026 14:02:54.325] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_texture_v2
-[28nov2026 14:02:54.326] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:texture_chunk_v2
-[28nov2026 14:02:54.326] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_animation_metadata_v2
-[28nov2026 14:02:54.327] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:account_skin_changed
-[28nov2026 14:02:54.328] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:set_nickname
-[28nov2026 14:02:54.330] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:skin_admin
-[28nov2026 14:02:54.331] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:armor_visibility
-[28nov2026 14:02:54.332] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance_elytra
-[28nov2026 14:02:54.333] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:immersive_pose
-[28nov2026 14:02:54.377] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [bookshelf] Found status: BETA_OUTDATED Current: 20.2.13 Target: 20.2.15
-[28nov2026 14:02:54.378] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simplecorelib] Starting version check at https://raw.githubusercontent.com/Sinhika/SimpleCoreLib/1.20/update.json
-[28nov2026 14:02:54.390] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key refurbished_furniture:lock_yaw for refurbished_furniture:seat
-[28nov2026 14:02:54.401] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
-[28nov2026 14:02:54.402] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
-[28nov2026 14:02:54.402] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
-[28nov2026 14:02:54.405] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
-[28nov2026 14:02:54.405] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
-[28nov2026 14:02:54.406] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
-[28nov2026 14:02:54.408] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
-[28nov2026 14:02:54.455] [main/INFO] [Moonlight/]: Initialized color sets in 45ms
-[28nov2026 14:02:54.456] [main/INFO] [terrablender/]: Registered region gardens_of_the_dead:nether to index 3 for type NETHER
-[28nov2026 14:02:54.464] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD animations...
-[28nov2026 14:02:54.464] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_idle
-[28nov2026 14:02:54.483] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_boom_attack
-[28nov2026 14:02:54.488] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_attack
-[28nov2026 14:02:54.493] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up
-[28nov2026 14:02:54.497] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up_end
-[28nov2026 14:02:54.500] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_second_phase_prepare
-[28nov2026 14:02:54.503] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_second_phase_strike_walls
-[28nov2026 14:02:54.505] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up_just_end
-[28nov2026 14:02:54.508] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll
-[28nov2026 14:02:54.512] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_roll
-[28nov2026 14:02:54.515] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_cast
-[28nov2026 14:02:54.517] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_earthquake_cast
-[28nov2026 14:02:54.521] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_rockfall_cast
-[28nov2026 14:02:54.524] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:electric_orb_idle
-[28nov2026 14:02:54.524] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_crystal_spawn
-[28nov2026 14:02:54.524] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_monolith_idle
-[28nov2026 14:02:54.525] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_monolith_turn_off
-[28nov2026 14:02:54.526] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:kinetic_field_spawn
-[28nov2026 14:02:54.526] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_appear
-[28nov2026 14:02:54.529] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_screen_appear
-[28nov2026 14:02:54.532] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_death
-[28nov2026 14:02:54.538] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:ray_reflector_activate
-[28nov2026 14:02:54.539] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:test_malkuth
-[28nov2026 14:02:54.543] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_idle
-[28nov2026 14:02:54.546] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_slash_fire
-[28nov2026 14:02:54.550] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_slash_ice
-[28nov2026 14:02:54.552] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simplecorelib] Found status: UP_TO_DATE Current: 1.20.1-6.0.1.2 Target: null
-[28nov2026 14:02:54.553] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [create_repair] Starting version check at https://api.modrinth.com/updates/create-repair/forge_updates.json
-[28nov2026 14:02:54.554] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_forward_prepare
-[28nov2026 14:02:54.558] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_start
-[28nov2026 14:02:54.561] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_midair
-[28nov2026 14:02:54.564] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_end
-[28nov2026 14:02:54.593] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_pull_and_punch
-[28nov2026 14:02:54.596] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_screen_appear
-[28nov2026 14:02:54.598] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_screen_idle
-[28nov2026 14:02:54.601] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_crush_attack_attack
-[28nov2026 14:02:54.602] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_shoot
-[28nov2026 14:02:54.603] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_break
-[28nov2026 14:02:54.604] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_repair
-[28nov2026 14:02:54.604] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_summon
-[28nov2026 14:02:54.605] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_and_land
-[28nov2026 14:02:54.607] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_with_crush
-[28nov2026 14:02:54.610] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_full
-[28nov2026 14:02:54.614] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_sword_forward
-[28nov2026 14:02:54.617] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_carousel_slash_1
-[28nov2026 14:02:54.620] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_giant_sword_attack
-[28nov2026 14:02:54.624] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_single_earthquake_fire
-[28nov2026 14:02:54.627] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_single_earthquake_ice
-[28nov2026 14:02:54.630] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_throw_side_stones
-[28nov2026 14:02:54.633] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_to_float
-[28nov2026 14:02:54.636] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_float
-[28nov2026 14:02:54.639] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_fireballs
-[28nov2026 14:02:54.642] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_crystal_summon
-[28nov2026 14:02:54.642] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_anim
-[28nov2026 14:02:54.645] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_idle
-[28nov2026 14:02:54.646] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_attack
-[28nov2026 14:02:54.646] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_walk
-[28nov2026 14:02:54.647] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_slam_earth
-[28nov2026 14:02:54.648] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_die
-[28nov2026 14:02:54.649] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_death
-[28nov2026 14:02:54.652] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_stomp
-[28nov2026 14:02:54.652] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_fire_all_cannons
-[28nov2026 14:02:54.653] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:justice_hammer_smack
-[28nov2026 14:02:54.653] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_tilt_left
-[28nov2026 14:02:54.654] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_tilt_right
-[28nov2026 14:02:54.654] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:judgement_bird_fly
-[28nov2026 14:02:54.655] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:judgement_bird_cast
-[28nov2026 14:02:54.655] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_bell_ring
-[28nov2026 14:02:54.656] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_appear
-[28nov2026 14:02:54.656] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_item_idle
-[28nov2026 14:02:54.657] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_item_use
-[28nov2026 14:02:54.659] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_fist_flying
-[28nov2026 14:02:54.659] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_fist_grab
-[28nov2026 14:02:54.660] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_idle
-[28nov2026 14:02:54.660] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_summon
-[28nov2026 14:02:54.661] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_death
-[28nov2026 14:02:54.662] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_item_idle
-[28nov2026 14:02:54.662] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdlib:testanim
-[28nov2026 14:02:54.663] [main/INFO] [com.finderfeed.fdlib.FDLib/]: FD Animations loaded!
-[28nov2026 14:02:54.663] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD models...
-[28nov2026 14:02:54.664] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
-[28nov2026 14:02:54.673] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
-[28nov2026 14:02:54.676] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
-[28nov2026 14:02:54.678] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:electric_orb
-[28nov2026 14:02:54.679] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_crystal
-[28nov2026 14:02:54.679] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_monolith
-[28nov2026 14:02:54.680] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_kinetic_field
-[28nov2026 14:02:54.681] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:boss_spawner
-[28nov2026 14:02:54.681] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:boss_spawner
-[28nov2026 14:02:54.682] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_ray_reflector
-[28nov2026 14:02:54.683] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:wip
-[28nov2026 14:02:54.683] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth
-[28nov2026 14:02:54.685] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_screen
-[28nov2026 14:02:54.687] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_sword
-[28nov2026 14:02:54.688] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_crush_attack
-[28nov2026 14:02:54.691] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_cannon
-[28nov2026 14:02:54.692] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_cannon_projectile
-[28nov2026 14:02:54.694] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_earthquake_part
-[28nov2026 14:02:54.697] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boulder_ice
-[28nov2026 14:02:54.700] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boulder_fire
-[28nov2026 14:02:54.701] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_platform
-[28nov2026 14:02:54.702] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_repair_crystal
-[28nov2026 14:02:54.703] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boss_spawner
-[28nov2026 14:02:54.705] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_warrior
-[28nov2026 14:02:54.706] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah
-[28nov2026 14:02:54.708] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah_no_core
-[28nov2026 14:02:54.710] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_ball
-[28nov2026 14:02:54.710] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_ball
-[28nov2026 14:02:54.712] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:justice_hammer
-[28nov2026 14:02:54.713] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_bird
-[28nov2026 14:02:54.714] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_bird
-[28nov2026 14:02:54.716] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah_bell
-[28nov2026 14:02:54.718] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:justitia
-[28nov2026 14:02:54.722] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_item
-[28nov2026 14:02:54.724] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist
-[28nov2026 14:02:54.726] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist
-[28nov2026 14:02:54.728] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist_flying
-[28nov2026 14:02:54.732] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:divine_gear
-[28nov2026 14:02:54.734] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdlib:test
-[28nov2026 14:02:54.738] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdlib:test
-[28nov2026 14:02:54.741] [main/INFO] [com.finderfeed.fdlib.FDLib/]: FD Models loaded!
-[28nov2026 14:02:54.748] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [create_repair] Found status: UP_TO_DATE Current: 1.3.0 Target: null
-[28nov2026 14:02:54.749] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [camera] Starting version check at https://update.maxhenkel.de/forge/camera
-[28nov2026 14:02:54.806] [main/INFO] [Supplementaries/]: Finished mod setup in: [30, 2, 0, 1, 0, 0, 12, 6, 2] ms
-[28nov2026 14:02:54.938] [modloading-worker-0/INFO] [STDOUT/]: [com.mrh0.createaddition.CreateAddition:postInit:136]: Create Crafts & Additions Initialized!
-[28nov2026 14:02:54.954] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [camera] Found status: AHEAD Current: 1.20.1-1.0.20 Target: null
-[28nov2026 14:02:54.954] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [refurbished_furniture] Starting version check at https://mrcrayfish.com/api/mod_update/forge/refurbished_furniture
-[28nov2026 14:02:54.960] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.blay09.mods.balm.forge.compat.hudinfo.ForgeJadeModCompat
-[28nov2026 14:02:54.968] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.camera.integration.waila.PluginCamera
-[28nov2026 14:02:54.968] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.blay09.mods.waystones.compat.JadeIntegration
-[28nov2026 14:02:54.969] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
-[28nov2026 14:02:54.978] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
-[28nov2026 14:02:54.982] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.core.CorePlugin
-[28nov2026 14:02:54.984] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.mehvahdjukaar.supplementaries.integration.JadeCompat
-[28nov2026 14:02:54.985] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.gravestone.integration.waila.PluginGraveStone
-[28nov2026 14:02:54.986] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.friendsunited.friendlyanimals.compat.jade.FriendlyAnimalsJadePlugin
-[28nov2026 14:02:54.987] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.geforcemods.securitycraft.compat.hudmods.JadeDataProvider
-[28nov2026 14:02:55.107] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
+[30nov2026 00:13:16.397] [main/INFO] [dev.tonimatas.packetfixer.mixins.v1_19_4_forge.MixinPlugin/]: Packet Fixer forge 1.19.4-1.20.1 has been applied successfully.
+[30nov2026 00:13:16.403] [main/WARN] [mixin/]: Reference map 'cristellib-forge-refmap.json' for cristellib.mixins.json could not be read. If this is a development environment you can ignore this message
+[30nov2026 00:13:17.623] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/MultiPlayerGameMode for invalid dist DEDICATED_SERVER
+[30nov2026 00:13:17.624] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/MultiPlayerGameMode (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/MultiPlayerGameMode for invalid dist DEDICATED_SERVER)
+[30nov2026 00:13:17.625] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.multiplayer.MultiPlayerGameMode was not found mixins.cofhcore.json:MultiPlayerGameModeMixin
+[30nov2026 00:13:17.685] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/player/KeyboardInput (java.lang.ClassNotFoundException: net.minecraft.client.player.KeyboardInput)
+[30nov2026 00:13:17.685] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.player.KeyboardInput was not found fdlib.mixins.json:KeyboardInputMixin
+[30nov2026 00:13:17.860] [main/INFO] [culinarycompat-mixin/]: FD addItem returns ItemStack; applying cutting board cap mixin
+[30nov2026 00:13:17.864] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/tile/MilkJarBlockEntity$MilkJarItemProvider (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.tile.MilkJarBlockEntity$MilkJarItemProvider)
+[30nov2026 00:13:17.864] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.tile.MilkJarBlockEntity$MilkJarItemProvider was not found culinarycompat.mixins.json:cfb.MilkJarProvider
+[30nov2026 00:13:17.866] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/KitchenMultiBlock (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.KitchenMultiBlock)
+[30nov2026 00:13:17.866] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.KitchenMultiBlock was not found culinarycompat.mixins.json:cfb.Multiblock
+[30nov2026 00:13:17.868] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/tile/SinkBlockEntity$SinkItemProvider (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.tile.SinkBlockEntity$SinkItemProvider)
+[30nov2026 00:13:17.868] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.tile.SinkBlockEntity$SinkItemProvider was not found culinarycompat.mixins.json:cfb.SinkProvider
+[30nov2026 00:13:17.869] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/menu/RecipeBookMenu (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.menu.RecipeBookMenu)
+[30nov2026 00:13:17.870] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.menu.RecipeBookMenu was not found culinarycompat.mixins.json:cfb.RecipeBook
+[30nov2026 00:13:17.874] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/registry/CookingRegistry (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.registry.CookingRegistry)
+[30nov2026 00:13:17.874] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.registry.CookingRegistry was not found culinarycompat.mixins.json:cfb.Registry
+[30nov2026 00:13:17.875] [main/WARN] [mixin/]: Error loading class: com/axedgaming/endersdelight/block/entity/EndstoneStoveBlockEntity (java.lang.ClassNotFoundException: com.axedgaming.endersdelight.block.entity.EndstoneStoveBlockEntity)
+[30nov2026 00:13:17.876] [main/WARN] [mixin/]: @Mixin target com.axedgaming.endersdelight.block.entity.EndstoneStoveBlockEntity was not found culinarycompat.mixins.json:compat.EndersDelight
+[30nov2026 00:13:17.878] [main/WARN] [mixin/]: Error loading class: cn/foggyhillside/ends_delight/blockentitiy/EndStoveBlockEntity (java.lang.ClassNotFoundException: cn.foggyhillside.ends_delight.blockentitiy.EndStoveBlockEntity)
+[30nov2026 00:13:17.878] [main/WARN] [mixin/]: @Mixin target cn.foggyhillside.ends_delight.blockentitiy.EndStoveBlockEntity was not found culinarycompat.mixins.json:compat.EndsDelight
+[30nov2026 00:13:18.068] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER
+[30nov2026 00:13:18.068] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer (java.lang.RuntimeException: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER)
+[30nov2026 00:13:18.070] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER
+[30nov2026 00:13:18.070] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer (java.lang.RuntimeException: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER)
+[30nov2026 00:13:18.230] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[30nov2026 00:13:20.119] [main/INFO] [net.minecraft.server.Bootstrap/]: ModernFix reached bootstrap stage (17.23 s after launch)
+[30nov2026 00:13:20.234] [main/WARN] [mixin/]: @Final field delegatesByName:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
+[30nov2026 00:13:20.234] [main/WARN] [mixin/]: @Final field delegatesByValue:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
+[30nov2026 00:13:21.791] [main/INFO] [net.minecraft.server.Bootstrap/]: Vanilla bootstrap took 1667 milliseconds
+[30nov2026 00:13:23.767] [main/WARN] [mixin/]: @Inject(@At("INVOKE_ASSIGN")) Shift.BY=2 on refurbished_furniture.common.mixins.json:LevelChunkMixin::handler$zmo000$refurbishedFurniture$AfterRemoveBlockEntity exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[30nov2026 00:13:24.774] [main/WARN] [mixin/]: Static binding violation: PRIVATE @Overwrite method m_47505_ in modernfix-modernfix.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
+[30nov2026 00:13:25.159] [modloading-worker-0/INFO] [com.leclowndu93150.corpsecurioscompat.Main/]: Hello from Gravestone Curios Compat!
+[30nov2026 00:13:25.229] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:pufferfish_bucket is now minecraft:bucket.
+[30nov2026 00:13:25.229] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:salmon_bucket is now minecraft:bucket.
+[30nov2026 00:13:25.233] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:cod_bucket is now minecraft:bucket.
+[30nov2026 00:13:25.234] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:tropical_fish_bucket is now minecraft:bucket.
+[30nov2026 00:13:25.236] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:axolotl_bucket is now minecraft:bucket.
+[30nov2026 00:13:25.239] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:powder_snow_bucket is now minecraft:bucket.
+[30nov2026 00:13:25.244] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:tadpole_bucket is now minecraft:bucket.
+[30nov2026 00:13:25.240] [modloading-worker-0/INFO] [mod.alexndr.simplecorelib.SimpleCoreLib/]: Hello from SimpleCoreLib!
+[30nov2026 00:13:25.286] [modloading-worker-0/INFO] [ch.voidlee.repair.Repair/]: Create Repair 1.3.0 initializing! Commit hash: ec9335230e00794f01bee08db2242e6a0bcb81e3
+[30nov2026 00:13:25.287] [modloading-worker-0/INFO] [ch.voidlee.repair.Repair/]: Create Repair modifies Create heavily to fix bugs! This should be regarded to any log-consumers.
+[30nov2026 00:13:25.290] [modloading-worker-0/WARN] [ch.voidlee.repair.Repair/]: Create Repair requires Fabric Mixin for some of its fixes, which isn't present. The mod will work fine, but those fixes will be disabled. This can be resolved by installing either Mixinbooster (recommended) or Sinytra Connector
+[30nov2026 00:13:25.352] [modloading-worker-0/INFO] [com.cupboard.Cupboard/]: Loaded config for: cupboard.json
+[30nov2026 00:13:25.509] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing common components for tradingpost:main
+[30nov2026 00:13:25.579] [modloading-worker-0/INFO] [pingwheel/]: [Ping-Wheel] Init
+[30nov2026 00:13:25.586] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[30nov2026 00:13:25.601] [modloading-worker-0/INFO] [pingwheel/]: [Ping-Wheel] Loaded ServerConfig(defaultChannelMode=auto, playerTrackingEnabled=true, msToRegenerate=1000, rateLimit=5)
+[30nov2026 00:13:25.628] [modloading-worker-0/INFO] [coroutil/]: forge loader environment detected
+[30nov2026 00:13:25.652] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[30nov2026 00:13:25.652] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[30nov2026 00:13:25.720] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id gardens_of_the_dead:networking_channel/bc2f24ca5d503301bb3abf7b928d614e
+[30nov2026 00:13:25.762] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/42a7ad70b1cc371599a0eff744096b8a
+[30nov2026 00:13:25.771] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/74a5e841822a3a87854ae896a33430d6
+[30nov2026 00:13:25.774] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/eb3d1e2748533430848cadf0f37c7e9c
+[30nov2026 00:13:25.777] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/91c8520f19f93b3e8b6a727568e194ab
+[30nov2026 00:13:25.779] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/8c2784d778293fd482ed84b8aa5fedb9
+[30nov2026 00:13:25.785] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/ea038224ea783d40b2863f52239e2604
+[30nov2026 00:13:25.792] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/97ad64b7ecaf33209991c4f031501a58
+[30nov2026 00:13:25.805] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.8 initializing! Commit hash: 1a1a9a2819b4f89f78caec41b55ed8cb222fa24b
+[30nov2026 00:13:25.906] [modloading-worker-0/INFO] [mod.alexndr.simpleores.SimpleOres/]: Hello from Simple Ores!
+[30nov2026 00:13:26.068] [modloading-worker-0/INFO] [be.florens.expandability.ExpandAbility/]: ExpandAbility here, who dis?
+[30nov2026 00:13:26.087] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing common components for puzzleslib:main
+[30nov2026 00:13:26.174] [modloading-worker-0/INFO] [Inventory Profiles Next/]: [Inventory Profiles Next] Inventory Profiles Next - init in Kotlin
+[30nov2026 00:13:26.210] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
+[30nov2026 00:13:26.213] [modloading-worker-0/INFO] [libIPN/]: [libIPN] libIPN - init in Kotlin
+[30nov2026 00:13:29.891] [main/INFO] [Moonlight/]: Initialized block sets in 18ms
+[30nov2026 00:13:30.012] [main/INFO] [ModernFix/]: Bypassed Mojang DFU
+[30nov2026 00:13:30.012] [main/INFO] [ModernFix/]: Instantiating Mojang DFU
+[30nov2026 00:13:31.068] [modloading-worker-0/INFO] [com.farsight.FarsightMod/]: farsight_view mod initialized
+[30nov2026 00:13:31.096] [modloading-worker-0/WARN] [io.github.smokahs.culinarycompat.CulinaryCompat/]: Culinary Compat running without pamhc2crops, pamhc2trees, pamhc2foodextended. Install for all compat recipes/tags.
+[30nov2026 00:13:31.155] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [doggytalents] Starting version check at https://raw.githubusercontent.com/DashieDev/DoggyTalentsNext/0d05eaff7c4b588831ca6480f737187f44dda820/check_for_update/update.json
+[30nov2026 00:13:31.451] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [doggytalents] Found status: BETA Current: 1.18.50 Target: 1.17.2
+[30nov2026 00:13:31.451] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [bookshelf] Starting version check at https://updates.blamejared.com/get?n=bookshelf&gv=1.20.1
+[30nov2026 00:13:31.477] [modloading-worker-0/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.forge.ForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@169542f8]
+[30nov2026 00:13:31.483] [modloading-worker-0/INFO] [com.sk89q.worldedit.forge.ForgeWorldEdit/]: WorldEdit for Forge (version 7.2.15+6463-5ca4dff) is loaded
+[30nov2026 00:13:31.544] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_skin
+[30nov2026 00:13:31.545] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_cape
+[30nov2026 00:13:31.546] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance
+[30nov2026 00:13:31.547] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_texture
+[30nov2026 00:13:31.547] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_appearance_snapshot
+[30nov2026 00:13:31.547] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_animation_metadata
+[30nov2026 00:13:31.548] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:texture_chunk
+[30nov2026 00:13:31.549] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_server_config
+[30nov2026 00:13:31.550] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:protocol_hello
+[30nov2026 00:13:31.550] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance_v2
+[30nov2026 00:13:31.551] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_texture_v2
+[30nov2026 00:13:31.552] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:texture_chunk_v2
+[30nov2026 00:13:31.552] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_animation_metadata_v2
+[30nov2026 00:13:31.553] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:account_skin_changed
+[30nov2026 00:13:31.553] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:set_nickname
+[30nov2026 00:13:31.554] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:skin_admin
+[30nov2026 00:13:31.557] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:armor_visibility
+[30nov2026 00:13:31.557] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance_elytra
+[30nov2026 00:13:31.558] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:immersive_pose
+[30nov2026 00:13:31.608] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key refurbished_furniture:lock_yaw for refurbished_furniture:seat
+[30nov2026 00:13:31.662] [main/INFO] [Moonlight/]: Initialized color sets in 49ms
+[30nov2026 00:13:31.665] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[30nov2026 00:13:31.665] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
+[30nov2026 00:13:31.666] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
+[30nov2026 00:13:31.666] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
+[30nov2026 00:13:31.667] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
+[30nov2026 00:13:31.667] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
+[30nov2026 00:13:31.668] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
+[30nov2026 00:13:31.669] [main/INFO] [terrablender/]: Registered region gardens_of_the_dead:nether to index 3 for type NETHER
+[30nov2026 00:13:31.677] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD animations...
+[30nov2026 00:13:31.677] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_idle
+[30nov2026 00:13:31.693] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_boom_attack
+[30nov2026 00:13:31.697] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_attack
+[30nov2026 00:13:31.703] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up
+[30nov2026 00:13:31.707] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up_end
+[30nov2026 00:13:31.710] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [bookshelf] Found status: BETA_OUTDATED Current: 20.2.13 Target: 20.2.15
+[30nov2026 00:13:31.711] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simplecorelib] Starting version check at https://raw.githubusercontent.com/Sinhika/SimpleCoreLib/1.20/update.json
+[30nov2026 00:13:31.711] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_second_phase_prepare
+[30nov2026 00:13:31.718] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_second_phase_strike_walls
+[30nov2026 00:13:31.720] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up_just_end
+[30nov2026 00:13:31.723] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll
+[30nov2026 00:13:31.727] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_roll
+[30nov2026 00:13:31.771] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_cast
+[30nov2026 00:13:31.774] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_earthquake_cast
+[30nov2026 00:13:31.779] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_rockfall_cast
+[30nov2026 00:13:31.783] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:electric_orb_idle
+[30nov2026 00:13:31.783] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_crystal_spawn
+[30nov2026 00:13:31.785] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_monolith_idle
+[30nov2026 00:13:31.786] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_monolith_turn_off
+[30nov2026 00:13:31.788] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:kinetic_field_spawn
+[30nov2026 00:13:31.789] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_appear
+[30nov2026 00:13:31.794] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_screen_appear
+[30nov2026 00:13:31.797] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_death
+[30nov2026 00:13:31.804] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:ray_reflector_activate
+[30nov2026 00:13:31.805] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:test_malkuth
+[30nov2026 00:13:31.811] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_idle
+[30nov2026 00:13:31.816] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_slash_fire
+[30nov2026 00:13:31.821] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_slash_ice
+[30nov2026 00:13:31.827] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_forward_prepare
+[30nov2026 00:13:31.830] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_start
+[30nov2026 00:13:31.834] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_midair
+[30nov2026 00:13:31.839] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_end
+[30nov2026 00:13:31.844] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_pull_and_punch
+[30nov2026 00:13:31.847] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_screen_appear
+[30nov2026 00:13:31.851] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_screen_idle
+[30nov2026 00:13:31.855] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_crush_attack_attack
+[30nov2026 00:13:31.856] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_shoot
+[30nov2026 00:13:31.859] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_break
+[30nov2026 00:13:31.862] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_repair
+[30nov2026 00:13:31.863] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_summon
+[30nov2026 00:13:31.865] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_and_land
+[30nov2026 00:13:31.871] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_with_crush
+[30nov2026 00:13:31.876] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_full
+[30nov2026 00:13:31.880] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_sword_forward
+[30nov2026 00:13:31.882] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simplecorelib] Found status: UP_TO_DATE Current: 1.20.1-6.0.1.2 Target: null
+[30nov2026 00:13:31.883] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [create_repair] Starting version check at https://api.modrinth.com/updates/create-repair/forge_updates.json
+[30nov2026 00:13:31.887] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_carousel_slash_1
+[30nov2026 00:13:31.892] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_giant_sword_attack
+[30nov2026 00:13:31.896] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_single_earthquake_fire
+[30nov2026 00:13:31.900] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_single_earthquake_ice
+[30nov2026 00:13:31.904] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_throw_side_stones
+[30nov2026 00:13:31.909] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_to_float
+[30nov2026 00:13:31.914] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_float
+[30nov2026 00:13:31.918] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_fireballs
+[30nov2026 00:13:31.922] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_crystal_summon
+[30nov2026 00:13:31.924] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_anim
+[30nov2026 00:13:31.932] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_idle
+[30nov2026 00:13:31.934] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_attack
+[30nov2026 00:13:31.936] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_walk
+[30nov2026 00:13:31.938] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_slam_earth
+[30nov2026 00:13:31.942] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_die
+[30nov2026 00:13:31.944] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_death
+[30nov2026 00:13:31.949] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_stomp
+[30nov2026 00:13:31.951] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_fire_all_cannons
+[30nov2026 00:13:31.953] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:justice_hammer_smack
+[30nov2026 00:13:31.954] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_tilt_left
+[30nov2026 00:13:31.956] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_tilt_right
+[30nov2026 00:13:31.958] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:judgement_bird_fly
+[30nov2026 00:13:31.962] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:judgement_bird_cast
+[30nov2026 00:13:31.963] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_bell_ring
+[30nov2026 00:13:31.964] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_appear
+[30nov2026 00:13:31.967] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_item_idle
+[30nov2026 00:13:31.968] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_item_use
+[30nov2026 00:13:31.970] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_fist_flying
+[30nov2026 00:13:31.973] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_fist_grab
+[30nov2026 00:13:31.976] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_idle
+[30nov2026 00:13:31.978] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_summon
+[30nov2026 00:13:31.980] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_death
+[30nov2026 00:13:31.983] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_item_idle
+[30nov2026 00:13:31.985] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdlib:testanim
+[30nov2026 00:13:31.987] [main/INFO] [com.finderfeed.fdlib.FDLib/]: FD Animations loaded!
+[30nov2026 00:13:31.989] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD models...
+[30nov2026 00:13:31.993] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
+[30nov2026 00:13:32.009] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
+[30nov2026 00:13:32.013] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
+[30nov2026 00:13:32.015] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:electric_orb
+[30nov2026 00:13:32.016] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_crystal
+[30nov2026 00:13:32.017] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_monolith
+[30nov2026 00:13:32.019] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_kinetic_field
+[30nov2026 00:13:32.021] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:boss_spawner
+[30nov2026 00:13:32.022] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:boss_spawner
+[30nov2026 00:13:32.023] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_ray_reflector
+[30nov2026 00:13:32.025] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:wip
+[30nov2026 00:13:32.026] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth
+[30nov2026 00:13:32.029] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_screen
+[30nov2026 00:13:32.031] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_sword
+[30nov2026 00:13:32.032] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_crush_attack
+[30nov2026 00:13:32.035] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_cannon
+[30nov2026 00:13:32.037] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_cannon_projectile
+[30nov2026 00:13:32.038] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_earthquake_part
+[30nov2026 00:13:32.039] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boulder_ice
+[30nov2026 00:13:32.041] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boulder_fire
+[30nov2026 00:13:32.042] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_platform
+[30nov2026 00:13:32.044] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_repair_crystal
+[30nov2026 00:13:32.047] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boss_spawner
+[30nov2026 00:13:32.049] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_warrior
+[30nov2026 00:13:32.049] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah
+[30nov2026 00:13:32.053] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah_no_core
+[30nov2026 00:13:32.055] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_ball
+[30nov2026 00:13:32.056] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_ball
+[30nov2026 00:13:32.057] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:justice_hammer
+[30nov2026 00:13:32.059] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_bird
+[30nov2026 00:13:32.061] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_bird
+[30nov2026 00:13:32.063] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah_bell
+[30nov2026 00:13:32.066] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:justitia
+[30nov2026 00:13:32.067] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_item
+[30nov2026 00:13:32.069] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist
+[30nov2026 00:13:32.071] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist
+[30nov2026 00:13:32.073] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist_flying
+[30nov2026 00:13:32.073] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [create_repair] Found status: UP_TO_DATE Current: 1.3.0 Target: null
+[30nov2026 00:13:32.076] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:divine_gear
+[30nov2026 00:13:32.077] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [camera] Starting version check at https://update.maxhenkel.de/forge/camera
+[30nov2026 00:13:32.080] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdlib:test
+[30nov2026 00:13:32.084] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdlib:test
+[30nov2026 00:13:32.087] [main/INFO] [com.finderfeed.fdlib.FDLib/]: FD Models loaded!
+[30nov2026 00:13:32.138] [main/INFO] [Supplementaries/]: Finished mod setup in: [24, 2, 0, 2, 0, 0, 12, 5, 1] ms
+[30nov2026 00:13:32.278] [modloading-worker-0/INFO] [STDOUT/]: [com.mrh0.createaddition.CreateAddition:postInit:136]: Create Crafts & Additions Initialized!
+[30nov2026 00:13:32.289] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [camera] Found status: AHEAD Current: 1.20.1-1.0.20 Target: null
+[30nov2026 00:13:32.289] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [refurbished_furniture] Starting version check at https://mrcrayfish.com/api/mod_update/forge/refurbished_furniture
+[30nov2026 00:13:32.299] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.blay09.mods.balm.forge.compat.hudinfo.ForgeJadeModCompat
+[30nov2026 00:13:32.307] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.camera.integration.waila.PluginCamera
+[30nov2026 00:13:32.308] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.blay09.mods.waystones.compat.JadeIntegration
+[30nov2026 00:13:32.308] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
+[30nov2026 00:13:32.317] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
+[30nov2026 00:13:32.320] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.core.CorePlugin
+[30nov2026 00:13:32.321] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.mehvahdjukaar.supplementaries.integration.JadeCompat
+[30nov2026 00:13:32.322] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.gravestone.integration.waila.PluginGraveStone
+[30nov2026 00:13:32.323] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.friendsunited.friendlyanimals.compat.jade.FriendlyAnimalsJadePlugin
+[30nov2026 00:13:32.323] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.geforcemods.securitycraft.compat.hudmods.JadeDataProvider
+[30nov2026 00:13:32.523] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[30nov2026 00:13:32.554] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
 com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
 	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?]
 	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?]
@@ -389,8 +390,8 @@ Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING
 	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:144) ~[gson-2.10.jar%2372!/:?]
 	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
 	... 6 more
-[28nov2026 14:02:55.108] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [framework] Starting version check at https://mrcrayfish.com/modupdatejson?id=framework
-[28nov2026 14:02:55.152] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
+[30nov2026 00:13:32.556] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [framework] Starting version check at https://mrcrayfish.com/modupdatejson?id=framework
+[30nov2026 00:13:32.595] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
 com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
 	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?]
 	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?]
@@ -405,39 +406,34 @@ Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING
 	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:144) ~[gson-2.10.jar%2372!/:?]
 	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
 	... 6 more
-[28nov2026 14:02:55.154] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [tradingpost] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/tradingpost.json
-[28nov2026 14:02:55.218] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[28nov2026 14:02:55.320] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [tradingpost] Found status: UP_TO_DATE Current: 8.0.2 Target: null
-[28nov2026 14:02:55.321] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [fastload] Starting version check at https://github.com/BumbleSoftware/Fastload/raw/Forge-1.20.1/updates.json
-[28nov2026 14:02:55.353] [main/WARN] [net.minecraftforge.common.ForgeHooks/WP]: The following mods have version differences that were not resolved:
-anyskin (version 0.1.0 -> MISSING)
-Things may not work well.
-[28nov2026 14:02:55.654] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23283!/assets/.mcassetsroot' uses unexpected schema
-[28nov2026 14:02:55.654] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23283!/data/.mcassetsroot' uses unexpected schema
-[28nov2026 14:02:55.700] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [fastload] Found status: UP_TO_DATE Current: 3.4.0 Target: null
-[28nov2026 14:02:55.701] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [reap] Starting version check at https://update.maxhenkel.de/forge/reap
-[28nov2026 14:02:55.745] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [reap] Found status: AHEAD Current: 1.20.1-1.1.2 Target: null
-[28nov2026 14:02:55.746] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [clumps] Starting version check at https://updates.blamejared.com/get?n=clumps&gv=1.20.1
-[28nov2026 14:02:55.799] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [clumps] Found status: BETA Current: 12.0.0.4 Target: 12.0.0.4
-[28nov2026 14:02:55.799] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [journeymap] Starting version check at https://forge.curseupdate.com/32274/journeymap
-[28nov2026 14:02:55.834] [main/INFO] [com.simibubi.create.Create/]: Created 448 recipes which will be injected into the game
-[28nov2026 14:02:55.838] [main/INFO] [com.simibubi.create.Create/]: Created 22 tags which will be injected into the game
-[28nov2026 14:02:55.870] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [journeymap] Found status: OUTDATED Current: 1.20.1-6.0.7 Target: 1.20.1-6.0.8
-[28nov2026 14:02:55.871] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [christmasfestivity] Starting version check at https://raw.githubusercontent.com/TheMillman/ChristmasFestivity/main/update.json
-[28nov2026 14:02:55.884] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [christmasfestivity] Found status: BETA Current: 1.20.1-1.6.3-forge Target: null
-[28nov2026 14:02:55.885] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzlesaccessapi] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/puzzlesaccessapi.json
-[28nov2026 14:02:55.901] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzlesaccessapi] Found status: BETA Current: 20.1.1 Target: null
-[28nov2026 14:02:55.902] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[28nov2026 14:02:55.903] [main/WARN] [net.minecraft.server.MinecraftServer/]: Missing data pack mod:anyskin
-[28nov2026 14:02:55.945] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [supplementaries]: [net.mehvahdjukaar.supplementaries.dynamicpack.ServerDynamicResourcesGenerator@3aa84b4]
-[28nov2026 14:02:55.946] [main/INFO] [Moonlight/]: Generating runtime assets for pack Supplementaries Generated Pack (supplementaries)
-[28nov2026 14:02:55.999] [main/INFO] [Supplementaries/]: Generated runtime SERVER_DATA for pack Supplementaries Generated Pack (supplementaries) in: 52 ms (multithreaded)
-[28nov2026 14:02:55.999] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 54 ms
-[28nov2026 14:02:56.074] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
-[28nov2026 14:02:56.074] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [cofh_core] Starting version check at https://raw.github.com/cofh/version/main/cofh_core/update.json
-[28nov2026 14:02:56.526] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [cofh_core] Found status: AHEAD Current: 11.0.2 Target: null
-[28nov2026 14:02:56.526] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [supplementaries] Starting version check at https://raw.githubusercontent.com/MehVahdJukaar/Supplementaries/1.20/forge/update.json
-[28nov2026 14:02:56.541] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
+[30nov2026 00:13:32.597] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [tradingpost] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/tradingpost.json
+[30nov2026 00:13:32.769] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [tradingpost] Found status: UP_TO_DATE Current: 8.0.2 Target: null
+[30nov2026 00:13:32.769] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [fastload] Starting version check at https://github.com/BumbleSoftware/Fastload/raw/Forge-1.20.1/updates.json
+[30nov2026 00:13:33.103] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [fastload] Found status: UP_TO_DATE Current: 3.4.0 Target: null
+[30nov2026 00:13:33.125] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [reap] Starting version check at https://update.maxhenkel.de/forge/reap
+[30nov2026 00:13:33.169] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [reap] Found status: AHEAD Current: 1.20.1-1.1.2 Target: null
+[30nov2026 00:13:33.169] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [clumps] Starting version check at https://updates.blamejared.com/get?n=clumps&gv=1.20.1
+[30nov2026 00:13:33.215] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [clumps] Found status: BETA Current: 12.0.0.4 Target: 12.0.0.4
+[30nov2026 00:13:33.216] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [journeymap] Starting version check at https://forge.curseupdate.com/32274/journeymap
+[30nov2026 00:13:33.287] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [journeymap] Found status: OUTDATED Current: 1.20.1-6.0.7 Target: 1.20.1-6.0.8
+[30nov2026 00:13:33.287] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [christmasfestivity] Starting version check at https://raw.githubusercontent.com/TheMillman/ChristmasFestivity/main/update.json
+[30nov2026 00:13:33.467] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23283!/assets/.mcassetsroot' uses unexpected schema
+[30nov2026 00:13:33.468] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23283!/data/.mcassetsroot' uses unexpected schema
+[30nov2026 00:13:33.478] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [christmasfestivity] Found status: BETA Current: 1.20.1-1.6.3-forge Target: null
+[30nov2026 00:13:33.479] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzlesaccessapi] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/puzzlesaccessapi.json
+[30nov2026 00:13:33.494] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzlesaccessapi] Found status: BETA Current: 20.1.1 Target: null
+[30nov2026 00:13:33.495] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[30nov2026 00:13:33.642] [main/INFO] [com.simibubi.create.Create/]: Created 448 recipes which will be injected into the game
+[30nov2026 00:13:33.647] [main/INFO] [com.simibubi.create.Create/]: Created 22 tags which will be injected into the game
+[30nov2026 00:13:33.675] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
+[30nov2026 00:13:33.675] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [cofh_core] Starting version check at https://raw.github.com/cofh/version/main/cofh_core/update.json
+[30nov2026 00:13:33.778] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [supplementaries]: [net.mehvahdjukaar.supplementaries.dynamicpack.ServerDynamicResourcesGenerator@1352d951]
+[30nov2026 00:13:33.779] [main/INFO] [Moonlight/]: Generating runtime assets for pack Supplementaries Generated Pack (supplementaries)
+[30nov2026 00:13:33.833] [main/INFO] [Supplementaries/]: Generated runtime SERVER_DATA for pack Supplementaries Generated Pack (supplementaries) in: 52 ms (multithreaded)
+[30nov2026 00:13:33.833] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 54 ms
+[30nov2026 00:13:34.122] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [cofh_core] Found status: AHEAD Current: 11.0.2 Target: null
+[30nov2026 00:13:34.122] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [supplementaries] Starting version check at https://raw.githubusercontent.com/MehVahdJukaar/Supplementaries/1.20/forge/update.json
+[30nov2026 00:13:34.136] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
 com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was NUMBER at line 1 column 4 path $
 	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?]
 	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?]
@@ -452,18 +448,18 @@ Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was NUMBER
 	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:144) ~[gson-2.10.jar%2372!/:?]
 	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
 	... 6 more
-[28nov2026 14:02:56.543] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simpleores] Starting version check at https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.20/update.json
-[28nov2026 14:02:56.707] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simpleores] Found status: UP_TO_DATE Current: 1.20.1-6.0.0.3 Target: null
-[28nov2026 14:02:56.707] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [gravestone] Starting version check at https://update.maxhenkel.de/forge/gravestone
-[28nov2026 14:02:56.750] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [gravestone] Found status: AHEAD Current: 1.20.1-1.0.35 Target: null
-[28nov2026 14:02:56.751] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [securitycraft] Starting version check at https://www.github.com/Geforce132/SecurityCraft/raw/master/Updates/Forge.json
-[28nov2026 14:02:56.949] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [securitycraft] Found status: UP_TO_DATE Current: 1.10.2.1 Target: null
-[28nov2026 14:02:56.949] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzleslib] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/puzzleslib.json
-[28nov2026 14:02:56.965] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzleslib] Found status: OUTDATED Current: 8.1.32 Target: 8.1.36
-[28nov2026 14:02:57.418] [main/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
-[28nov2026 14:02:57.557] [Worker-Main-9/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag supplementaries:tipped_spikes_blacklist as it is missing following references: minecraft:oozing (from supplementaries-1.20-3.1.30.jar), 
+[30nov2026 00:13:34.138] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simpleores] Starting version check at https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.20/update.json
+[30nov2026 00:13:34.330] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simpleores] Found status: UP_TO_DATE Current: 1.20.1-6.0.0.3 Target: null
+[30nov2026 00:13:34.330] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [gravestone] Starting version check at https://update.maxhenkel.de/forge/gravestone
+[30nov2026 00:13:34.375] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [gravestone] Found status: AHEAD Current: 1.20.1-1.0.35 Target: null
+[30nov2026 00:13:34.375] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [securitycraft] Starting version check at https://www.github.com/Geforce132/SecurityCraft/raw/master/Updates/Forge.json
+[30nov2026 00:13:34.760] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [securitycraft] Found status: UP_TO_DATE Current: 1.10.2.1 Target: null
+[30nov2026 00:13:34.760] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzleslib] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/puzzleslib.json
+[30nov2026 00:13:34.937] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzleslib] Found status: OUTDATED Current: 8.1.32 Target: 8.1.36
+[30nov2026 00:13:35.406] [main/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
+[30nov2026 00:13:35.546] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag supplementaries:tipped_spikes_blacklist as it is missing following references: minecraft:oozing (from supplementaries-1.20-3.1.30.jar), 
 	minecraft:infested (from supplementaries-1.20-3.1.30.jar)
-[28nov2026 14:02:57.959] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamricecrop
+[30nov2026 00:13:36.046] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamricecrop
 java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamricecrop
 	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -508,7 +504,7 @@ java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamricecrop
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.012] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/tomato_crop
+[30nov2026 00:13:36.135] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/tomato_crop
 java.lang.IllegalArgumentException: Can't find block croptopia:tomato_crop
 	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -553,7 +549,7 @@ java.lang.IllegalArgumentException: Can't find block croptopia:tomato_crop
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.055] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/onion_crop
+[30nov2026 00:13:36.195] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/onion_crop
 java.lang.IllegalArgumentException: Can't find block croptopia:onion_crop
 	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -598,7 +594,7 @@ java.lang.IllegalArgumentException: Can't find block croptopia:onion_crop
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.088] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/soggygarden
+[30nov2026 00:13:36.230] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/soggygarden
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'pamhc2crops:asparagusitem'
 	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -649,7 +645,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.192] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:culinarycompat:blocks/ae2_kitchen_station
+[30nov2026 00:13:36.295] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:culinarycompat:blocks/ae2_kitchen_station
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'culinarycompat:ae2_kitchen_station'
 	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -700,7 +696,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.221] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/windygarden
+[30nov2026 00:13:36.358] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/windygarden
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'pamhc2crops:amaranthitem'
 	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -751,7 +747,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.224] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamtomatocrop
+[30nov2026 00:13:36.361] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamtomatocrop
 java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamtomatocrop
 	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -796,7 +792,7 @@ java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamtomatocrop
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.257] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/rice_crop
+[30nov2026 00:13:36.404] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/rice_crop
 java.lang.IllegalArgumentException: Can't find block croptopia:rice_crop
 	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -841,7 +837,7 @@ java.lang.IllegalArgumentException: Can't find block croptopia:rice_crop
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.269] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/cabbage_crop
+[30nov2026 00:13:36.419] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/cabbage_crop
 java.lang.IllegalArgumentException: Can't find block croptopia:cabbage_crop
 	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -886,7 +882,7 @@ java.lang.IllegalArgumentException: Can't find block croptopia:cabbage_crop
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.283] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamcabbagecrop
+[30nov2026 00:13:36.435] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamcabbagecrop
 java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamcabbagecrop
 	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -931,7 +927,7 @@ java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamcabbagecrop
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.287] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/shadedgarden
+[30nov2026 00:13:36.438] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/shadedgarden
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'pamhc2crops:beanitem'
 	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -982,7 +978,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.291] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/frostgarden
+[30nov2026 00:13:36.444] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/frostgarden
 com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'pamhc2crops:broccoliitem'
 	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -1033,7 +1029,7 @@ com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown st
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.309] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamonioncrop
+[30nov2026 00:13:36.461] [Worker-Main-5/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamonioncrop
 java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamonioncrop
 	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
@@ -1078,108 +1074,278 @@ java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamonioncrop
 	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[28nov2026 14:02:58.385] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/electrum_ingot recipe (createaddition:rolling/electrum_ingot) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.410] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/blackboard_clear as it's serializer returned null
-[28nov2026 14:02:58.418] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:shaped_water_bottle: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:water_bottle'
-[28nov2026 14:02:58.473] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/flag_dye as it's serializer returned null
-[28nov2026 14:02:58.487] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/brass_ingot recipe (createaddition:rolling/brass_ingot) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.508] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/iron_ingot recipe (createaddition:rolling/iron_ingot) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.509] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:melonpieitem: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:melonpieitem'
-[28nov2026 14:02:58.519] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/copper_ingot recipe (createaddition:rolling/copper_ingot) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.547] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:honeymuffinitem: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:honeymuffinitem'
-[28nov2026 14:02:58.579] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/gold_ingot recipe (createaddition:rolling/gold_ingot) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.581] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/straw recipe (createaddition:rolling/straw) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.587] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:nether_star_cake: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:nether_star_cake'
-[28nov2026 14:02:58.597] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:blt: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:blt'
-[28nov2026 14:02:58.681] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/electrum_plate recipe (createaddition:rolling/electrum_plate) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.701] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:caramelcupcakeitem_x4: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:caramelcupcakeitem'
-[28nov2026 14:02:58.732] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:the_big_breakfast: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:hashed_brown'
-[28nov2026 14:02:58.734] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/copper_plate recipe (createaddition:rolling/copper_plate) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.742] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/flag_clear as it's serializer returned null
-[28nov2026 14:02:58.754] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/iron_plate recipe (createaddition:rolling/iron_plate) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.802] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/gold_plate recipe (createaddition:rolling/gold_plate) specified a duration. Durations have no impact on this type of recipe.
-[28nov2026 14:02:58.817] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:shaped_potato_soup: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:potato_soup'
-[28nov2026 14:02:58.824] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 36 recipes
-[28nov2026 14:02:58.873] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_drinks: Expected item to be an item, was unknown string 'croptopia:beer'
-[28nov2026 14:02:58.905] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_food: Expected item to be an item, was unknown string 'croptopia:supreme_pizza'
-[28nov2026 14:02:58.910] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_jungle: Expected item to be an item, was unknown string 'croptopia:coffee_seed'
-[28nov2026 14:02:58.912] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_forest: Expected item to be an item, was unknown string 'croptopia:celery_seed'
-[28nov2026 14:02:58.922] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_all: Expected item to be an item, was unknown string 'croptopia:turnip_seed'
-[28nov2026 14:02:58.978] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_plains: Expected item to be an item, was unknown string 'croptopia:broccoli_seed'
-[28nov2026 14:02:59.013] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 5257 advancements
-[28nov2026 14:02:59.019] [main/INFO] [top.theillusivec4.curios.Curios/]: Loaded 11 curio slots
-[28nov2026 14:02:59.023] [main/INFO] [top.theillusivec4.curios.Curios/]: Loaded 11 curio entities
-[28nov2026 14:02:59.056] [main/INFO] [Supplementaries/]: Loaded 27 flute songs
-[28nov2026 14:02:59.136] [main/INFO] [Moonlight/]: Applied 18 data villager trades
-[28nov2026 14:02:59.210] [main/INFO] [Supplementaries/]: Finished additional setup in 0 ms
-[28nov2026 14:02:59.233] [main/WARN] [ModernFix/]: Initial datapack load took 3.365 s
-[28nov2026 14:03:00.083] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
-[28nov2026 14:03:00.084] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
-[28nov2026 14:03:00.087] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
-[28nov2026 14:03:00.089] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
-[28nov2026 14:03:00.195] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
-[28nov2026 14:03:00.213] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
-[28nov2026 14:03:00.357] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[28nov2026 14:03:00.357] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
-[28nov2026 14:03:00.358] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[28nov2026 14:03:00.358] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
-[28nov2026 14:03:00.429] [Server thread/INFO] [Puzzles Lib/]: Loading server config for tradingpost
-[28nov2026 14:03:00.433] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
-[28nov2026 14:03:00.589] [Server thread/INFO] [Framework/]: Loading server configs...
-[28nov2026 14:03:01.293] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
-[28nov2026 14:03:01.294] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
-[28nov2026 14:03:01.295] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
-[28nov2026 14:03:01.702] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
-[28nov2026 14:03:03.498] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 2664299384 ms
-[28nov2026 14:03:03.499] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (3.122s)! For help, type "help"
-[28nov2026 14:03:03.500] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting remote control listener
-[28nov2026 14:03:03.503] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener started
-[28nov2026 14:03:03.504] [Server thread/INFO] [net.minecraft.server.rcon.thread.RconThread/]: RCON running on 0.0.0.0:25575
-[28nov2026 14:03:03.571] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
-[28nov2026 14:03:03.603] [Server thread/INFO] [QuickSkin/]: Quick Skin accepts skins and capes up to 16384 KiB per texture (maxTextureUploadKilobytes in quickskin-server.json)
-[28nov2026 14:03:03.679] [Server thread/INFO] [journeymap/]: Loaded null for service interface journeymap.api.services.WebMapService
-[28nov2026 14:03:03.680] [Server thread/INFO] [journeymap/]: Loaded journeymap.common.helpers.ForgeClientHooks@348098b0 for service interface journeymap.api.services.ClientPlatformService
-[28nov2026 14:03:03.682] [Server thread/INFO] [journeymap/]: Loaded journeymap.common.helpers.ForgeHooks@104e3976 for service interface journeymap.api.services.CommonPlatformService
-[28nov2026 14:03:03.696] [Server thread/INFO] [journeymap/]: Found @JourneyMapPlugin: journeymap.api.plugins.LoadedChunkOverlayPlugin
-[28nov2026 14:03:03.706] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:auto_save
-[28nov2026 14:03:03.707] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:resend_request
-[28nov2026 14:03:03.707] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:restrict_game_type
-[28nov2026 14:03:03.708] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:restrict_movement
-[28nov2026 14:03:03.709] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:timeout
-[28nov2026 14:03:07.083] [Server thread/INFO] [com.cupboard.Cupboard/]: Loaded config for: farsight.json
-[28nov2026 14:03:07.136] [Server thread/INFO] [journeymap/]: Initialized IJourneyMapPlugin as:journeymap.api.plugins.LoadedChunkOverlayPlugin: for:journeymap_chunk_overlay
-[28nov2026 14:03:07.201] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD configs...
-[28nov2026 14:03:07.201] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdbosses:bosses
-[28nov2026 14:03:07.213] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdbosses:bosses_clientside
-[28nov2026 14:03:07.214] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdlib:test
-[28nov2026 14:03:07.215] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdlib:fdlib_client
-[28nov2026 14:03:07.215] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loaded FD configs.
-[28nov2026 14:03:07.331] [Server thread/WARN] [ModernFix/]: Dedicated server took 33.031 seconds to load
-[28nov2026 14:12:28.385] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Mastonmo[/127.0.0.1:17624] logged in with entity id 218 at (5.494266921662444, 78.0, -14.361855976025272)
-[28nov2026 14:12:28.463] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Mastonmo
-[28nov2026 14:12:28.598] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  joined the game
-[28nov2026 14:12:28.975] [Server thread/INFO] [Jade/]: Syncing config to Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c)
-[28nov2026 14:12:29.607] [Server thread/INFO] [pingwheel/]: Channel update: Mastonmo -> default
-[28nov2026 14:12:29.714] [Netty Server IO #2/INFO] [simplelogin/]: Player mastonmo has successfully logged in.
-[28nov2026 14:12:29.750] [Server thread/INFO] [journeymap/]: JourneyMap client version for Mastonmo: 6.0.7 (server version: 6.0.7)
-[28nov2026 14:12:40.405] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Creative Mode]
-[28nov2026 14:12:45.094] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
-[28nov2026 14:12:45.094] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
-[28nov2026 14:14:52.834] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
-[28nov2026 14:14:52.912] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[28nov2026 14:14:52.913] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[28nov2026 14:14:52.913] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[28nov2026 14:14:52.954] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[28nov2026 14:14:53.239] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[28nov2026 14:14:53.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[28nov2026 14:14:53.275] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[28nov2026 14:14:53.276] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[28nov2026 14:14:53.276] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[28nov2026 14:14:53.277] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
-[28nov2026 14:14:53.491] [Server thread/INFO] [simplelogin/]: Shutting down player login handler
-[28nov2026 14:14:53.492] [Server thread/INFO] [simplelogin/]: Disabling all plugins
-[28nov2026 14:14:53.493] [Server thread/INFO] [simplelogin/]: Saving all entries
-[28nov2026 14:14:53.494] [Server thread/INFO] [Framework/]: Unloading server configs...
-[28nov2026 14:14:53.495] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
-[28nov2026 14:14:53.497] [Server thread/INFO] [Framework/]: Finished unloading server configs
-[28nov2026 14:14:53.529] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped
+[30nov2026 00:13:36.536] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/electrum_ingot recipe (createaddition:rolling/electrum_ingot) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.551] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/blackboard_clear as it's serializer returned null
+[30nov2026 00:13:36.556] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:shaped_water_bottle: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:water_bottle'
+[30nov2026 00:13:36.590] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/flag_dye as it's serializer returned null
+[30nov2026 00:13:36.598] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/brass_ingot recipe (createaddition:rolling/brass_ingot) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.612] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/iron_ingot recipe (createaddition:rolling/iron_ingot) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.613] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:melonpieitem: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:melonpieitem'
+[30nov2026 00:13:36.619] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/copper_ingot recipe (createaddition:rolling/copper_ingot) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.636] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:honeymuffinitem: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:honeymuffinitem'
+[30nov2026 00:13:36.656] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/gold_ingot recipe (createaddition:rolling/gold_ingot) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.658] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/straw recipe (createaddition:rolling/straw) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.664] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:nether_star_cake: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:nether_star_cake'
+[30nov2026 00:13:36.674] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:blt: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:blt'
+[30nov2026 00:13:36.738] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/electrum_plate recipe (createaddition:rolling/electrum_plate) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.752] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:caramelcupcakeitem_x4: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:caramelcupcakeitem'
+[30nov2026 00:13:36.782] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:the_big_breakfast: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:hashed_brown'
+[30nov2026 00:13:36.783] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/copper_plate recipe (createaddition:rolling/copper_plate) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.792] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/flag_clear as it's serializer returned null
+[30nov2026 00:13:36.800] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/iron_plate recipe (createaddition:rolling/iron_plate) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.844] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/gold_plate recipe (createaddition:rolling/gold_plate) specified a duration. Durations have no impact on this type of recipe.
+[30nov2026 00:13:36.856] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:shaped_potato_soup: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:potato_soup'
+[30nov2026 00:13:36.861] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 36 recipes
+[30nov2026 00:13:36.906] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_drinks: Expected item to be an item, was unknown string 'croptopia:beer'
+[30nov2026 00:13:36.933] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_food: Expected item to be an item, was unknown string 'croptopia:supreme_pizza'
+[30nov2026 00:13:36.937] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_jungle: Expected item to be an item, was unknown string 'croptopia:coffee_seed'
+[30nov2026 00:13:36.938] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_forest: Expected item to be an item, was unknown string 'croptopia:celery_seed'
+[30nov2026 00:13:36.946] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_all: Expected item to be an item, was unknown string 'croptopia:turnip_seed'
+[30nov2026 00:13:36.999] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_plains: Expected item to be an item, was unknown string 'croptopia:broccoli_seed'
+[30nov2026 00:13:37.029] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 5257 advancements
+[30nov2026 00:13:37.036] [main/INFO] [top.theillusivec4.curios.Curios/]: Loaded 11 curio slots
+[30nov2026 00:13:37.040] [main/INFO] [top.theillusivec4.curios.Curios/]: Loaded 11 curio entities
+[30nov2026 00:13:37.078] [main/INFO] [Supplementaries/]: Loaded 27 flute songs
+[30nov2026 00:13:37.152] [main/INFO] [Moonlight/]: Applied 18 data villager trades
+[30nov2026 00:13:37.226] [main/INFO] [Supplementaries/]: Finished additional setup in 0 ms
+[30nov2026 00:13:37.246] [main/WARN] [ModernFix/]: Initial datapack load took 3.567 s
+[30nov2026 00:13:38.260] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
+[30nov2026 00:13:38.260] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[30nov2026 00:13:38.262] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[30nov2026 00:13:38.263] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[30nov2026 00:13:38.312] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
+[30nov2026 00:13:38.324] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
+[30nov2026 00:13:38.502] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[30nov2026 00:13:38.502] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
+[30nov2026 00:13:38.505] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[30nov2026 00:13:38.505] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
+[30nov2026 00:13:38.585] [Server thread/INFO] [Puzzles Lib/]: Loading server config for tradingpost
+[30nov2026 00:13:38.600] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
+[30nov2026 00:13:38.723] [Server thread/INFO] [Framework/]: Loading server configs...
+[30nov2026 00:13:38.808] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[30nov2026 00:13:39.409] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[30nov2026 00:13:39.410] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[30nov2026 00:13:39.676] [Netty Server IO #2/INFO] [net.minecraftforge.server.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
+[30nov2026 00:13:39.676] [Netty Server IO #1/INFO] [net.minecraftforge.server.ServerLifecycleHooks/SERVERHOOKS]: Disconnecting Player (server is still starting): literal{Server is still starting! Please wait before reconnecting.}
+[30nov2026 00:13:39.906] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[30nov2026 00:13:41.704] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 2787348974 ms
+[30nov2026 00:13:41.705] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (3.167s)! For help, type "help"
+[30nov2026 00:13:41.706] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting remote control listener
+[30nov2026 00:13:41.709] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener started
+[30nov2026 00:13:41.709] [Server thread/INFO] [net.minecraft.server.rcon.thread.RconThread/]: RCON running on 0.0.0.0:25575
+[30nov2026 00:13:41.756] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[30nov2026 00:13:41.776] [Server thread/INFO] [QuickSkin/]: Quick Skin accepts skins and capes up to 16384 KiB per texture (maxTextureUploadKilobytes in quickskin-server.json)
+[30nov2026 00:13:41.830] [Server thread/INFO] [QuickSkin/]: Quick Skin shares the saved appearance of 3 players who are not connected
+[30nov2026 00:13:41.882] [Server thread/INFO] [journeymap/]: Loaded null for service interface journeymap.api.services.WebMapService
+[30nov2026 00:13:41.884] [Server thread/INFO] [journeymap/]: Loaded journeymap.common.helpers.ForgeClientHooks@24d906f4 for service interface journeymap.api.services.ClientPlatformService
+[30nov2026 00:13:41.886] [Server thread/INFO] [journeymap/]: Loaded journeymap.common.helpers.ForgeHooks@3507a3c6 for service interface journeymap.api.services.CommonPlatformService
+[30nov2026 00:13:41.895] [Server thread/INFO] [journeymap/]: Found @JourneyMapPlugin: journeymap.api.plugins.LoadedChunkOverlayPlugin
+[30nov2026 00:13:41.910] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:auto_save
+[30nov2026 00:13:41.911] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:resend_request
+[30nov2026 00:13:41.912] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:restrict_game_type
+[30nov2026 00:13:41.912] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:restrict_movement
+[30nov2026 00:13:41.913] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:timeout
+[30nov2026 00:13:44.887] [Server thread/INFO] [com.cupboard.Cupboard/]: Loaded config for: farsight.json
+[30nov2026 00:13:45.091] [Server thread/INFO] [journeymap/]: Initialized IJourneyMapPlugin as:journeymap.api.plugins.LoadedChunkOverlayPlugin: for:journeymap_chunk_overlay
+[30nov2026 00:13:45.291] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD configs...
+[30nov2026 00:13:45.291] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdbosses:bosses
+[30nov2026 00:13:45.307] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdbosses:bosses_clientside
+[30nov2026 00:13:45.314] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdlib:test
+[30nov2026 00:13:45.321] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdlib:fdlib_client
+[30nov2026 00:13:45.328] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loaded FD configs.
+[30nov2026 00:13:45.441] [Server thread/WARN] [ModernFix/]: Dedicated server took 42.555 seconds to load
+[30nov2026 00:13:51.298] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: RedVicky03[/26.170.166.119:55111] logged in with entity id 216 at (2.725219906852915, 78.0, -18.595084180065214)
+[30nov2026 00:13:51.343] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player RedVicky03
+[30nov2026 00:13:51.393] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  joined the game
+[30nov2026 00:13:51.608] [Server thread/INFO] [Jade/]: Syncing config to RedVicky03 (102e3b1a-e463-3558-8846-9d0a7aa9fe1e)
+[30nov2026 00:13:51.864] [Server thread/INFO] [pingwheel/]: Channel update: RedVicky03 -> default
+[30nov2026 00:13:52.224] [Netty Server IO #3/INFO] [simplelogin/]: Player redvicky03 has successfully logged in.
+[30nov2026 00:13:52.229] [Server thread/INFO] [journeymap/]: JourneyMap client version for RedVicky03: 6.0.7 (server version: 6.0.7)
+[30nov2026 00:14:08.543] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Mastonmo[/127.0.0.1:42762] logged in with entity id 250 at (7.6543258691665095, 78.0, -18.35059158504021)
+[30nov2026 00:14:08.562] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Mastonmo
+[30nov2026 00:14:08.588] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  joined the game
+[30nov2026 00:14:08.699] [Server thread/INFO] [Jade/]: Syncing config to Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c)
+[30nov2026 00:14:08.971] [Server thread/INFO] [pingwheel/]: Channel update: Mastonmo -> default
+[30nov2026 00:14:09.044] [Netty Server IO #4/INFO] [simplelogin/]: Player mastonmo has successfully logged in.
+[30nov2026 00:14:09.056] [Server thread/INFO] [journeymap/]: JourneyMap client version for Mastonmo: 6.0.7 (server version: 6.0.7)
+[30nov2026 00:14:17.240] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:64017] logged in with entity id 258 at (11.098372580272502, 78.0, -15.457040471212878)
+[30nov2026 00:14:17.259] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
+[30nov2026 00:14:17.279] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
+[30nov2026 00:14:17.345] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
+[30nov2026 00:14:17.905] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
+[30nov2026 00:14:17.969] [Netty Server IO #5/INFO] [simplelogin/]: Player goldensio has successfully logged in.
+[30nov2026 00:14:17.970] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
+[30nov2026 00:14:22.821] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [RedVicky03 ➁ : Set own game mode to Creative Mode]
+[30nov2026 00:14:31.553] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Creative Mode]
+[30nov2026 00:14:41.095] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.143] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.193] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.243] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.293] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.343] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.393] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.444] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.492] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.543] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.593] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.643] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.692] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.742] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.793] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.843] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.893] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.945] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:41.993] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.043] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.093] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.143] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.193] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.243] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.294] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.343] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.394] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.444] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.505] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.544] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.593] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.643] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.693] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.743] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.794] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.843] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.893] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.943] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:42.993] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.042] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.093] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.144] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.193] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.242] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.292] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.342] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.392] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.444] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.543] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.594] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.643] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.692] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.743] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.793] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.844] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.893] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.943] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:43.993] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.043] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.093] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.143] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.195] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.244] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.293] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.344] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.393] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.443] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.545] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.593] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.643] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.693] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.743] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.794] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.843] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.893] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.945] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:44.993] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.042] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.093] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.143] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.193] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.243] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.293] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.344] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.393] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.443] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.494] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.543] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:14:45.593] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:15:17.322] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Spectator Mode]
+[30nov2026 00:15:19.687] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Creative Mode]
+[30nov2026 00:15:35.820] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set the time to 1000]
+[30nov2026 00:17:12.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:13.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:14.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:15.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:16.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:17.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:18.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:19.494] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:20.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:21.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:22.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:23.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:24.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:25.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:26.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:27.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:28.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:29.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:17:30.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [@: Displaying particle minecraft:snowflake]
+[30nov2026 00:19:09.630] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Gamerule commandBlockOutput is now set to: false]
+[30nov2026 00:21:47.517] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[30nov2026 00:21:52.079] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Creative Mode]
+[30nov2026 00:26:35.049] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set the time to 1000]
+[30nov2026 00:29:01.233] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set the weather to clear]
+[30nov2026 00:30:45.552] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Summoned new Armor Stand]
+[30nov2026 00:36:20.690] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set the time to 1000]
+[30nov2026 00:37:17.408] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  has made the advancement [Bonfire Lit]
+[30nov2026 00:49:24.402] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Gave 1 [Pirate Shop Token] to Goldensio ➄ ]
+[30nov2026 00:50:23.369] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Gave 1 [Christmas Hat] to Mastonmo ➁ ]
+[30nov2026 00:51:06.692] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Summoned new Zombie]
+[30nov2026 00:51:32.316] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Summoned new Creeper]
+[30nov2026 00:51:38.859] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Monster Hunter]
+[30nov2026 00:52:16.220] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Summoned new Pig]
+[30nov2026 00:53:33.877] [Server thread/INFO] [net.minecraft.server.commands.LocateCommand/]: Locating element minecraft:snowy_taiga took 1423 ms
+[30nov2026 00:55:03.024] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[30nov2026 00:55:06.654] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Creative Mode]
+[30nov2026 00:56:06.630] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set the time to 13000]
+[30nov2026 00:56:14.200] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[30nov2026 00:56:26.156] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Creative Mode]
+[30nov2026 00:56:28.926] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set the time to 200]
+[30nov2026 00:56:35.384] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[30nov2026 00:56:36.381] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set the time to 18000]
+[30nov2026 00:56:54.832] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Creative Mode]
+[30nov2026 00:57:46.275] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set the time to 1000]
+[30nov2026 00:59:55.418] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[30nov2026 01:00:20.478] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Applied effect Night Vision to Mastonmo ➁ ]
+[30nov2026 01:00:33.916] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Creative Mode]
+[30nov2026 01:00:38.814] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[30nov2026 01:00:42.074] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 40.393469358743,97.6073484623345,-109.31799918831194
+[30nov2026 01:00:42.083] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 40.393469358743,97.6073484623345,-109.31799918831194
+[30nov2026 01:00:42.091] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 40.393469358743,97.6073484623345,-109.31799918831194
+[30nov2026 01:00:44.535] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Creative Mode]
+[30nov2026 01:05:22.259] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 lost connection: Disconnected
+[30nov2026 01:05:22.260] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  left the game
+[30nov2026 01:09:44.843] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Spectator Mode]
+[30nov2026 01:09:45.654] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Survival Mode]
+[30nov2026 01:10:25.000] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[30nov2026 01:10:25.000] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[30nov2026 01:10:28.148] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
+[30nov2026 01:10:28.148] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
+[30nov2026 01:10:32.047] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
+[30nov2026 01:10:32.127] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[30nov2026 01:10:32.128] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[30nov2026 01:10:32.128] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[30nov2026 01:10:32.175] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[30nov2026 01:10:32.553] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[30nov2026 01:10:32.555] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[30nov2026 01:10:32.591] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[30nov2026 01:10:32.591] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[30nov2026 01:10:32.591] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[30nov2026 01:10:32.592] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[30nov2026 01:10:32.938] [Server thread/INFO] [simplelogin/]: Shutting down player login handler
+[30nov2026 01:10:32.938] [Server thread/INFO] [simplelogin/]: Disabling all plugins
+[30nov2026 01:10:32.940] [Server thread/INFO] [simplelogin/]: Saving all entries
+[30nov2026 01:10:32.942] [Server thread/INFO] [Framework/]: Unloading server configs...
+[30nov2026 01:10:32.944] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[30nov2026 01:10:32.947] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[30nov2026 01:10:32.988] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped
