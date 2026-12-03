@@ -1,11 +1,6 @@
 {
   "schema": 1,
   "players": {
-    "4a8c4311-b682-335c-b668-14ef8142a922": {
-      "nickname": "",
-      "name": "Goldensio",
-      "lastSeen": 1795994057341
-    },
     "92c2d1cc-d41b-3467-9a9a-15256e42060c": {
       "nickname": "",
       "name": "Mastonmo",
@@ -15,6 +10,11 @@
       "nickname": "",
       "name": "RedVicky03",
       "lastSeen": 1796043475783
+    },
+    "4a8c4311-b682-335c-b668-14ef8142a922": {
+      "nickname": "",
+      "name": "Goldensio",
+      "lastSeen": 1796253353694
     }
   }
 }
