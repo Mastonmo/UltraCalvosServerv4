@@ -1,1211 +1,355 @@
-[03dic2026 00:10:26.660] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
-[03dic2026 00:10:26.671] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 25.0.5.0.3 by Oracle Corporation; OS Windows 10 arch amd64 version 10.0
-[03dic2026 00:10:32.409] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
-[03dic2026 00:10:32.518] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
-[03dic2026 00:10:33.445] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Locator {mods folder locator at D:\Serv minecraft\UltraCalvos Server v4\mods} returned 1 files which are client-side-only mods, but we're on a dedicated server. They will be skipped!
-[03dic2026 00:10:33.698] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.28\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
-[03dic2026 00:10:33.800] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.28\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[03dic2026 00:10:33.862] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.28\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[03dic2026 00:10:33.936] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file D:\Serv minecraft\UltraCalvos Server v4\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.28\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[03dic2026 00:10:34.893] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: terrablender. Using Mod File: D:\Serv minecraft\UltraCalvos Server v4\mods\TerraBlender-forge-1.20.1-3.0.1.10.jar
-[03dic2026 00:10:34.894] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 21 dependencies adding them to mods collection
-[03dic2026 00:10:34.907] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFile/]: fdbosses-3.2-1.20.1.jar contains an invalid 'accessTransformers' TOML entry. Should be e.g. accessTransformers = ["META-INF/accesstransformer.cfg", "META-INF/extra_at.cfg"] or accessTransformers = [] for no ATs. Falling back to default.
-[03dic2026 00:10:34.941] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFile/]: fdlib-1.0.9-1.20.1.jar contains an invalid 'accessTransformers' TOML entry. Should be e.g. accessTransformers = ["META-INF/accesstransformer.cfg", "META-INF/extra_at.cfg"] or accessTransformers = [] for no ATs. Falling back to default.
-[03dic2026 00:10:37.767] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[03dic2026 00:10:37.784] [main/ERROR] [mixin/]: Mixin config gravestonecurioscompat.mixins.json does not specify "minVersion" property
-[03dic2026 00:10:38.089] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [de.maxhenkel.camera.MixinConnector]
-[03dic2026 00:10:38.090] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments []
-[03dic2026 00:10:38.482] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.27.92+mc1.20.1: 110 options available, 0 override(s) found
-[03dic2026 00:10:38.483] [main/INFO] [ModernFix/]: Applying Nashorn fix
-[03dic2026 00:10:38.509] [main/INFO] [ModernFix/]: Applied Forge config corruption patch
-[03dic2026 00:10:38.582] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 147 options available, 0 override(s) found
-[03dic2026 00:10:38.736] [main/WARN] [mixin/]: Reference map 'trashslot.refmap.json' for trashslot.mixins.json could not be read. If this is a development environment you can ignore this message
-[03dic2026 00:10:38.744] [main/WARN] [mixin/]: Reference map 'puzzlesaccessapi.common.refmap.json' for puzzlesaccessapi.common.mixins.json could not be read. If this is a development environment you can ignore this message
-[03dic2026 00:10:39.033] [main/WARN] [mixin/]: Reference map 'mes-forge-refmap.json' for mes-forge.mixins.json could not be read. If this is a development environment you can ignore this message
-[03dic2026 00:10:39.039] [main/WARN] [mixin/]: Reference map 'coroutil.refmap.json' for coroutil.mixins.json could not be read. If this is a development environment you can ignore this message
-[03dic2026 00:10:39.114] [main/INFO] [Puzzles Lib/]: Loading 102 mods:
-	- amendments 1.20-2.2.6
-	- appleskin 2.5.1+mc1.20.1
-	- architectury 9.2.14
-	- artifacts 9.5.16
-		\-- expandability 9.0.4
-	- baguettelib 2.0.7
-	- balm 7.3.27
-		\-- kuma_api 20.1.10
-	- bettermineshafts 1.20-Forge-4.0.4
-	- biomesoplenty 19.0.0.96
-	- bookshelf 20.2.13
-	- bucketlib 1.20.1-2.3.6.0
-	- camera 1.20.1-1.0.20
-	- charmofundying 6.5.0+1.20.1
-	- christmasfestivity 1.20.1-1.6.3-forge
-	- chunky 1.3.146
-	- cloth_config 11.1.136
-	- clumps 12.0.0.4
-	- cofh_core 11.0.2
-	- comforts 6.4.0+1.20.1
-	- coroutil 1.20.1-1.3.7
-	- create 6.0.8
-		|-- flywheel 1.0.5
-		\-- ponder 1.0.91
-	- create_repair 1.3.0
-		\-- mixinsquared 0.3.7-beta.3
-	- createaddition 1.20.1-1.3.3
-	- createbetterfps 1.1.3
-	- creativecore 2.12.42
-	- cristellib 1.1.6
-	- culinarycompat 1.2.0
-	- cupboard 1.20.1-2.7
-	- curios 5.14.1+1.20.1
-	- doggytalents 1.18.50
-	- duckling 3.0.0
-	- embeddium 0.3.31+mc1.20.1
-		\-- rubidium 0.7.1
-	- farmersdelight 1.20.1-1.3.4
-	- farsight_view 1.20.1-5.8
-	- fastload 3.4.0
-	- fdbosses 3.2
-	- fdlib 1.0.9
-	- ferritecore 6.0.1
-	- forge 47.4.28
-	- framework 0.7.12
-	- friendlyanimals 1.4.1
-	- gardens_of_the_dead 4.0.4
-	- geckolib 4.7.1.2
-	- glitchcore 0.0.1.1
-	- gravestone 1.20.1-1.0.35
-	- gravestonecurioscompat 4.2.1
-	- inventoryprofilesnext 1.10.14
-	- ironchest 1.20.1-14.4.4
-	- ironshulkerbox 1.20.1-5.3.2
-	- itemphysic 1.8.17
-	- jade 11.13.3+forge
-	- jei 15.74.0.234
-		\-- mezz_config 0.6.10
-	- journeymap 1.20.1-6.0.7
-		|-- commonnetworking 1.0.6-1.20.1
-		\-- journeymap_api 1.20.1-2.0.0
-	- kotlinforforge 4.11.0
-	- libipn 4.0.2
-	- mes 1.3.4-1.20-forge
-	- minecraft 1.20.1
-	- modernfix 5.27.92+mc1.20.1
-	- moogs_structures 3.4.2
-	- moonlight 1.20-2.16.39
-	- mss 2.2.0
-	- netherportalfix 13.0.1
-	- nocubes_craftable_md 0.9
-	- packetfixer 3.3.2
-	- pamhc2foodcore 1.0.5
-	- paraglider 20.1.3
-	- pingwheel 1.12.1
-	- playerrevive 2.0.31
-	- polymorph 0.49.11+1.20.1
-		\-- spectrelib 0.13.17+1.20.1
-	- puzzleslib 8.1.32
-		\-- puzzlesaccessapi 20.1.1
-	- quickskin 5.0.2
-	- reap 1.20.1-1.1.2
-	- refurbished_furniture 1.0.12
-	- securitycraft 1.10.2.1
-	- shipwreckfix 1.0-SNAPSHOT
-	- simplecorelib 1.20.1-6.0.1.2
-	- simplelogin 1.0.1
-	- simpleores 1.20.1-6.0.0.3
-	- sophisticatedbackpacks 3.23.15.1236
-	- sophisticatedcore 1.2.57.978
-	- special_drops 1.0.0
-	- supplementaries 1.20-3.1.30
-	- t_and_t 0.0NONE
-	- takesapillage 1.0.3
-	- terrablender 3.0.1.10
-	- tradingpost 8.0.2
-	- trashslot 15.1.2
-	- unknown 1.0.3
-	- watut 1.20.1-1.2.3
-	- waystones 14.1.11
-	- worldedit 7.2.15+6463-5ca4dff
-	- xpbook 2.2.1
-	- yungsapi 1.20-Forge-4.0.6
-[03dic2026 00:10:39.212] [main/INFO] [dev.tonimatas.packetfixer.mixins.v1_19_4_forge.MixinPlugin/]: Packet Fixer forge 1.19.4-1.20.1 has been applied successfully.
-[03dic2026 00:10:39.219] [main/WARN] [mixin/]: Reference map 'cristellib-forge-refmap.json' for cristellib.mixins.json could not be read. If this is a development environment you can ignore this message
-[03dic2026 00:10:40.506] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/MultiPlayerGameMode for invalid dist DEDICATED_SERVER
-[03dic2026 00:10:40.507] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/MultiPlayerGameMode (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/MultiPlayerGameMode for invalid dist DEDICATED_SERVER)
-[03dic2026 00:10:40.507] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.multiplayer.MultiPlayerGameMode was not found mixins.cofhcore.json:MultiPlayerGameModeMixin
-[03dic2026 00:10:40.564] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/player/KeyboardInput (java.lang.ClassNotFoundException: net.minecraft.client.player.KeyboardInput)
-[03dic2026 00:10:40.565] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.player.KeyboardInput was not found fdlib.mixins.json:KeyboardInputMixin
-[03dic2026 00:10:40.770] [main/INFO] [culinarycompat-mixin/]: FD addItem returns ItemStack; applying cutting board cap mixin
-[03dic2026 00:10:40.775] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/tile/MilkJarBlockEntity$MilkJarItemProvider (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.tile.MilkJarBlockEntity$MilkJarItemProvider)
-[03dic2026 00:10:40.775] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.tile.MilkJarBlockEntity$MilkJarItemProvider was not found culinarycompat.mixins.json:cfb.MilkJarProvider
-[03dic2026 00:10:40.777] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/KitchenMultiBlock (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.KitchenMultiBlock)
-[03dic2026 00:10:40.777] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.KitchenMultiBlock was not found culinarycompat.mixins.json:cfb.Multiblock
-[03dic2026 00:10:40.778] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/tile/SinkBlockEntity$SinkItemProvider (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.tile.SinkBlockEntity$SinkItemProvider)
-[03dic2026 00:10:40.779] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.tile.SinkBlockEntity$SinkItemProvider was not found culinarycompat.mixins.json:cfb.SinkProvider
-[03dic2026 00:10:40.780] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/menu/RecipeBookMenu (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.menu.RecipeBookMenu)
-[03dic2026 00:10:40.780] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.menu.RecipeBookMenu was not found culinarycompat.mixins.json:cfb.RecipeBook
-[03dic2026 00:10:40.781] [main/WARN] [mixin/]: Error loading class: net/blay09/mods/cookingforblockheads/registry/CookingRegistry (java.lang.ClassNotFoundException: net.blay09.mods.cookingforblockheads.registry.CookingRegistry)
-[03dic2026 00:10:40.781] [main/WARN] [mixin/]: @Mixin target net.blay09.mods.cookingforblockheads.registry.CookingRegistry was not found culinarycompat.mixins.json:cfb.Registry
-[03dic2026 00:10:40.782] [main/WARN] [mixin/]: Error loading class: com/axedgaming/endersdelight/block/entity/EndstoneStoveBlockEntity (java.lang.ClassNotFoundException: com.axedgaming.endersdelight.block.entity.EndstoneStoveBlockEntity)
-[03dic2026 00:10:40.783] [main/WARN] [mixin/]: @Mixin target com.axedgaming.endersdelight.block.entity.EndstoneStoveBlockEntity was not found culinarycompat.mixins.json:compat.EndersDelight
-[03dic2026 00:10:40.784] [main/WARN] [mixin/]: Error loading class: cn/foggyhillside/ends_delight/blockentitiy/EndStoveBlockEntity (java.lang.ClassNotFoundException: cn.foggyhillside.ends_delight.blockentitiy.EndStoveBlockEntity)
-[03dic2026 00:10:40.784] [main/WARN] [mixin/]: @Mixin target cn.foggyhillside.ends_delight.blockentitiy.EndStoveBlockEntity was not found culinarycompat.mixins.json:compat.EndsDelight
-[03dic2026 00:10:40.990] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER
-[03dic2026 00:10:40.990] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer (java.lang.RuntimeException: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER)
-[03dic2026 00:10:40.992] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER
-[03dic2026 00:10:40.993] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer (java.lang.RuntimeException: Attempted to load class com/mojang/blaze3d/vertex/BufferBuilder$RenderedBuffer for invalid dist DEDICATED_SERVER)
-[03dic2026 00:10:41.174] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
-[03dic2026 00:10:42.931] [main/INFO] [net.minecraft.server.Bootstrap/]: ModernFix reached bootstrap stage (21.86 s after launch)
-[03dic2026 00:10:43.071] [main/WARN] [mixin/]: @Final field delegatesByName:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
-[03dic2026 00:10:43.071] [main/WARN] [mixin/]: @Final field delegatesByValue:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
-[03dic2026 00:10:44.507] [main/INFO] [net.minecraft.server.Bootstrap/]: Vanilla bootstrap took 1572 milliseconds
-[03dic2026 00:10:45.873] [main/WARN] [mixin/]: @Inject(@At("INVOKE_ASSIGN")) Shift.BY=2 on refurbished_furniture.common.mixins.json:LevelChunkMixin::handler$zmo000$refurbishedFurniture$AfterRemoveBlockEntity exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
-[03dic2026 00:10:46.618] [main/WARN] [mixin/]: Static binding violation: PRIVATE @Overwrite method m_47505_ in modernfix-modernfix.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
-[03dic2026 00:10:46.995] [modloading-worker-0/INFO] [com.leclowndu93150.corpsecurioscompat.Main/]: Hello from Gravestone Curios Compat!
-[03dic2026 00:10:47.087] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:pufferfish_bucket is now minecraft:bucket.
-[03dic2026 00:10:47.093] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:salmon_bucket is now minecraft:bucket.
-[03dic2026 00:10:47.105] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:cod_bucket is now minecraft:bucket.
-[03dic2026 00:10:47.108] [modloading-worker-0/INFO] [mod.alexndr.simplecorelib.SimpleCoreLib/]: Hello from SimpleCoreLib!
-[03dic2026 00:10:47.108] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:tropical_fish_bucket is now minecraft:bucket.
-[03dic2026 00:10:47.112] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:axolotl_bucket is now minecraft:bucket.
-[03dic2026 00:10:47.114] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:powder_snow_bucket is now minecraft:bucket.
-[03dic2026 00:10:47.116] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:tadpole_bucket is now minecraft:bucket.
-[03dic2026 00:10:47.163] [modloading-worker-0/INFO] [ch.voidlee.repair.Repair/]: Create Repair 1.3.0 initializing! Commit hash: ec9335230e00794f01bee08db2242e6a0bcb81e3
-[03dic2026 00:10:47.170] [modloading-worker-0/INFO] [ch.voidlee.repair.Repair/]: Create Repair modifies Create heavily to fix bugs! This should be regarded to any log-consumers.
-[03dic2026 00:10:47.179] [modloading-worker-0/WARN] [ch.voidlee.repair.Repair/]: Create Repair requires Fabric Mixin for some of its fixes, which isn't present. The mod will work fine, but those fixes will be disabled. This can be resolved by installing either Mixinbooster (recommended) or Sinytra Connector
-[03dic2026 00:10:47.246] [modloading-worker-0/INFO] [com.cupboard.Cupboard/]: Loaded config for: cupboard.json
-[03dic2026 00:10:47.387] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing common components for tradingpost:main
-[03dic2026 00:10:47.433] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
-[03dic2026 00:10:47.444] [modloading-worker-0/INFO] [pingwheel/]: [Ping-Wheel] Init
-[03dic2026 00:10:47.464] [modloading-worker-0/INFO] [pingwheel/]: [Ping-Wheel] Loaded ServerConfig(defaultChannelMode=auto, playerTrackingEnabled=true, msToRegenerate=1000, rateLimit=5)
-[03dic2026 00:10:47.506] [modloading-worker-0/INFO] [coroutil/]: forge loader environment detected
-[03dic2026 00:10:47.518] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
-[03dic2026 00:10:47.519] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
-[03dic2026 00:10:47.580] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id gardens_of_the_dead:networking_channel/bc2f24ca5d503301bb3abf7b928d614e
-[03dic2026 00:10:47.622] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/42a7ad70b1cc371599a0eff744096b8a
-[03dic2026 00:10:47.625] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/74a5e841822a3a87854ae896a33430d6
-[03dic2026 00:10:47.643] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/eb3d1e2748533430848cadf0f37c7e9c
-[03dic2026 00:10:47.655] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/91c8520f19f93b3e8b6a727568e194ab
-[03dic2026 00:10:47.663] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/8c2784d778293fd482ed84b8aa5fedb9
-[03dic2026 00:10:47.666] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/ea038224ea783d40b2863f52239e2604
-[03dic2026 00:10:47.668] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id artifacts:networking_channel/97ad64b7ecaf33209991c4f031501a58
-[03dic2026 00:10:47.673] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.8 initializing! Commit hash: 1a1a9a2819b4f89f78caec41b55ed8cb222fa24b
-[03dic2026 00:10:47.803] [modloading-worker-0/INFO] [mod.alexndr.simpleores.SimpleOres/]: Hello from Simple Ores!
-[03dic2026 00:10:47.843] [modloading-worker-0/INFO] [Inventory Profiles Next/]: [Inventory Profiles Next] Inventory Profiles Next - init in Kotlin
-[03dic2026 00:10:47.928] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
-[03dic2026 00:10:47.938] [modloading-worker-0/INFO] [libIPN/]: [libIPN] libIPN - init in Kotlin
-[03dic2026 00:10:47.960] [modloading-worker-0/INFO] [be.florens.expandability.ExpandAbility/]: ExpandAbility here, who dis?
-[03dic2026 00:10:47.991] [modloading-worker-0/INFO] [Puzzles Lib/]: Constructing common components for puzzleslib:main
-[03dic2026 00:10:51.809] [main/INFO] [Moonlight/]: Initialized block sets in 16ms
-[03dic2026 00:10:51.949] [main/INFO] [ModernFix/]: Bypassed Mojang DFU
-[03dic2026 00:10:51.950] [main/INFO] [ModernFix/]: Instantiating Mojang DFU
-[03dic2026 00:10:53.563] [modloading-worker-0/INFO] [com.farsight.FarsightMod/]: farsight_view mod initialized
-[03dic2026 00:10:53.588] [modloading-worker-0/WARN] [io.github.smokahs.culinarycompat.CulinaryCompat/]: Culinary Compat running without pamhc2crops, pamhc2trees, pamhc2foodextended. Install for all compat recipes/tags.
-[03dic2026 00:10:53.652] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [doggytalents] Starting version check at https://raw.githubusercontent.com/DashieDev/DoggyTalentsNext/0d05eaff7c4b588831ca6480f737187f44dda820/check_for_update/update.json
-[03dic2026 00:10:53.948] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [doggytalents] Found status: BETA Current: 1.18.50 Target: 1.17.2
-[03dic2026 00:10:53.949] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [bookshelf] Starting version check at https://updates.blamejared.com/get?n=bookshelf&gv=1.20.1
-[03dic2026 00:10:53.990] [modloading-worker-0/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.forge.ForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@25072f38]
-[03dic2026 00:10:53.995] [modloading-worker-0/INFO] [com.sk89q.worldedit.forge.ForgeWorldEdit/]: WorldEdit for Forge (version 7.2.15+6463-5ca4dff) is loaded
-[03dic2026 00:10:54.091] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key refurbished_furniture:lock_yaw for refurbished_furniture:seat
-[03dic2026 00:10:54.162] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_skin
-[03dic2026 00:10:54.162] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_cape
-[03dic2026 00:10:54.163] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance
-[03dic2026 00:10:54.163] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_texture
-[03dic2026 00:10:54.163] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_appearance_snapshot
-[03dic2026 00:10:54.164] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_animation_metadata
-[03dic2026 00:10:54.164] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:texture_chunk
-[03dic2026 00:10:54.164] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_server_config
-[03dic2026 00:10:54.165] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:protocol_hello
-[03dic2026 00:10:54.165] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance_v2
-[03dic2026 00:10:54.165] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:request_texture_v2
-[03dic2026 00:10:54.165] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:texture_chunk_v2
-[03dic2026 00:10:54.166] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:upload_animation_metadata_v2
-[03dic2026 00:10:54.166] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:account_skin_changed
-[03dic2026 00:10:54.166] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:set_nickname
-[03dic2026 00:10:54.167] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:skin_admin
-[03dic2026 00:10:54.167] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:armor_visibility
-[03dic2026 00:10:54.167] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:update_appearance_elytra
-[03dic2026 00:10:54.167] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id quickskin:immersive_pose
-[03dic2026 00:10:54.181] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
-[03dic2026 00:10:54.182] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
-[03dic2026 00:10:54.182] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
-[03dic2026 00:10:54.182] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
-[03dic2026 00:10:54.183] [main/INFO] [terrablender/]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
-[03dic2026 00:10:54.183] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
-[03dic2026 00:10:54.183] [main/INFO] [terrablender/]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
-[03dic2026 00:10:54.205] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [bookshelf] Found status: BETA_OUTDATED Current: 20.2.13 Target: 20.2.15
-[03dic2026 00:10:54.205] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simplecorelib] Starting version check at https://raw.githubusercontent.com/Sinhika/SimpleCoreLib/1.20/update.json
-[03dic2026 00:10:54.230] [main/INFO] [Moonlight/]: Initialized color sets in 45ms
-[03dic2026 00:10:54.233] [main/INFO] [terrablender/]: Registered region gardens_of_the_dead:nether to index 3 for type NETHER
-[03dic2026 00:10:54.234] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD animations...
-[03dic2026 00:10:54.235] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_idle
-[03dic2026 00:10:54.252] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_boom_attack
-[03dic2026 00:10:54.257] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_attack
-[03dic2026 00:10:54.264] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up
-[03dic2026 00:10:54.268] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up_end
-[03dic2026 00:10:54.271] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_second_phase_prepare
-[03dic2026 00:10:54.274] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_second_phase_strike_walls
-[03dic2026 00:10:54.277] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_up_just_end
-[03dic2026 00:10:54.281] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll
-[03dic2026 00:10:54.284] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_roll_roll
-[03dic2026 00:10:54.287] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_cast
-[03dic2026 00:10:54.291] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_earthquake_cast
-[03dic2026 00:10:54.296] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_rockfall_cast
-[03dic2026 00:10:54.299] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:electric_orb_idle
-[03dic2026 00:10:54.300] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_crystal_spawn
-[03dic2026 00:10:54.301] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_monolith_idle
-[03dic2026 00:10:54.301] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_monolith_turn_off
-[03dic2026 00:10:54.302] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:kinetic_field_spawn
-[03dic2026 00:10:54.303] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_appear
-[03dic2026 00:10:54.307] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_screen_appear
-[03dic2026 00:10:54.309] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_death
-[03dic2026 00:10:54.315] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:ray_reflector_activate
-[03dic2026 00:10:54.316] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:test_malkuth
-[03dic2026 00:10:54.319] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_idle
-[03dic2026 00:10:54.325] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_slash_fire
-[03dic2026 00:10:54.329] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_slash_ice
-[03dic2026 00:10:54.333] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_forward_prepare
-[03dic2026 00:10:54.336] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_start
-[03dic2026 00:10:54.341] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_midair
-[03dic2026 00:10:54.345] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_end
-[03dic2026 00:10:54.349] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_pull_and_punch
-[03dic2026 00:10:54.354] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_screen_appear
-[03dic2026 00:10:54.358] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_screen_idle
-[03dic2026 00:10:54.363] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_crush_attack_attack
-[03dic2026 00:10:54.365] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_shoot
-[03dic2026 00:10:54.366] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_break
-[03dic2026 00:10:54.366] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_repair
-[03dic2026 00:10:54.367] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_cannon_summon
-[03dic2026 00:10:54.367] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_and_land
-[03dic2026 00:10:54.369] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simplecorelib] Found status: UP_TO_DATE Current: 1.20.1-6.0.1.2 Target: null
-[03dic2026 00:10:54.369] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [create_repair] Starting version check at https://api.modrinth.com/updates/create-repair/forge_updates.json
-[03dic2026 00:10:54.371] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_with_crush
-[03dic2026 00:10:54.400] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_crush_attack_full
-[03dic2026 00:10:54.404] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_sword_forward
-[03dic2026 00:10:54.407] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_carousel_slash_1
-[03dic2026 00:10:54.410] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_giant_sword_attack
-[03dic2026 00:10:54.413] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_single_earthquake_fire
-[03dic2026 00:10:54.417] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_single_earthquake_ice
-[03dic2026 00:10:54.420] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_throw_side_stones
-[03dic2026 00:10:54.424] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_jump_to_float
-[03dic2026 00:10:54.428] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_float
-[03dic2026 00:10:54.432] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_fireballs
-[03dic2026 00:10:54.437] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_crystal_summon
-[03dic2026 00:10:54.437] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_summon_anim
-[03dic2026 00:10:54.440] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_idle
-[03dic2026 00:10:54.441] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_attack
-[03dic2026 00:10:54.443] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_walk
-[03dic2026 00:10:54.444] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_slam_earth
-[03dic2026 00:10:54.445] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_warrior_die
-[03dic2026 00:10:54.446] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_death
-[03dic2026 00:10:54.450] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_stomp
-[03dic2026 00:10:54.451] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_fire_all_cannons
-[03dic2026 00:10:54.451] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:justice_hammer_smack
-[03dic2026 00:10:54.451] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_tilt_left
-[03dic2026 00:10:54.452] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_tilt_right
-[03dic2026 00:10:54.452] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:judgement_bird_fly
-[03dic2026 00:10:54.453] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:judgement_bird_cast
-[03dic2026 00:10:54.454] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_bell_ring
-[03dic2026 00:10:54.454] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:geburah_appear
-[03dic2026 00:10:54.454] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_item_idle
-[03dic2026 00:10:54.455] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:chesed_item_use
-[03dic2026 00:10:54.455] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_fist_flying
-[03dic2026 00:10:54.456] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:malkuth_fist_grab
-[03dic2026 00:10:54.456] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_idle
-[03dic2026 00:10:54.456] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_summon
-[03dic2026 00:10:54.457] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_death
-[03dic2026 00:10:54.457] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdbosses:divine_gear_item_idle
-[03dic2026 00:10:54.457] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading animation: fdlib:testanim
-[03dic2026 00:10:54.457] [main/INFO] [com.finderfeed.fdlib.FDLib/]: FD Animations loaded!
-[03dic2026 00:10:54.458] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD models...
-[03dic2026 00:10:54.458] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
-[03dic2026 00:10:54.468] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
-[03dic2026 00:10:54.470] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed
-[03dic2026 00:10:54.472] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:electric_orb
-[03dic2026 00:10:54.473] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_crystal
-[03dic2026 00:10:54.473] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_monolith
-[03dic2026 00:10:54.474] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_kinetic_field
-[03dic2026 00:10:54.475] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:boss_spawner
-[03dic2026 00:10:54.476] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:boss_spawner
-[03dic2026 00:10:54.477] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_ray_reflector
-[03dic2026 00:10:54.478] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:wip
-[03dic2026 00:10:54.479] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth
-[03dic2026 00:10:54.481] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_screen
-[03dic2026 00:10:54.484] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_sword
-[03dic2026 00:10:54.484] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_crush_attack
-[03dic2026 00:10:54.489] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_cannon
-[03dic2026 00:10:54.489] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_cannon_projectile
-[03dic2026 00:10:54.490] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_earthquake_part
-[03dic2026 00:10:54.490] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boulder_ice
-[03dic2026 00:10:54.491] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boulder_fire
-[03dic2026 00:10:54.491] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_platform
-[03dic2026 00:10:54.492] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_repair_crystal
-[03dic2026 00:10:54.492] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_boss_spawner
-[03dic2026 00:10:54.493] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_warrior
-[03dic2026 00:10:54.494] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah
-[03dic2026 00:10:54.496] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah_no_core
-[03dic2026 00:10:54.498] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_ball
-[03dic2026 00:10:54.498] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_ball
-[03dic2026 00:10:54.498] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:justice_hammer
-[03dic2026 00:10:54.499] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_bird
-[03dic2026 00:10:54.499] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:judgement_bird
-[03dic2026 00:10:54.499] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:geburah_bell
-[03dic2026 00:10:54.500] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:justitia
-[03dic2026 00:10:54.500] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:chesed_item
-[03dic2026 00:10:54.500] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist
-[03dic2026 00:10:54.501] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist
-[03dic2026 00:10:54.501] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:malkuth_fist_flying
-[03dic2026 00:10:54.501] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdbosses:divine_gear
-[03dic2026 00:10:54.502] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdlib:test
-[03dic2026 00:10:54.503] [main/INFO] [com.finderfeed.fdlib.FDLib/]: Loading model: fdlib:test
-[03dic2026 00:10:54.503] [main/INFO] [com.finderfeed.fdlib.FDLib/]: FD Models loaded!
-[03dic2026 00:10:54.541] [main/INFO] [Supplementaries/]: Finished mod setup in: [18, 1, 0, 1, 0, 0, 8, 5, 1] ms
-[03dic2026 00:10:54.573] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [create_repair] Found status: UP_TO_DATE Current: 1.3.0 Target: null
-[03dic2026 00:10:54.573] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [camera] Starting version check at https://update.maxhenkel.de/forge/camera
-[03dic2026 00:10:54.639] [modloading-worker-0/INFO] [STDOUT/]: [com.mrh0.createaddition.CreateAddition:postInit:136]: Create Crafts & Additions Initialized!
-[03dic2026 00:10:54.659] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.blay09.mods.balm.forge.compat.hudinfo.ForgeJadeModCompat
-[03dic2026 00:10:54.668] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.camera.integration.waila.PluginCamera
-[03dic2026 00:10:54.669] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.blay09.mods.waystones.compat.JadeIntegration
-[03dic2026 00:10:54.670] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
-[03dic2026 00:10:54.679] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
-[03dic2026 00:10:54.681] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.core.CorePlugin
-[03dic2026 00:10:54.684] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.mehvahdjukaar.supplementaries.integration.JadeCompat
-[03dic2026 00:10:54.684] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.gravestone.integration.waila.PluginGraveStone
-[03dic2026 00:10:54.685] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.friendsunited.friendlyanimals.compat.jade.FriendlyAnimalsJadePlugin
-[03dic2026 00:10:54.686] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.geforcemods.securitycraft.compat.hudmods.JadeDataProvider
-[03dic2026 00:10:54.767] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [camera] Found status: AHEAD Current: 1.20.1-1.0.20 Target: null
-[03dic2026 00:10:54.768] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [refurbished_furniture] Starting version check at https://mrcrayfish.com/api/mod_update/forge/refurbished_furniture
-[03dic2026 00:10:54.942] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[03dic2026 00:10:54.950] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
-com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
-	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:969) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:186) ~[fmlcore-1.20.1-47.4.28.jar%23284!/:?]
-	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
-	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:117) ~[fmlcore-1.20.1-47.4.28.jar%23284!/:?]
-Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
-	at com.google.gson.stream.JsonReader.beginObject(JsonReader.java:393) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:182) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:144) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	... 6 more
-[03dic2026 00:10:54.951] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [framework] Starting version check at https://mrcrayfish.com/modupdatejson?id=framework
-[03dic2026 00:10:54.987] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
-com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
-	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:969) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:186) ~[fmlcore-1.20.1-47.4.28.jar%23284!/:?]
-	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
-	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:117) ~[fmlcore-1.20.1-47.4.28.jar%23284!/:?]
-Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
-	at com.google.gson.stream.JsonReader.beginObject(JsonReader.java:393) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:182) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:144) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	... 6 more
-[03dic2026 00:10:54.989] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [tradingpost] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/tradingpost.json
-[03dic2026 00:10:55.159] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [tradingpost] Found status: UP_TO_DATE Current: 8.0.2 Target: null
-[03dic2026 00:10:55.159] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [fastload] Starting version check at https://github.com/BumbleSoftware/Fastload/raw/Forge-1.20.1/updates.json
-[03dic2026 00:10:55.328] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [fastload] Found status: UP_TO_DATE Current: 3.4.0 Target: null
-[03dic2026 00:10:55.329] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [reap] Starting version check at https://update.maxhenkel.de/forge/reap
-[03dic2026 00:10:55.372] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [reap] Found status: AHEAD Current: 1.20.1-1.1.2 Target: null
-[03dic2026 00:10:55.373] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [clumps] Starting version check at https://updates.blamejared.com/get?n=clumps&gv=1.20.1
-[03dic2026 00:10:55.384] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23283!/assets/.mcassetsroot' uses unexpected schema
-[03dic2026 00:10:55.384] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/D:/Serv%20minecraft/UltraCalvos%20Server%20v4/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23283!/data/.mcassetsroot' uses unexpected schema
-[03dic2026 00:10:55.415] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [clumps] Found status: BETA Current: 12.0.0.4 Target: 12.0.0.4
-[03dic2026 00:10:55.415] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [journeymap] Starting version check at https://forge.curseupdate.com/32274/journeymap
-[03dic2026 00:10:55.504] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [journeymap] Found status: OUTDATED Current: 1.20.1-6.0.7 Target: 1.20.1-6.0.8
-[03dic2026 00:10:55.505] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [christmasfestivity] Starting version check at https://raw.githubusercontent.com/TheMillman/ChristmasFestivity/main/update.json
-[03dic2026 00:10:55.533] [main/INFO] [com.simibubi.create.Create/]: Created 448 recipes which will be injected into the game
-[03dic2026 00:10:55.539] [main/INFO] [com.simibubi.create.Create/]: Created 22 tags which will be injected into the game
-[03dic2026 00:10:55.697] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [christmasfestivity] Found status: BETA Current: 1.20.1-1.6.3-forge Target: null
-[03dic2026 00:10:55.697] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzlesaccessapi] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/puzzlesaccessapi.json
-[03dic2026 00:10:55.699] [main/INFO] [Moonlight/]: Starting runtime resource generation for pack type SERVER_DATA with generators from mods [supplementaries]: [net.mehvahdjukaar.supplementaries.dynamicpack.ServerDynamicResourcesGenerator@62479fba]
-[03dic2026 00:10:55.700] [main/INFO] [Moonlight/]: Generating runtime assets for pack Supplementaries Generated Pack (supplementaries)
-[03dic2026 00:10:55.712] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzlesaccessapi] Found status: BETA Current: 20.1.1 Target: null
-[03dic2026 00:10:55.712] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[03dic2026 00:10:55.761] [main/INFO] [Supplementaries/]: Generated runtime SERVER_DATA for pack Supplementaries Generated Pack (supplementaries) in: 60 ms (multithreaded)
-[03dic2026 00:10:55.762] [main/INFO] [Moonlight/]: Finished runtime resources generation for 1 packs in a total of 61 ms
-[03dic2026 00:10:55.933] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
-[03dic2026 00:10:55.934] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [cofh_core] Starting version check at https://raw.github.com/cofh/version/main/cofh_core/update.json
-[03dic2026 00:10:56.427] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [cofh_core] Found status: AHEAD Current: 11.0.2 Target: null
-[03dic2026 00:10:56.428] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [supplementaries] Starting version check at https://raw.githubusercontent.com/MehVahdJukaar/Supplementaries/1.20/forge/update.json
-[03dic2026 00:10:56.595] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
-com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was NUMBER at line 1 column 4 path $
-	at com.google.gson.Gson.fromJson(Gson.java:1226) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1124) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:969) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:186) ~[fmlcore-1.20.1-47.4.28.jar%23284!/:?]
-	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
-	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:117) ~[fmlcore-1.20.1-47.4.28.jar%23284!/:?]
-Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was NUMBER at line 1 column 4 path $
-	at com.google.gson.stream.JsonReader.beginObject(JsonReader.java:393) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:182) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:144) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	... 6 more
-[03dic2026 00:10:56.599] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simpleores] Starting version check at https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.20/update.json
-[03dic2026 00:10:56.767] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [simpleores] Found status: UP_TO_DATE Current: 1.20.1-6.0.0.3 Target: null
-[03dic2026 00:10:56.767] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [gravestone] Starting version check at https://update.maxhenkel.de/forge/gravestone
-[03dic2026 00:10:56.810] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [gravestone] Found status: AHEAD Current: 1.20.1-1.0.35 Target: null
-[03dic2026 00:10:56.811] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [securitycraft] Starting version check at https://www.github.com/Geforce132/SecurityCraft/raw/master/Updates/Forge.json
-[03dic2026 00:10:57.195] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [securitycraft] Found status: UP_TO_DATE Current: 1.10.2.1 Target: null
-[03dic2026 00:10:57.196] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzleslib] Starting version check at https://raw.githubusercontent.com/Fuzss/modresources/main/update/puzzleslib.json
-[03dic2026 00:10:57.215] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [puzzleslib] Found status: OUTDATED Current: 8.1.32 Target: 8.1.36
-[03dic2026 00:10:57.426] [main/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
-[03dic2026 00:10:57.583] [Worker-Main-9/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag supplementaries:tipped_spikes_blacklist as it is missing following references: minecraft:oozing (from supplementaries-1.20-3.1.30.jar), 
-	minecraft:infested (from supplementaries-1.20-3.1.30.jar)
-[03dic2026 00:10:58.166] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamricecrop
-java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamricecrop
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:68) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:193) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.214] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/tomato_crop
-java.lang.IllegalArgumentException: Can't find block croptopia:tomato_crop
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:68) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:193) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.261] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/onion_crop
-java.lang.IllegalArgumentException: Can't find block croptopia:onion_crop
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:68) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:193) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.299] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/soggygarden
-com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'pamhc2crops:asparagusitem'
-	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:153) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13836_(GsonHelper.java:471) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:192) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.392] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:culinarycompat:blocks/ae2_kitchen_station
-com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'culinarycompat:ae2_kitchen_station'
-	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:153) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13836_(GsonHelper.java:471) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:192) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.419] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/windygarden
-com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'pamhc2crops:amaranthitem'
-	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:153) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13836_(GsonHelper.java:471) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:192) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.423] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamtomatocrop
-java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamtomatocrop
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:68) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:193) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.461] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/rice_crop
-java.lang.IllegalArgumentException: Can't find block croptopia:rice_crop
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:68) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:193) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.476] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:croptopia:blocks/cabbage_crop
-java.lang.IllegalArgumentException: Can't find block croptopia:cabbage_crop
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:68) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:193) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.497] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamcabbagecrop
-java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamcabbagecrop
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:68) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:193) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.500] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/shadedgarden
-com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'pamhc2crops:beanitem'
-	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:153) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13836_(GsonHelper.java:471) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:192) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.504] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/frostgarden
-com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'pamhc2crops:broccoliitem'
-	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:145) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:153) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13836_(GsonHelper.java:471) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:192) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.522] [Worker-Main-2/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:pamhc2crops:blocks/pamonioncrop
-java.lang.IllegalArgumentException: Can't find block pamhc2crops:pamonioncrop
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_81802_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:79) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition$Serializer.m_7561_(LootItemBlockStatePropertyCondition.java:68) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:193) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:463) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:481) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%2372!/:?]
-	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%2372!/:?]
-	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28-universal.jar%23288!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.HashMap.forEach(HashMap.java:1430) ~[?:?]
-	at net.minecraft.world.level.storage.loot.LootDataManager.m_278660_(LootDataManager.java:55) ~[server-1.20.1-20230612.114412-srg.jar%23283!/:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825) ~[?:?]
-	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817) ~[?:?]
-	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-[03dic2026 00:10:58.598] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/electrum_ingot recipe (createaddition:rolling/electrum_ingot) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.616] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/blackboard_clear as it's serializer returned null
-[03dic2026 00:10:58.622] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:shaped_water_bottle: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:water_bottle'
-[03dic2026 00:10:58.667] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/flag_dye as it's serializer returned null
-[03dic2026 00:10:58.678] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/brass_ingot recipe (createaddition:rolling/brass_ingot) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.696] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/iron_ingot recipe (createaddition:rolling/iron_ingot) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.696] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:melonpieitem: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:melonpieitem'
-[03dic2026 00:10:58.704] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/copper_ingot recipe (createaddition:rolling/copper_ingot) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.722] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:honeymuffinitem: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:honeymuffinitem'
-[03dic2026 00:10:58.741] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/gold_ingot recipe (createaddition:rolling/gold_ingot) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.742] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/straw recipe (createaddition:rolling/straw) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.748] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:nether_star_cake: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:nether_star_cake'
-[03dic2026 00:10:58.757] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:blt: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:blt'
-[03dic2026 00:10:58.806] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/electrum_plate recipe (createaddition:rolling/electrum_plate) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.815] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe pamhc2foodcore:caramelcupcakeitem_x4: com.google.gson.JsonSyntaxException: Unknown item 'pamhc2foodcore:caramelcupcakeitem'
-[03dic2026 00:10:58.837] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:the_big_breakfast: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:hashed_brown'
-[03dic2026 00:10:58.838] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/copper_plate recipe (createaddition:rolling/copper_plate) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.841] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe supplementaries:inspirations/flag_clear as it's serializer returned null
-[03dic2026 00:10:58.848] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/iron_plate recipe (createaddition:rolling/iron_plate) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.882] [main/WARN] [com.simibubi.create.Create/]: Your custom createaddition:rolling/gold_plate recipe (createaddition:rolling/gold_plate) specified a duration. Durations have no impact on this type of recipe.
-[03dic2026 00:10:58.899] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe croptopia:shaped_potato_soup: com.google.gson.JsonSyntaxException: Unknown item 'croptopia:potato_soup'
-[03dic2026 00:10:58.906] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 36 recipes
-[03dic2026 00:10:58.953] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_drinks: Expected item to be an item, was unknown string 'croptopia:beer'
-[03dic2026 00:10:58.982] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_food: Expected item to be an item, was unknown string 'croptopia:supreme_pizza'
-[03dic2026 00:10:58.986] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_jungle: Expected item to be an item, was unknown string 'croptopia:coffee_seed'
-[03dic2026 00:10:58.987] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_forest: Expected item to be an item, was unknown string 'croptopia:celery_seed'
-[03dic2026 00:10:58.994] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_all: Expected item to be an item, was unknown string 'croptopia:turnip_seed'
-[03dic2026 00:10:59.038] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement croptopia:gather_plains: Expected item to be an item, was unknown string 'croptopia:broccoli_seed'
-[03dic2026 00:10:59.073] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 5257 advancements
-[03dic2026 00:10:59.079] [main/INFO] [top.theillusivec4.curios.Curios/]: Loaded 11 curio slots
-[03dic2026 00:10:59.083] [main/INFO] [top.theillusivec4.curios.Curios/]: Loaded 11 curio entities
-[03dic2026 00:10:59.118] [main/INFO] [Supplementaries/]: Loaded 27 flute songs
-[03dic2026 00:10:59.181] [main/INFO] [Moonlight/]: Applied 18 data villager trades
-[03dic2026 00:10:59.260] [main/INFO] [Supplementaries/]: Finished additional setup in 0 ms
-[03dic2026 00:10:59.281] [main/WARN] [ModernFix/]: Initial datapack load took 3.710 s
-[03dic2026 00:11:00.287] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
-[03dic2026 00:11:00.287] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
-[03dic2026 00:11:00.293] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
-[03dic2026 00:11:00.297] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
-[03dic2026 00:11:00.354] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
-[03dic2026 00:11:00.389] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
-[03dic2026 00:11:00.795] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[03dic2026 00:11:00.795] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
-[03dic2026 00:11:00.796] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[03dic2026 00:11:00.796] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
-[03dic2026 00:11:01.010] [Server thread/INFO] [Puzzles Lib/]: Loading server config for tradingpost
-[03dic2026 00:11:01.030] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
-[03dic2026 00:11:01.299] [Server thread/INFO] [Framework/]: Loading server configs...
-[03dic2026 00:11:01.400] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
-[03dic2026 00:11:01.971] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
-[03dic2026 00:11:01.972] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
-[03dic2026 00:11:02.529] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
-[03dic2026 00:11:04.361] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 3046416405 ms
-[03dic2026 00:11:04.362] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (3.531s)! For help, type "help"
-[03dic2026 00:11:04.362] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting remote control listener
-[03dic2026 00:11:04.364] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener started
-[03dic2026 00:11:04.365] [Server thread/INFO] [net.minecraft.server.rcon.thread.RconThread/]: RCON running on 0.0.0.0:25575
-[03dic2026 00:11:04.483] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
-[03dic2026 00:11:04.503] [Server thread/INFO] [QuickSkin/]: Quick Skin accepts skins and capes up to 16384 KiB per texture (maxTextureUploadKilobytes in quickskin-server.json)
-[03dic2026 00:11:04.656] [Server thread/INFO] [QuickSkin/]: Quick Skin shares the saved appearance of 3 players who are not connected
-[03dic2026 00:11:04.795] [Server thread/INFO] [journeymap/]: Loaded null for service interface journeymap.api.services.WebMapService
-[03dic2026 00:11:04.796] [Server thread/INFO] [journeymap/]: Loaded journeymap.common.helpers.ForgeClientHooks@1efda67a for service interface journeymap.api.services.ClientPlatformService
-[03dic2026 00:11:04.798] [Server thread/INFO] [journeymap/]: Loaded journeymap.common.helpers.ForgeHooks@1cc2c625 for service interface journeymap.api.services.CommonPlatformService
-[03dic2026 00:11:04.808] [Server thread/INFO] [journeymap/]: Found @JourneyMapPlugin: journeymap.api.plugins.LoadedChunkOverlayPlugin
-[03dic2026 00:11:04.822] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:auto_save
-[03dic2026 00:11:04.823] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:resend_request
-[03dic2026 00:11:04.823] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:restrict_game_type
-[03dic2026 00:11:04.823] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:restrict_movement
-[03dic2026 00:11:04.823] [Server thread/INFO] [simplelogin/]: Loading plugin simplelogin:timeout
-[03dic2026 00:11:07.877] [Server thread/INFO] [com.cupboard.Cupboard/]: Loaded config for: farsight.json
-[03dic2026 00:11:07.938] [Server thread/INFO] [journeymap/]: Initialized IJourneyMapPlugin as:journeymap.api.plugins.LoadedChunkOverlayPlugin: for:journeymap_chunk_overlay
-[03dic2026 00:11:08.061] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading FD configs...
-[03dic2026 00:11:08.061] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdbosses:bosses
-[03dic2026 00:11:08.075] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdbosses:bosses_clientside
-[03dic2026 00:11:08.083] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdlib:test
-[03dic2026 00:11:08.091] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loading config fdlib:fdlib_client
-[03dic2026 00:11:08.100] [Server thread/INFO] [com.finderfeed.fdlib.FDLib/]: Loaded FD configs.
-[03dic2026 00:11:08.230] [Server thread/WARN] [ModernFix/]: Dedicated server took 47.157 seconds to load
-[03dic2026 00:13:33.340] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] hola
-[03dic2026 00:15:53.335] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:59366] logged in with entity id 212 at (23.809377450477157, 79.0625, -16.554762295678472)
-[03dic2026 00:15:53.393] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
-[03dic2026 00:15:53.447] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
-[03dic2026 00:15:53.716] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
-[03dic2026 00:15:54.771] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
-[03dic2026 00:15:55.070] [Netty Server IO #1/INFO] [simplelogin/]: Player goldensio has successfully logged in.
-[03dic2026 00:15:55.072] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
-[03dic2026 00:16:49.541] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] porfin se une el payasin
-[03dic2026 00:17:12.371] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Spectator Mode]
-[03dic2026 00:17:14.149] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Survival Mode]
-[03dic2026 00:17:15.377] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Creative Mode]
-[03dic2026 00:18:16.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to 297.500000, -703.000000, 77.500000]
-[03dic2026 00:18:21.142] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  fell out of the world
-[03dic2026 00:18:21.145] [Server thread/INFO] [gravestone/]: The death ID of player Goldensio is 1ea71e86-ed52-436a-b21f-9dbde176bba6
-[03dic2026 00:18:40.793] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to 297.500000, 77.000000, -702.500000]
-[03dic2026 00:18:43.559] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to 297.500000, 77.000000, -702.500000]
-[03dic2026 00:20:41.247] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Spectator Mode]
-[03dic2026 00:21:53.913] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to 669.500000, 262.000000, 5.500000]
-[03dic2026 00:22:51.494] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to 69.500000, -31.000000, 577.500000]
-[03dic2026 00:23:23.217] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to 2998.500000, 194.000000, 3733.500000]
-[03dic2026 00:23:36.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set the time to 1000]
-[03dic2026 00:24:14.189] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to 3745.500000, 87.000000, 3608.500000]
-[03dic2026 00:25:13.853] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  has made the advancement [Eh-eh-oh, eh-oh]
-[03dic2026 00:25:41.041] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: The world border is currently 20000 block(s) wide
-[03dic2026 00:26:07.791] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to 3269.500000, 111.000000, 3370.500000]
-[03dic2026 00:26:27.349] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Creative Mode]
-[03dic2026 00:26:38.900] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Spectator Mode]
-[03dic2026 00:27:37.185] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Teleported Goldensio ➄  to -1535.500000, 238.000000, 13630.500000]
-[03dic2026 00:31:24.158] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > • /advancement revoke <player> everything.
-[03dic2026 00:31:37.771] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Revoked 5257 advancements from Goldensio ➄ ]
-[03dic2026 00:31:52.927] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Creative Mode]
-[03dic2026 00:31:53.839] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Spectator Mode]
-[03dic2026 00:31:54.944] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Set own game mode to Creative Mode]
-[03dic2026 00:32:04.566] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  has made the advancement [Isn't It Iron Pick]
-[03dic2026 00:32:13.794] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Goldensio ➄ : Revoked 5257 advancements from Goldensio ➄ ]
-[03dic2026 00:32:25.537] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[03dic2026 00:32:25.545] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[03dic2026 00:41:10.731] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Set the time to 0
-[03dic2026 00:41:13.782] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
-[03dic2026 00:41:13.884] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[03dic2026 00:41:13.885] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[03dic2026 00:41:13.886] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[03dic2026 00:41:13.905] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[03dic2026 00:41:14.442] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[03dic2026 00:41:14.443] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[03dic2026 00:41:14.478] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[03dic2026 00:41:14.478] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[03dic2026 00:41:14.480] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[03dic2026 00:41:14.480] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
-[03dic2026 00:41:17.180] [Server thread/INFO] [simplelogin/]: Shutting down player login handler
-[03dic2026 00:41:17.181] [Server thread/INFO] [simplelogin/]: Disabling all plugins
-[03dic2026 00:41:17.182] [Server thread/INFO] [simplelogin/]: Saving all entries
-[03dic2026 00:41:17.184] [Server thread/INFO] [Framework/]: Unloading server configs...
-[03dic2026 00:41:17.186] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
-[03dic2026 00:41:17.188] [Server thread/INFO] [Framework/]: Finished unloading server configs
-[03dic2026 00:41:17.225] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped
+[05dic2026 00:00:11.082] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4326ms or 86 ticks behind
+[05dic2026 00:00:29.263] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3208ms or 64 ticks behind
+[05dic2026 00:00:47.286] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3030ms or 60 ticks behind
+[05dic2026 00:01:04.613] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2358ms or 47 ticks behind
+[05dic2026 00:01:27.866] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2010ms or 40 ticks behind
+[05dic2026 00:01:46.712] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3856ms or 77 ticks behind
+[05dic2026 00:02:04.755] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3049ms or 60 ticks behind
+[05dic2026 00:02:25.292] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: paulonga_33 ➂  has made the advancement [Amateur Archaeologist]
+[05dic2026 00:02:27.308] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2002ms or 40 ticks behind
+[05dic2026 00:02:51.534] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2028ms or 40 ticks behind
+[05dic2026 00:03:10.569] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4063ms or 81 ticks behind
+[05dic2026 00:03:27.680] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2124ms or 42 ticks behind
+[05dic2026 00:03:48.217] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5561ms or 111 ticks behind
+[05dic2026 00:04:05.861] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2655ms or 53 ticks behind
+[05dic2026 00:04:22.900] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2044ms or 40 ticks behind
+[05dic2026 00:04:57.508] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2003ms or 40 ticks behind
+[05dic2026 00:05:02.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  has made the advancement [Best Friends Forever]
+[05dic2026 00:05:20.015] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2009ms or 40 ticks behind
+[05dic2026 00:05:34.137] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: paulonga_33 lost connection: Disconnected
+[05dic2026 00:05:34.138] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: paulonga_33 ➂  left the game
+[05dic2026 00:05:37.908] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.4129699745690232
+[05dic2026 00:05:37.959] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.8934179293639772
+[05dic2026 00:05:37.977] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 1.3738413049743485
+[05dic2026 00:05:38.033] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 1.8542515287531387
+[05dic2026 00:05:38.086] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 2.334654715249144
+[05dic2026 00:05:38.179] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 2.8150541362354033
+[05dic2026 00:05:39.100] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4095ms or 81 ticks behind
+[05dic2026 00:06:28.431] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Crops of the Wild]
+[05dic2026 00:06:52.007] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo lost connection: Timed out
+[05dic2026 00:06:52.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  left the game
+[05dic2026 00:06:52.009] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  was slain by Zombie
+[05dic2026 00:06:52.012] [Server thread/INFO] [gravestone/]: The death ID of player Manolo is a1c7ff81-9d56-4cdd-baf9-0d52ee26d0ed
+[05dic2026 00:06:57.790] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <RedVicky03 ➁ > ZZZZZZZZZ
+[05dic2026 00:07:42.948] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  was blown up by Creeper
+[05dic2026 00:07:42.949] [Server thread/INFO] [gravestone/]: The death ID of player Goldensio is 9e2f2e1d-4fd7-4ed9-854d-de015865e1bb
+[05dic2026 00:08:29.320] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  fell from a high place
+[05dic2026 00:08:29.321] [Server thread/INFO] [gravestone/]: The death ID of player Goldensio is 517a0434-411c-4551-a177-85b4d24fb3e5
+[05dic2026 00:08:32.128] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > F
+[05dic2026 00:08:48.619] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Manolo[/192.168.1.50:53809] logged in with entity id 83835 at (-12.131826683676081, 78.0, -21.598245756573156)
+[05dic2026 00:08:48.627] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Manolo
+[05dic2026 00:08:48.628] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  joined the game
+[05dic2026 00:08:48.704] [Server thread/INFO] [Jade/]: Syncing config to Manolo (3a4cd8f1-cece-34c9-996b-1b80c9086eeb)
+[05dic2026 00:08:49.321] [Server thread/INFO] [pingwheel/]: Channel update: Manolo -> default
+[05dic2026 00:08:49.359] [Netty Server IO #2/INFO] [simplelogin/]: Player manolo has successfully logged in.
+[05dic2026 00:08:49.392] [Server thread/INFO] [journeymap/]: JourneyMap client version for Manolo: 6.0.7 (server version: 6.0.7)
+[05dic2026 00:09:23.013] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  has made the advancement [Acquire Hardware]
+[05dic2026 00:10:39.540] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  was shot by Skeleton
+[05dic2026 00:10:39.541] [Server thread/INFO] [gravestone/]: The death ID of player dracon8002 is 61725281-f754-460b-a999-e6262a6b1ef6
+[05dic2026 00:10:50.893] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-11, y=79, z=-18} BlockPos{x=-10, y=78, z=-18}
+[05dic2026 00:13:49.995] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Ice Bucket Challenge]
+[05dic2026 00:14:18.581] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  was shot by Skeleton
+[05dic2026 00:14:18.582] [Server thread/INFO] [gravestone/]: The death ID of player Manolo is 82af38a7-3093-44be-b008-c6deb96d9d17
+[05dic2026 00:14:25.398] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=5, y=73, z=-5}
+[05dic2026 00:14:26.194] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=5, y=72, z=-5}
+[05dic2026 00:14:29.192] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=4, y=71, z=-5}
+[05dic2026 00:14:30.341] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=5, y=72, z=-5}
+[05dic2026 00:15:02.316] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Made Mastonmo a server operator
+[05dic2026 00:15:05.053] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Made Manolo a server operator
+[05dic2026 00:15:13.248] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Made Manolo no longer a server operator]
+[05dic2026 00:15:18.808] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=5, y=72, z=-5} BlockPos{x=6, y=73, z=-5}
+[05dic2026 00:15:18.983] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=5, y=72, z=-5} BlockPos{x=6, y=73, z=-5}
+[05dic2026 00:16:00.716] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=5, y=72, z=-5} BlockPos{x=-7, y=72, z=-4}
+[05dic2026 00:16:07.840] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  was slain by Zombie
+[05dic2026 00:16:07.842] [Server thread/INFO] [gravestone/]: The death ID of player Manolo is 430e8f91-1cd2-46dc-9c99-5e61d091786c
+[05dic2026 00:16:26.152] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Made Manolo a server operator]
+[05dic2026 00:16:48.540] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Applied effect Regeneration to Manolo ➀ ]
+[05dic2026 00:17:21.644] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Made Manolo no longer a server operator]
+[05dic2026 00:19:35.800] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Ninja Ore]
+[05dic2026 00:20:22.488] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Applied effect Regeneration to Manolo ➀ ]
+[05dic2026 00:20:42.789] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > has ido al netheR_
+[05dic2026 00:20:45.549] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > No
+[05dic2026 00:20:48.852] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > ?
+[05dic2026 00:20:54.488] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Cofre de portal
+[05dic2026 00:20:57.438] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > a
+[05dic2026 00:21:02.640] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Ruined portal
+[05dic2026 00:23:54.245] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Summoned new Cow]
+[05dic2026 00:24:09.198] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Summoned new Cow]
+[05dic2026 00:24:52.694] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <RedVicky03 ➁ > Zzz
+[05dic2026 00:24:54.205] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <KetaconK ➃ > zz
+[05dic2026 00:27:37.693] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: KetaconK ➃  has made the advancement [Take Aim]
+[05dic2026 00:29:06.735] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo lost connection: Disconnected
+[05dic2026 00:29:06.735] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  left the game
+[05dic2026 00:39:28.600] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzzz
+[05dic2026 00:39:48.488] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK lost connection: Disconnected
+[05dic2026 00:39:48.488] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: KetaconK ➃  left the game
+[05dic2026 00:44:20.590] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Marticraft_22[/[fdfd::1ad3:6fc2]:61839] logged in with entity id 128010 at (11.5, 78.0, -15.5)
+[05dic2026 00:44:20.597] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Marticraft_22
+[05dic2026 00:44:20.600] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 joined the game
+[05dic2026 00:44:20.670] [Server thread/INFO] [Jade/]: Syncing config to Marticraft_22 (b1aaac0a-75d3-3fa6-a712-e54a59f95d01)
+[05dic2026 00:44:21.692] [Server thread/INFO] [pingwheel/]: Channel update: Marticraft_22 -> default
+[05dic2026 00:44:21.790] [Netty Server IO #3/INFO] [simplelogin/]: Player marticraft_22 has successfully registered.
+[05dic2026 00:44:21.791] [Server thread/INFO] [journeymap/]: JourneyMap client version for Marticraft_22: 6.0.7 (server version: 6.0.7)
+[05dic2026 00:45:34.450] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Marticraft_22> hola ayudaaaa
+[05dic2026 00:45:40.744] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Abre el chat
+[05dic2026 00:45:43.595] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > escoge nivle
+[05dic2026 00:45:49.646] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > debe de ser el mismo que el discord
+[05dic2026 00:45:55.684] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Marticraft_22> nivel 3
+[05dic2026 00:46:01.248] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Pues abre el chat i clica
+[05dic2026 00:46:03.305] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Marticraft_22: Triggered [nm_n3] (set value to 1)]
+[05dic2026 00:46:04.536] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > SOB
+[05dic2026 00:46:11.233] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > "nivel 3"
+[05dic2026 00:46:14.042] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > marti por favor...
+[05dic2026 00:46:21.791] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Marticraft_22 ➂ > im so sorry pls forgive me father
+[05dic2026 00:46:53.543] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=78, z=-17}
+[05dic2026 00:46:55.045] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=78, z=-17}
+[05dic2026 00:46:55.643] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=78, z=-17}
+[05dic2026 00:47:06.457] [SimpleLogin-Worker-1/INFO] [simplelogin/]: Auto saving entries
+[05dic2026 00:47:06.458] [SimpleLogin-Worker-1/INFO] [simplelogin/]: Done! Took 0ms.
+[05dic2026 00:50:42.545] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzzzzzz
+[05dic2026 00:51:42.789] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  has made the advancement [Cuteness Overload]
+[05dic2026 00:57:05.020] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Stone Age]
+[05dic2026 00:57:37.444] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [The Andesite Age]
+[05dic2026 00:58:16.888] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Bonk!]
+[05dic2026 01:05:20.348] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Monster Hunter]
+[05dic2026 01:05:53.645] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Fisherman'/135626, l='ServerLevel[world]', x=-2296.70, y=62.05, z=1820.30] died, message: 'Fisherman was slain by Drowned'
+[05dic2026 01:06:55.541] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <RedVicky03 ➁ > Zzzzz
+[05dic2026 01:07:10.586] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > zzzando
+[05dic2026 01:08:50.207] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: dracon8002 lost connection: Disconnected
+[05dic2026 01:08:50.208] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  left the game
+[05dic2026 01:09:19.227] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Fisherman'/135627, l='ServerLevel[world]', x=-2289.19, y=61.03, z=1840.47] died, message: 'Fisherman was slain by Drowned'
+[05dic2026 01:10:29.341] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  has made the advancement [Best Friends Forever]
+[05dic2026 01:10:49.831] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Getting an Upgrade]
+[05dic2026 01:13:31.236] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Boat (vehicle of Marticraft_22) moved wrongly! 0.5186488283073913
+[05dic2026 01:13:38.921] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Nitwit'/135685, l='ServerLevel[world]', x=-2300.37, y=62.46, z=1822.53] died, message: 'Nitwit was slain by Drowned'
+[05dic2026 01:14:59.115] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Hot Stuff]
+[05dic2026 01:15:27.085] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Not Silver]
+[05dic2026 01:16:04.516] [Server thread/INFO] [net.blay09.mods.netherportalfix.NetherPortalFix/]: No return portal found
+[05dic2026 01:16:04.775] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [We Need to Go Deeper]
+[05dic2026 01:16:08.502] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4047ms or 80 ticks behind
+[05dic2026 01:16:29.036] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Golden, ahora si
+[05dic2026 01:17:03.472] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Fisherman'/135559, l='ServerLevel[world]', x=-2301.55, y=62.49, z=1819.93] died, message: 'Fisherman was slain by Drowned'
+[05dic2026 01:17:35.538] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: dracon8002[/26.105.70.81:62985] logged in with entity id 151908 at (-1376.0407024417364, 64.0, -1122.8331370498518)
+[05dic2026 01:17:35.557] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player dracon8002
+[05dic2026 01:17:35.559] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  joined the game
+[05dic2026 01:17:35.600] [Server thread/INFO] [Jade/]: Syncing config to dracon8002 (f4830182-ed57-345f-96f8-e44c53b1ff3f)
+[05dic2026 01:17:35.862] [Server thread/INFO] [pingwheel/]: Channel update: dracon8002 -> default
+[05dic2026 01:17:36.004] [Netty Server IO #4/INFO] [simplelogin/]: Player dracon8002 has successfully logged in.
+[05dic2026 01:17:36.006] [Server thread/INFO] [journeymap/]: JourneyMap client version for dracon8002: 6.0.7 (server version: 6.0.7)
+[05dic2026 01:18:12.226] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Cartographer'/135560, l='ServerLevel[world]', x=-2286.68, y=62.05, z=1834.81] died, message: 'Cartographer was slain by Drowned'
+[05dic2026 01:22:27.188] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzzz
+[05dic2026 01:23:50.923] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Acquire Hardware]
+[05dic2026 01:24:36.137] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Hunt and Gather]
+[05dic2026 01:26:54.374] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -112.90806583108133,-13.5,-209.76551767135106
+[05dic2026 01:31:40.043] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > esejeiache
+[05dic2026 01:33:45.596] [Server thread/INFO] [journeymap/]: mp (FileLoaded) Setting config file to version "6.0.7": journeymap.server.mp.config
+[05dic2026 01:35:14.293] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Bonfire Lit]
+[05dic2026 01:35:33.485] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzz
+[05dic2026 01:35:36.939] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <RedVicky03 ➁ > Zzzzzz
+[05dic2026 01:35:46.782] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Crops of the Wild]
+[05dic2026 01:36:14.037] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <RedVicky03 ➁ > ZZZZZZZZZZZZZZZZZZZZZZZZZ
+[05dic2026 01:36:28.744] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > esejeiache
+[05dic2026 01:38:30.652] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Marticraft_22 lost connection: Disconnected
+[05dic2026 01:38:30.653] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  left the game
+[05dic2026 01:38:42.628] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Marticraft_22[/[fdfd::1ad3:6fc2]:53211] logged in with entity id 165519 at (-1372.47301412519, 64.0, -1127.3267411996972)
+[05dic2026 01:38:42.641] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Marticraft_22
+[05dic2026 01:38:42.643] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  joined the game
+[05dic2026 01:38:42.737] [Server thread/INFO] [Jade/]: Syncing config to Marticraft_22 (b1aaac0a-75d3-3fa6-a712-e54a59f95d01)
+[05dic2026 01:38:42.812] [Server thread/INFO] [pingwheel/]: Channel update: Marticraft_22 -> default
+[05dic2026 01:38:42.881] [Netty Server IO #5/INFO] [simplelogin/]: Player marticraft_22 has successfully logged in.
+[05dic2026 01:38:42.897] [Server thread/INFO] [journeymap/]: JourneyMap client version for Marticraft_22: 6.0.7 (server version: 6.0.7)
+[05dic2026 01:39:35.355] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 115.09565516935731,15.4375,206.93143656143275
+[05dic2026 01:39:58.141] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  has made the advancement [Crops of the Wild]
+[05dic2026 01:40:28.938] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Hay alguien generando chunks?
+[05dic2026 01:40:37.788] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Cabrones
+[05dic2026 01:40:44.439] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > marti y yo estamos haciendo nuestra casa
+[05dic2026 01:40:48.050] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > k
+[05dic2026 01:45:23.988] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [A Seedy Place]
+[05dic2026 01:45:58.295] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > De aqui a mas o menos 1h y 15min cierro
+[05dic2026 01:46:10.939] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Ya otro dia gestionamos el tema del host
+[05dic2026 01:47:03.397] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzzzzzzz
+[05dic2026 01:48:36.891] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Marticraft_22 moved too quickly! -7.262415618376735,2.0,6.6315618112855645
+[05dic2026 01:51:29.171] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: KetaconK[/26.8.87.52:57368] logged in with entity id 177951 at (-1340.5223551772153, 70.5625, 2972.5788147646444)
+[05dic2026 01:51:29.179] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player KetaconK
+[05dic2026 01:51:29.181] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: KetaconK ➃  joined the game
+[05dic2026 01:51:29.244] [Server thread/INFO] [Jade/]: Syncing config to KetaconK (babf614d-59a9-3f1e-a39c-3393739f16a9)
+[05dic2026 01:51:29.866] [Server thread/INFO] [pingwheel/]: Channel update: KetaconK -> default
+[05dic2026 01:51:29.919] [Netty Server IO #8/INFO] [simplelogin/]: Player ketaconk has successfully logged in.
+[05dic2026 01:51:29.934] [Server thread/INFO] [journeymap/]: JourneyMap client version for KetaconK: 6.0.7 (server version: 6.0.7)
+[05dic2026 01:53:34.245] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1737, y=64, z=3208} BlockPos{x=-1737, y=63, z=3207}
+[05dic2026 01:53:34.294] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1737, y=64, z=3208} BlockPos{x=-1737, y=63, z=3207}
+[05dic2026 01:53:34.343] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1737, y=64, z=3208} BlockPos{x=-1737, y=63, z=3207}
+[05dic2026 01:53:34.392] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1737, y=64, z=3208} BlockPos{x=-1737, y=63, z=3207}
+[05dic2026 01:53:34.445] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1735, y=64, z=3208} BlockPos{x=-1737, y=63, z=3207}
+[05dic2026 01:54:24.094] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Suit Up]
+[05dic2026 02:00:27.732] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Mason'/181562, l='ServerLevel[world]', x=-1928.30, y=66.00, z=3340.68] died, message: 'Mason was slain by Zombie'
+[05dic2026 02:01:19.595] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Best Friends Forever]
+[05dic2026 02:04:40.460] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  has made the advancement [Cover Me with Diamonds]
+[05dic2026 02:05:03.209] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1894, y=81, z=3240} BlockPos{x=-1892, y=79, z=3241}
+[05dic2026 02:05:03.253] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1894, y=81, z=3240} BlockPos{x=-1892, y=79, z=3241}
+[05dic2026 02:05:03.295] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1894, y=81, z=3240} BlockPos{x=-1892, y=79, z=3241}
+[05dic2026 02:05:03.376] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1894, y=81, z=3240} BlockPos{x=-1892, y=79, z=3241}
+[05dic2026 02:06:12.522] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  has made the advancement [The Parrots and the Bats]
+[05dic2026 02:11:43.386] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Sweet Dreams]
+[05dic2026 02:12:05.186] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > marc como era el shorcut para abrir la mochila?
+[05dic2026 02:12:46.664] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Normalmente es b pero tienes que cambiarlo
+[05dic2026 02:12:59.942] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > ok
+[05dic2026 02:13:10.997] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > hace conflicto con el jurney
+[05dic2026 02:16:27.610] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2004ms or 40 ticks behind
+[05dic2026 02:16:55.540] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
+[05dic2026 02:16:55.540] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
+[05dic2026 02:16:55.618] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2062ms or 41 ticks behind
+[05dic2026 02:17:02.341] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Mastonmo[/[fdfd::1a45:b0e5]:31956] logged in with entity id 203827 at (-3175.184626004934, 106.0, 4136.590465764509)
+[05dic2026 02:17:02.351] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Mastonmo
+[05dic2026 02:17:02.363] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  joined the game
+[05dic2026 02:17:02.443] [Server thread/INFO] [Jade/]: Syncing config to Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c)
+[05dic2026 02:17:02.585] [Netty Server IO #10/INFO] [simplelogin/]: Player mastonmo has successfully logged in.
+[05dic2026 02:17:02.668] [Server thread/INFO] [pingwheel/]: Channel update: Mastonmo -> default
+[05dic2026 02:17:02.674] [Server thread/INFO] [journeymap/]: JourneyMap client version for Mastonmo: 6.0.7 (server version: 6.0.7)
+[05dic2026 02:17:06.441] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
+[05dic2026 02:17:06.442] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
+[05dic2026 02:19:04.309] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Mastonmo[/127.0.0.1:31973] logged in with entity id 206167 at (-3175.184626004934, 106.0, 4136.590465764509)
+[05dic2026 02:19:04.318] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Mastonmo
+[05dic2026 02:19:04.327] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  joined the game
+[05dic2026 02:19:04.353] [Server thread/INFO] [Jade/]: Syncing config to Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c)
+[05dic2026 02:19:04.649] [Server thread/INFO] [pingwheel/]: Channel update: Mastonmo -> default
+[05dic2026 02:19:04.703] [Netty Server IO #12/INFO] [simplelogin/]: Player mastonmo has successfully logged in.
+[05dic2026 02:19:04.735] [Server thread/INFO] [journeymap/]: JourneyMap client version for Mastonmo: 6.0.7 (server version: 6.0.7)
+[05dic2026 02:19:15.565] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2010ms or 40 ticks behind
+[05dic2026 02:23:09.418] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzzz
+[05dic2026 02:23:16.593] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > z z z z z z z z z
+[05dic2026 02:23:19.400] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzzzzzzzz
+[05dic2026 02:25:00.942] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Hunt and Gather]
+[05dic2026 02:25:30.743] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has reached the goal [Half a flight]
+[05dic2026 02:27:27.799] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  has made the advancement [Hunt and Gather]
+[05dic2026 02:28:13.358] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio moved too quickly! -0.8608585128924915,-1.0,-9.937707975296235
+[05dic2026 02:28:40.222] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 11816ms or 236 ticks behind
+[05dic2026 02:28:40.293] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio moved too quickly! 3.973034125375534,-0.5047991229940791,9.37891170687908
+[05dic2026 02:28:40.444] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 1.6331066612815448,9.429480172190125,3.981616799938365
+[05dic2026 02:28:52.090] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Wtf
+[05dic2026 02:28:53.937] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > golden
+[05dic2026 02:28:59.683] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > ?
+[05dic2026 02:29:07.390] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > he abierto cofre de un barco y se ha lagueado
+[05dic2026 02:29:16.582] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > el mod del shipreck talvez no va
+[05dic2026 02:29:18.596] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > bruh
+[05dic2026 02:29:20.150] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > :sob:
+[05dic2026 02:33:43.785] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > cuidado
+[05dic2026 02:33:53.936] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Voy a abrir otro cofre del barco
+[05dic2026 02:33:58.486] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > talvez haga bug
+[05dic2026 02:34:02.889] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > No os pongais en peligro ahora
+[05dic2026 02:34:14.189] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2184ms or 43 ticks behind
+[05dic2026 02:34:17.790] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > creo que aqui no laguea
+[05dic2026 02:34:23.137] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > es tps
+[05dic2026 02:36:14.587] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > pero si golden, hay que cambiarlo
+[05dic2026 02:36:29.714] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > a mi si que me ha petado
+[05dic2026 02:36:30.279] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > NO PUEDE SER
+[05dic2026 02:36:36.694] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > UN BIOMA DE SETAS
+[05dic2026 02:36:45.436] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > no jodas
+[05dic2026 02:37:11.078] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Marticraft_22 ➂ > uqanto queda para closing?
+[05dic2026 02:37:15.346] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > ha petado
+[05dic2026 02:37:18.686] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: dracon8002 lost connection: Timed out
+[05dic2026 02:37:18.686] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  left the game
+[05dic2026 02:37:20.543] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > 20 mins ~
+[05dic2026 02:37:27.436] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[05dic2026 02:37:27.436] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[05dic2026 02:37:38.781] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:56384] logged in with entity id 222497 at (6.050831042893902, 78.1875, -15.762499988079071)
+[05dic2026 02:37:38.792] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
+[05dic2026 02:37:38.794] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
+[05dic2026 02:37:38.895] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
+[05dic2026 02:37:39.132] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
+[05dic2026 02:37:39.180] [Netty Server IO #13/INFO] [simplelogin/]: Player goldensio has successfully logged in.
+[05dic2026 02:37:39.192] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
+[05dic2026 02:37:42.975] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: dracon8002[/26.105.70.81:63094] logged in with entity id 222710 at (-1374.8281471234218, 64.0, -1129.6050248578404)
+[05dic2026 02:37:42.983] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player dracon8002
+[05dic2026 02:37:42.985] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  joined the game
+[05dic2026 02:37:43.046] [Server thread/INFO] [Jade/]: Syncing config to dracon8002 (f4830182-ed57-345f-96f8-e44c53b1ff3f)
+[05dic2026 02:37:43.182] [Server thread/INFO] [pingwheel/]: Channel update: dracon8002 -> default
+[05dic2026 02:37:43.233] [Netty Server IO #14/INFO] [simplelogin/]: Player dracon8002 has successfully logged in.
+[05dic2026 02:37:43.259] [Server thread/INFO] [journeymap/]: JourneyMap client version for dracon8002: 6.0.7 (server version: 6.0.7)
+[05dic2026 02:37:55.373] [Worker-Main-10/WARN] [net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement/]: Empty or non-existent pool: kaisyn:village/exclusives/mediterranean/villager_bishop
+[05dic2026 02:38:09.543] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=79, z=-17}
+[05dic2026 02:38:10.354] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=79, z=-17}
+[05dic2026 02:38:12.011] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=79, z=-17}
+[05dic2026 02:38:12.780] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=79, z=-17}
+[05dic2026 02:38:13.753] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=79, z=-17}
+[05dic2026 02:38:16.203] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=6, y=79, z=-17}
+[05dic2026 02:38:20.088] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > bruh marc
+[05dic2026 02:38:23.102] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > ?
+[05dic2026 02:38:27.671] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > por la proteccion de spawn no se puede usar la waystone
+[05dic2026 02:38:31.726] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > huh
+[05dic2026 02:38:35.900] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > lmao
+[05dic2026 02:38:57.641] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Pues lo mirare
+[05dic2026 02:39:09.360] [Worker-Main-6/WARN] [net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement/]: Empty or non-existent pool: fdbosses:malkuth
+[05dic2026 02:39:57.593] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzzzz
+[05dic2026 02:40:03.138] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > zzzando
+[05dic2026 02:43:26.553] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  has made the advancement [Hot Stuff]
+[05dic2026 02:43:32.216] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2011ms or 40 ticks behind
+[05dic2026 02:43:46.238] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1822, y=100, z=3679} BlockPos{x=-1822, y=98, z=3681}
+[05dic2026 02:43:46.286] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1822, y=100, z=3679} BlockPos{x=-1822, y=98, z=3681}
+[05dic2026 02:43:46.334] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1822, y=100, z=3679} BlockPos{x=-1822, y=98, z=3681}
+[05dic2026 02:43:46.425] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1822, y=100, z=3679} BlockPos{x=-1822, y=98, z=3681}
+[05dic2026 02:43:46.465] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1822, y=100, z=3679} BlockPos{x=-1822, y=98, z=3681}
+[05dic2026 02:44:29.299] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1820, y=118, z=3806} BlockPos{x=-1819, y=117, z=3806}
+[05dic2026 02:44:29.345] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1820, y=118, z=3806} BlockPos{x=-1819, y=117, z=3806}
+[05dic2026 02:46:04.548] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  has made the advancement [Fishy Business]
+[05dic2026 02:46:08.600] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2241.103219251895,-0.050000011920928955,228.58332988539678
+[05dic2026 02:46:08.602] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2241.103219251895,-0.050000011920928955,228.58332988539678
+[05dic2026 02:46:16.855] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2239.777646675365,-0.5,231.28168280779346
+[05dic2026 02:47:04.737] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Marticraft_22 lost connection: Disconnected
+[05dic2026 02:47:04.738] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  left the game
+[05dic2026 02:47:04.808] [Server thread/WARN] [net.minecraft.network.Connection/]: handleDisconnection() called twice
+[05dic2026 02:47:14.169] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Marticraft_22[/[fdfd::1ad3:6fc2]:57035] logged in with entity id 233560 at (-1377.5629820859376, 64.0, -1150.3473332988133)
+[05dic2026 02:47:14.177] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Marticraft_22
+[05dic2026 02:47:14.179] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  joined the game
+[05dic2026 02:47:14.264] [Server thread/INFO] [Jade/]: Syncing config to Marticraft_22 (b1aaac0a-75d3-3fa6-a712-e54a59f95d01)
+[05dic2026 02:47:14.375] [Server thread/INFO] [pingwheel/]: Channel update: Marticraft_22 -> default
+[05dic2026 02:47:14.429] [Netty Server IO #15/INFO] [simplelogin/]: Player marticraft_22 has successfully logged in.
+[05dic2026 02:47:14.430] [Server thread/INFO] [journeymap/]: JourneyMap client version for Marticraft_22: 6.0.7 (server version: 6.0.7)
+[05dic2026 02:54:48.935] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzz
+[05dic2026 02:54:59.381] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzzzz
+[05dic2026 02:55:00.431] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > voy
+[05dic2026 02:55:04.231] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > z z z z zzz
+[05dic2026 02:55:04.780] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Marticraft_22 ➂ > niet brache
+[05dic2026 02:55:06.632] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > zzzzzzzzz
+[05dic2026 02:55:59.928] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > te veo
+[05dic2026 02:56:15.035] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Marticraft_22 ➂ > eso es que me ves
+[05dic2026 02:56:39.041] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > buenos dias familia
+[05dic2026 02:56:43.227] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <RedVicky03 ➁ > jelou
+[05dic2026 02:57:39.382] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1964, y=80, z=3275} BlockPos{x=-1965, y=79, z=3276}
+[05dic2026 02:58:24.980] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK lost connection: Disconnected
+[05dic2026 02:58:24.980] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: KetaconK ➃  left the game
+[05dic2026 02:59:39.879] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Vayan preparandose
+[05dic2026 03:00:05.131] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > oke
+[05dic2026 03:01:29.738] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio moved too quickly! 9.113262049111427,4.5104836763540845,-1.0620767403434002
+[05dic2026 03:01:55.877] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 lost connection: Disconnected
+[05dic2026 03:01:55.877] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  left the game
+[05dic2026 03:02:00.578] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Vayan abandonado
+[05dic2026 03:02:16.976] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > Goodbye.
+[05dic2026 03:02:21.625] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > fa you maniga
+[05dic2026 03:02:24.929] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > faaaaa
+[05dic2026 03:02:37.380] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[05dic2026 03:02:37.380] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[05dic2026 03:02:41.705] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: dracon8002 lost connection: Disconnected
+[05dic2026 03:02:41.705] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  left the game
+[05dic2026 03:03:14.927] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Marticraft_22 lost connection: Disconnected
+[05dic2026 03:03:14.928] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marticraft_22 ➂  left the game
+[05dic2026 03:03:37.417] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
+[05dic2026 03:03:37.417] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
+[05dic2026 03:03:41.007] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
+[05dic2026 03:03:41.496] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[05dic2026 03:03:41.563] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[05dic2026 03:03:41.563] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[05dic2026 03:03:41.618] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[05dic2026 03:03:46.894] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[05dic2026 03:03:47.029] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[05dic2026 03:03:47.063] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[05dic2026 03:03:47.064] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[05dic2026 03:03:47.065] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[05dic2026 03:03:47.065] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[05dic2026 03:04:06.913] [Server thread/INFO] [simplelogin/]: Shutting down player login handler
+[05dic2026 03:04:06.913] [Server thread/INFO] [simplelogin/]: Disabling all plugins
+[05dic2026 03:04:06.918] [Server thread/INFO] [simplelogin/]: Saving all entries
+[05dic2026 03:04:06.921] [Server thread/INFO] [Framework/]: Unloading server configs...
+[05dic2026 03:04:06.931] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[05dic2026 03:04:06.964] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[05dic2026 03:04:07.055] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped

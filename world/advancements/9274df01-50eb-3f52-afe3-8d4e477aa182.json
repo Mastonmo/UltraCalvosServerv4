@@ -1,0 +1,21 @@
+{
+  "takesapillage:root": {
+    "criteria": {
+      "always": "2026-12-04 22:43:35 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-04 22:43:35 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:dark_forest": "2026-12-04 22:43:36 +0100"
+    },
+    "done": false
+  },
+  "DataVersion": 3465
+}
