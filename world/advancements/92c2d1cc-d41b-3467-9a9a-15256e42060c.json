@@ -16,6 +16,7 @@
       "minecraft:mushroom_fields": "2026-12-05 02:36:51 +0100",
       "minecraft:taiga": "2026-12-05 02:00:04 +0100",
       "minecraft:deep_ocean": "2026-12-05 02:28:16 +0100",
+      "minecraft:frozen_river": "2026-12-06 16:47:28 +0100",
       "minecraft:cherry_grove": "2026-12-05 02:26:26 +0100",
       "minecraft:birch_forest": "2026-12-05 00:34:03 +0100",
       "minecraft:savanna_plateau": "2026-12-05 00:21:37 +0100",
@@ -25,13 +26,17 @@
       "minecraft:lukewarm_ocean": "2026-12-05 00:15:45 +0100",
       "minecraft:river": "2026-12-04 22:58:59 +0100",
       "minecraft:stony_shore": "2026-12-05 00:15:07 +0100",
+      "minecraft:snowy_plains": "2026-12-06 16:50:17 +0100",
       "minecraft:dripstone_caves": "2026-12-05 02:58:17 +0100",
+      "minecraft:snowy_taiga": "2026-12-06 16:47:26 +0100",
       "minecraft:grove": "2026-12-05 01:44:32 +0100",
       "minecraft:cold_ocean": "2026-12-04 23:56:28 +0100",
       "minecraft:forest": "2026-12-04 23:02:51 +0100",
+      "minecraft:lush_caves": "2026-12-06 18:01:33 +0100",
       "minecraft:deep_cold_ocean": "2026-12-05 02:28:13 +0100",
       "minecraft:ocean": "2026-12-04 23:01:47 +0100",
       "minecraft:old_growth_birch_forest": "2026-12-05 00:37:04 +0100",
+      "minecraft:deep_dark": "2026-12-06 23:45:37 +0100",
       "minecraft:meadow": "2026-12-05 01:14:30 +0100",
       "minecraft:savanna": "2026-12-05 00:18:14 +0100",
       "minecraft:plains": "2026-12-04 23:59:45 +0100"
@@ -1396,13 +1401,16 @@
   },
   "biomesoplenty:biomesoplenty/all_biomes": {
     "criteria": {
+      "muskeg": "2026-12-06 16:47:29 +0100",
       "woodland": "2026-12-05 01:49:19 +0100",
+      "shrubland": "2026-12-06 14:06:15 +0100",
       "rocky_shrubland": "2026-12-05 01:46:13 +0100",
       "scrubland": "2026-12-05 00:15:52 +0100",
       "erupting_inferno": "2026-12-05 01:16:08 +0100",
       "highland": "2026-12-04 23:27:38 +0100",
       "jacaranda_glade": "2026-12-04 23:54:11 +0100",
       "jade_cliffs": "2026-12-05 20:56:26 +0100",
+      "cold_desert": "2026-12-06 16:50:15 +0100",
       "old_growth_woodland": "2026-12-05 00:29:57 +0100",
       "maple_woods": "2026-12-05 02:00:12 +0100",
       "crystalline_chasm": "2026-12-06 02:38:32 +0100",
@@ -1419,13 +1427,16 @@
       "pasture": "2026-12-05 21:18:57 +0100",
       "volcanic_plains": "2026-12-05 01:47:49 +0100",
       "lavender_field": "2026-12-05 00:12:20 +0100",
+      "fir_clearing": "2026-12-06 14:08:48 +0100",
       "pumpkin_patch": "2026-12-05 02:19:50 +0100",
       "grassland": "2026-12-04 22:59:57 +0100",
       "prairie": "2026-12-05 00:12:53 +0100",
+      "snowy_fir_clearing": "2026-12-06 16:49:15 +0100",
       "gravel_beach": "2026-12-04 23:56:40 +0100",
       "undergrowth": "2026-12-06 01:54:50 +0100",
       "rainforest": "2026-12-05 01:46:12 +0100",
       "crag": "2026-12-05 02:23:47 +0100",
+      "snowy_maple_woods": "2026-12-06 16:48:48 +0100",
       "ominous_woods": "2026-12-05 02:43:25 +0100"
     },
     "done": false
@@ -1924,6 +1935,7 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
+      "cooked_porkchop": "2026-12-06 13:28:58 +0100",
       "cooked_mutton": "2026-12-04 23:09:25 +0100",
       "cooked_beef": "2026-12-04 23:00:25 +0100",
       "mutton": "2026-12-05 22:21:20 +0100",
@@ -2234,15 +2246,20 @@
       "minecraft:pillager": "2026-12-05 00:03:54 +0100",
       "minecraft:blaze": "2026-12-06 02:40:49 +0100",
       "minecraft:skeleton": "2026-12-04 23:29:19 +0100",
+      "minecraft:ravager": "2026-12-06 17:05:30 +0100",
       "minecraft:ghast": "2026-12-06 02:16:55 +0100",
       "minecraft:hoglin": "2026-12-06 01:58:55 +0100",
+      "minecraft:vindicator": "2026-12-06 16:24:59 +0100",
       "minecraft:magma_cube": "2026-12-06 02:41:13 +0100",
       "minecraft:spider": "2026-12-04 23:30:19 +0100",
       "minecraft:creeper": "2026-12-04 23:04:52 +0100",
+      "minecraft:evoker": "2026-12-06 16:57:18 +0100",
+      "minecraft:slime": "2026-12-06 23:53:20 +0100",
       "minecraft:witch": "2026-12-05 00:03:21 +0100",
       "minecraft:wither_skeleton": "2026-12-06 02:40:59 +0100",
       "minecraft:cave_spider": "2026-12-05 14:09:28 +0100",
       "minecraft:enderman": "2026-12-05 00:10:24 +0100",
+      "minecraft:vex": "2026-12-06 17:10:32 +0100",
       "minecraft:zombie": "2026-12-04 23:29:10 +0100",
       "minecraft:drowned": "2026-12-05 01:03:58 +0100",
       "minecraft:zombie_villager": "2026-12-04 23:47:33 +0100"
@@ -7466,9 +7483,12 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
+      "sweet_berries": "2026-12-06 13:23:11 +0100",
+      "kelp": "2026-12-06 20:18:38 +0100",
       "sugar_cane": "2026-12-06 00:39:07 +0100",
       "potato": "2026-12-05 22:31:15 +0100",
       "red_mushroom": "2026-12-05 02:38:15 +0100",
+      "nether_wart": "2026-12-06 13:07:37 +0100",
       "wheat": "2026-12-05 22:07:28 +0100",
       "carrot": "2026-12-05 22:31:18 +0100"
     },
@@ -10872,27 +10892,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/fletching_table": {
+  "minecraft:nether/find_fortress": {
     "criteria": {
-      "has_flint": "2026-12-06 03:00:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/brewing/magma_cream": {
-    "criteria": {
-      "has_blaze_powder": "2026-12-06 02:48:19 +0100"
-    },
-    "done": true
-  },
-  "minecraft:nether/brew_potion": {
-    "criteria": {
-      "potion": "2026-12-06 02:53:48 +0100"
-    },
-    "done": true
-  },
-  "doggytalents:recipes/decorations/witch_hat": {
-    "criteria": {
-      "has_potion": "2026-12-06 02:51:22 +0100"
+      "fortress": "2026-12-06 02:40:24 +0100"
     },
     "done": true
   },
@@ -10902,39 +10904,15 @@
     },
     "done": true
   },
-  "supplementaries:recipes/flint_block": {
+  "minecraft:recipes/brewing/blaze_powder": {
     "criteria": {
-      "has_flint": "2026-12-06 03:00:22 +0100"
+      "has_blaze_rod": "2026-12-06 02:41:16 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/misc/fire_charge": {
+  "minecraft:recipes/brewing/brewing_stand": {
     "criteria": {
-      "has_blaze_powder": "2026-12-06 02:48:19 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/ender_eye": {
-    "criteria": {
-      "has_blaze_powder": "2026-12-06 02:48:19 +0100"
-    },
-    "done": true
-  },
-  "minecraft:nether/find_fortress": {
-    "criteria": {
-      "fortress": "2026-12-06 02:40:24 +0100"
-    },
-    "done": true
-  },
-  "doggytalents:recipes/food/energizer_stick": {
-    "criteria": {
-      "has_sugar": "2026-12-06 02:52:26 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/combat/arrow": {
-    "criteria": {
-      "has_flint": "2026-12-06 03:00:22 +0100"
+      "has_blaze_rod": "2026-12-06 02:41:16 +0100"
     },
     "done": true
   },
@@ -10950,33 +10928,9 @@
     },
     "done": true
   },
-  "minecraft:adventure/trade": {
-    "criteria": {
-      "traded": "2026-12-06 03:01:19 +0100"
-    },
-    "done": true
-  },
   "minecraft:nether/get_wither_skull": {
     "criteria": {
       "wither_skull": "2026-12-06 02:46:06 +0100"
-    },
-    "done": true
-  },
-  "minecraft:story/cure_zombie_villager": {
-    "criteria": {
-      "cured_zombie": "2026-12-06 02:59:25 +0100"
-    },
-    "done": true
-  },
-  "supplementaries:recipes/sugar_cube": {
-    "criteria": {
-      "has_sugar": "2026-12-06 02:52:26 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/brewing/blaze_powder": {
-    "criteria": {
-      "has_blaze_rod": "2026-12-06 02:41:16 +0100"
     },
     "done": true
   },
@@ -10986,9 +10940,1245 @@
     },
     "done": true
   },
-  "minecraft:recipes/brewing/brewing_stand": {
+  "minecraft:recipes/brewing/magma_cream": {
     "criteria": {
-      "has_blaze_rod": "2026-12-06 02:41:16 +0100"
+      "has_blaze_powder": "2026-12-06 02:48:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/fire_charge": {
+    "criteria": {
+      "has_blaze_powder": "2026-12-06 02:48:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/ender_eye": {
+    "criteria": {
+      "has_blaze_powder": "2026-12-06 02:48:19 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/witch_hat": {
+    "criteria": {
+      "has_potion": "2026-12-06 02:51:22 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/food/energizer_stick": {
+    "criteria": {
+      "has_sugar": "2026-12-06 02:52:26 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/sugar_cube": {
+    "criteria": {
+      "has_sugar": "2026-12-06 02:52:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/brew_potion": {
+    "criteria": {
+      "potion": "2026-12-06 02:53:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:story/cure_zombie_villager": {
+    "criteria": {
+      "cured_zombie": "2026-12-06 02:59:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/fletching_table": {
+    "criteria": {
+      "has_flint": "2026-12-06 03:00:22 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/flint_block": {
+    "criteria": {
+      "has_flint": "2026-12-06 03:00:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/arrow": {
+    "criteria": {
+      "has_flint": "2026-12-06 03:00:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/trade": {
+    "criteria": {
+      "traded": "2026-12-06 03:01:19 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/dirt_fence": {
+    "criteria": {
+      "has_block": "2026-12-06 13:00:14 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/dirt_trapdoor": {
+    "criteria": {
+      "has_block": "2026-12-06 13:00:14 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/dirt_slab": {
+    "criteria": {
+      "has_block": "2026-12-06 13:00:14 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/dirt_door": {
+    "criteria": {
+      "has_block": "2026-12-06 13:00:14 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/dirt_fence_gate": {
+    "criteria": {
+      "has_block": "2026-12-06 13:00:14 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/building_blocks/dirt_stairs": {
+    "criteria": {
+      "has_block": "2026-12-06 13:00:14 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/birch_cabinet": {
+    "criteria": {
+      "has_birch_trapdoor": "2026-12-06 13:04:35 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_lamp": {
+    "criteria": {
+      "has_glowstone": "2026-12-06 13:28:35 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/sand_trapdoor": {
+    "criteria": {
+      "has_block": "2026-12-06 13:29:41 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/sand_fence_gate": {
+    "criteria": {
+      "has_block": "2026-12-06 13:29:41 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/sand_slab": {
+    "criteria": {
+      "has_block": "2026-12-06 13:29:41 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/sand_door": {
+    "criteria": {
+      "has_block": "2026-12-06 13:29:41 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/building_blocks/sand_stairs": {
+    "criteria": {
+      "has_block": "2026-12-06 13:29:41 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/sand_fence": {
+    "criteria": {
+      "has_block": "2026-12-06 13:29:41 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/misc/tin_ingot_from_blasting": {
+    "criteria": {
+      "has_the_recipe": "2026-12-06 15:58:27 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/flute": {
+    "criteria": {
+      "has_bamboo": "2026-12-06 16:07:21 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/snorkel": {
+    "criteria": {
+      "has_bamboo": "2026-12-06 16:07:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick_from_bamboo_item": {
+    "criteria": {
+      "has_bamboo": "2026-12-06 16:07:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_block": {
+    "criteria": {
+      "has_bamboo": "2026-12-06 16:07:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/scaffolding": {
+    "criteria": {
+      "has_bamboo": "2026-12-06 16:07:21 +0100"
+    },
+    "done": true
+  },
+  "takesapillage:pillager_camp": {
+    "criteria": {
+      "in_pillager_camp": "2026-12-06 16:24:44 +0100"
+    },
+    "done": true
+  },
+  "ironchest:recipes/decorations/chests/trapped_iron_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-06 16:27:10 +0100"
+    },
+    "done": true
+  },
+  "ironchest:recipes/decorations/chests/trapped_diamond_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-06 16:27:10 +0100"
+    },
+    "done": true
+  },
+  "ironchest:recipes/decorations/chests/trapped_copper_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-06 16:27:10 +0100"
+    },
+    "done": true
+  },
+  "ironchest:recipes/decorations/chests/trapped_crystal_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-06 16:27:10 +0100"
+    },
+    "done": true
+  },
+  "ironchest:recipes/decorations/chests/trapped_gold_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-06 16:27:10 +0100"
+    },
+    "done": true
+  },
+  "ironchest:recipes/decorations/chests/trapped_obsidian_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-06 16:27:10 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/trapped_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-06 16:27:10 +0100"
+    },
+    "done": true
+  },
+  "ironchest:recipes/decorations/chests/trapped_dirt_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-06 16:27:10 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/green_dye_from_seagrass": {
+    "criteria": {
+      "has_seagrass": "2026-12-06 16:32:23 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_bricks": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_bricks_from_stone_stonecutting": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_slab": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_stairs_from_stone_stonecutting": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/stone_button": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/stone_pressure_plate": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/stone_stepping_stones": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/stone_lamp": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_stairs": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stonecutter": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_stone": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stone_brick_walls_from_stone_stonecutting": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_slab_from_stone_stonecutting": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_stairs_from_stone_stonecutting": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_slab_from_stone_stonecutting": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_stone_bricks_stone_from_stonecutting": {
+    "criteria": {
+      "has_stone": "2026-12-06 16:38:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/blast_furnace": {
+    "criteria": {
+      "has_smooth_stone": "2026-12-06 16:41:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_stone_slab": {
+    "criteria": {
+      "has_smooth_stone": "2026-12-06 16:41:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_stone_slab_from_smooth_stone_stonecutting": {
+    "criteria": {
+      "has_smooth_stone": "2026-12-06 16:41:14 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_cooler_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/green_kitchen_cabinetry": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_sofa_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_stool_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/green_candle": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/green_kitchen_drawer": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/green_basin": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_toilet": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_green_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_kitchen_drawer_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_green_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/green_kitchen_storage_cabinet": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_kitchen_storage_cabinet_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_lamp_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_grill_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/cyan_dye": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/green_bath": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_green_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/green_kitchen_sink": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/candle_holders/candle_holder_green_dye": {
+    "criteria": {
+      "forge:dyes/green": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_kitchen_sink_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/green_toilet": {
+    "criteria": {
+      "has_green_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_trampoline_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/green_kitchen_cabinetry_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 16:44:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/walk_on_powder_snow_with_leather_boots": {
+    "criteria": {
+      "walk_on_powder_snow_with_leather_boots": "2026-12-06 16:52:27 +0100"
+    },
+    "done": true
+  },
+  "takesapillage:bastille": {
+    "criteria": {
+      "in_bastille": "2026-12-06 16:57:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/sentry_armor_trim_smithing_template": {
+    "criteria": {
+      "has_sentry_armor_trim_smithing_template": "2026-12-06 17:03:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/sentry_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-12-06 17:03:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/spectral_arrow": {
+    "criteria": {
+      "has_glowstone_dust": "2026-12-06 17:12:30 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glowstone": {
+    "criteria": {
+      "has_glowstone_dust": "2026-12-06 17:12:30 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper_stairs_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-12-06 17:17:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper": {
+    "criteria": {
+      "has_copper_block": "2026-12-06 17:17:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_block_from_honeycomb": {
+    "criteria": {
+      "has_copper_block": "2026-12-06 17:17:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-12-06 17:17:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot": {
+    "criteria": {
+      "has_copper_block": "2026-12-06 17:17:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper_slab_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-12-06 17:17:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/voluntary_exile": {
+    "criteria": {
+      "voluntary_exile": "2026-12-06 17:19:44 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/glow_berry_custard": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-06 17:26:05 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/hot_cocoa": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-06 17:26:05 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/milk_bottle": {
+    "criteria": {
+      "has_milk_bucket": "2026-12-06 17:26:05 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/food/cheese": {
+    "criteria": {
+      "has_milk": "2026-12-06 17:26:05 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/clay": {
+    "criteria": {
+      "has_clay_ball": "2026-12-06 17:28:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/brick": {
+    "criteria": {
+      "has_clay_ball": "2026-12-06 17:28:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/hero_of_the_village": {
+    "criteria": {
+      "hero_of_the_village": "2026-12-06 17:32:58 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/iron_backpack_from_copper": {
+    "criteria": {
+      "has_copper_backpack": "2026-12-06 18:02:10 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lectern": {
+    "criteria": {
+      "has_book": "2026-12-06 19:00:49 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/writable_book": {
+    "criteria": {
+      "has_book": "2026-12-06 19:00:49 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-06 19:00:49 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_chiseled_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-06 19:00:49 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-06 19:00:49 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-06 19:00:49 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/stressometer_from_conversion": {
+    "criteria": {
+      "has_item": "2026-12-06 19:26:13 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/speedometer_from_conversion": {
+    "criteria": {
+      "has_item": "2026-12-06 19:26:40 +0100"
+    },
+    "done": true
+  },
+  "create:stressometer": {
+    "criteria": {
+      "0": "2026-12-06 19:26:52 +0100"
+    },
+    "done": true
+  },
+  "create:millstone": {
+    "criteria": {
+      "0": "2026-12-06 19:36:22 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_kitchen_sink_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/yellow_candle": {
+    "criteria": {
+      "has_yellow_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_yellow_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/yellow_toilet": {
+    "criteria": {
+      "has_yellow_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_trampoline_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_lamp_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/candle_holders/candle_holder_yellow_dye": {
+    "criteria": {
+      "forge:dyes/yellow": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_stool_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_yellow_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/yellow_kitchen_storage_cabinet": {
+    "criteria": {
+      "has_yellow_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_kitchen_storage_cabinet_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/yellow_kitchen_drawer": {
+    "criteria": {
+      "has_yellow_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_kitchen_cabinetry_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_grill_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/yellow_kitchen_cabinetry": {
+    "criteria": {
+      "has_yellow_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_cooler_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/yellow_basin": {
+    "criteria": {
+      "has_yellow_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/yellow_bath": {
+    "criteria": {
+      "has_yellow_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_sofa_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/yellow_kitchen_sink": {
+    "criteria": {
+      "has_yellow_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_toilet": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_yellow_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/yellow_kitchen_drawer_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-06 19:36:26 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/fodder": {
+    "criteria": {
+      "has_hay_block": "2026-12-06 19:49:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/wheat": {
+    "criteria": {
+      "has_hay_block": "2026-12-06 19:49:54 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/appliances/dough": {
+    "criteria": {
+      "has_item": "2026-12-06 19:53:15 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/smelting/bread": {
+    "criteria": {
+      "has_item": "2026-12-06 19:53:44 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/smoking/bread": {
+    "criteria": {
+      "has_item": "2026-12-06 19:53:44 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/curiosities/cake": {
+    "criteria": {
+      "has_item": "2026-12-06 19:53:44 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/campfire_cooking/bread": {
+    "criteria": {
+      "has_item": "2026-12-06 19:53:44 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/appliances/slime_ball": {
+    "criteria": {
+      "has_item": "2026-12-06 19:53:44 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/misc/reinforced_lectern": {
+    "criteria": {
+      "has_bookshelf": "2026-12-06 22:20:35 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/stack_upgrade_tier_1_from_starter": {
+    "criteria": {
+      "has_the_recipe": "2026-12-06 22:37:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/lightning_rod_with_villager_no_fire": {
+    "criteria": {
+      "lightning_rod_with_villager_no_fire": "2026-12-06 23:04:58 +0100"
+    },
+    "done": true
+  },
+  "simpleores:main/tin_shears": {
+    "criteria": {
+      "got_tin_shears": "2026-12-06 23:09:50 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/string_from_cobweb": {
+    "criteria": {
+      "has_cobweb": "2026-12-06 23:09:57 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_bricks_from_vine": {
+    "criteria": {
+      "has_vine": "2026-12-06 23:10:28 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_from_vine": {
+    "criteria": {
+      "has_vine": "2026-12-06 23:10:28 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_mossy_stone_bricks_from_vine": {
+    "criteria": {
+      "has_vine": "2026-12-06 23:10:28 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_mossy_cobblestone_from_vine": {
+    "criteria": {
+      "has_vine": "2026-12-06 23:10:28 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/grass_trapdoor": {
+    "criteria": {
+      "has_block": "2026-12-06 23:19:31 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/grass_fence": {
+    "criteria": {
+      "has_block": "2026-12-06 23:19:31 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/grass_door": {
+    "criteria": {
+      "has_block": "2026-12-06 23:19:31 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/building_blocks/grass_stairs": {
+    "criteria": {
+      "has_block": "2026-12-06 23:19:31 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/grass_slab": {
+    "criteria": {
+      "has_block": "2026-12-06 23:19:31 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/grass_fence_gate": {
+    "criteria": {
+      "has_block": "2026-12-06 23:19:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/map": {
+    "criteria": {
+      "has_compass": "2026-12-06 23:29:26 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/redstone/reinforced_sticky_piston": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 23:53:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/slime_block": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 23:53:21 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/tools/throw_stick": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 23:53:21 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/frisbee": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 23:53:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/lead": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 23:53:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/sticky_piston": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 23:53:21 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/misc/adamantium_ingot_from_smelting": {
+    "criteria": {
+      "adamantium_ingot_from_smelting": "2026-12-07 00:55:07 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/building_blocks/raw_adamantium_block": {
+    "criteria": {
+      "has_item": "2026-12-07 00:55:07 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/misc/raw_adamantium": {
+    "criteria": {
+      "has_item": "2026-12-07 00:55:07 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/misc/adamantium_ingot": {
+    "criteria": {
+      "has_the_recipe": "2026-12-07 00:55:07 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/building_blocks/adamantium_block": {
+    "criteria": {
+      "has_the_recipe": "2026-12-07 00:55:07 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/misc/adamantium_ingot_from_blasting": {
+    "criteria": {
+      "adamantium_ingot_from_blasting": "2026-12-07 00:55:07 +0100"
+    },
+    "done": true
+  },
+  "simpleores:main/adamantium_ore": {
+    "criteria": {
+      "got_adamantium_ore": "2026-12-07 00:55:07 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/raw_gold": {
+    "criteria": {
+      "has_raw_gold_block": "2026-12-07 00:56:27 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_blasting_raw_gold": {
+    "criteria": {
+      "has_raw_gold": "2026-12-07 00:56:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_smelting_raw_gold": {
+    "criteria": {
+      "has_raw_gold": "2026-12-07 00:56:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_gold_block": {
+    "criteria": {
+      "has_raw_gold": "2026-12-07 00:56:29 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/gravel_door": {
+    "criteria": {
+      "has_block": "2026-12-07 00:57:40 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/gravel_slab": {
+    "criteria": {
+      "has_block": "2026-12-07 00:57:40 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/gravel_trapdoor": {
+    "criteria": {
+      "has_block": "2026-12-07 00:57:40 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/gravel_fence_gate": {
+    "criteria": {
+      "has_block": "2026-12-07 00:57:40 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/gravel_fence": {
+    "criteria": {
+      "has_block": "2026-12-07 00:57:40 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/building_blocks/gravel_stairs": {
+    "criteria": {
+      "has_block": "2026-12-07 00:57:40 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/pedestal": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_stone_bricks_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/stone_tile": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stone_brick_wall": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cracked_stone_bricks": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_stairs_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stone_brick_wall_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_slab_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/stonecutting/stone_tile": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-07 01:09:42 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/misc/rice_mill": {
+    "criteria": {
+      "has_paddy_rice_dtn": "2026-12-07 02:18:28 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/food/rice_grains": {
+    "criteria": {
+      "has_dtn_rice_wheat": "2026-12-07 02:18:28 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/doggy_contacts": {
+    "criteria": {
+      "has_dtn_koji": "2026-12-07 02:18:49 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/tools/bandaid": {
+    "criteria": {
+      "has_koji": "2026-12-07 02:18:49 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/food/koji": {
+    "criteria": {
+      "has_dtn_koji": "2026-12-07 02:18:49 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/food/rice_bowl_smoking": {
+    "criteria": {
+      "has_dtn_uncooked_rice_bowl": "2026-12-07 02:20:57 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/food/rice_bowl_smelting": {
+    "criteria": {
+      "has_dtn_uncooked_rice_bowl": "2026-12-07 02:20:57 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/food/rice_bowl_camping": {
+    "criteria": {
+      "has_dtn_uncooked_rice_bowl": "2026-12-07 02:20:57 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/dog_christmas_tree": {
+    "criteria": {
+      "has_training_treat_dtn": "2026-12-07 02:22:52 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/christmas_hat": {
+    "criteria": {
+      "has_training_treat_dtn": "2026-12-07 02:22:52 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/tools/scent_treat": {
+    "criteria": {
+      "has_dtn_training_treat": "2026-12-07 02:22:52 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/dog_christmas_star": {
+    "criteria": {
+      "has_training_treat_dtn": "2026-12-07 02:22:52 +0100"
     },
     "done": true
   },
