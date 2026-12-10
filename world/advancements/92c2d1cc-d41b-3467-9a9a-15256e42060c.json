@@ -25,6 +25,8 @@
       "minecraft:beach": "2026-12-04 23:01:20 +0100",
       "minecraft:dark_forest": "2026-11-30 13:59:53 +0100",
       "minecraft:stony_peaks": "2026-12-05 00:20:33 +0100",
+      "minecraft:mangrove_swamp": "2026-12-09 13:27:45 +0100",
+      "minecraft:sparse_jungle": "2026-12-09 13:28:37 +0100",
       "minecraft:lukewarm_ocean": "2026-12-05 00:15:45 +0100",
       "minecraft:river": "2026-12-04 22:58:59 +0100",
       "minecraft:stony_shore": "2026-12-05 00:15:07 +0100",
@@ -39,7 +41,9 @@
       "minecraft:desert": "2026-12-07 19:04:41 +0100",
       "minecraft:ocean": "2026-12-04 23:01:47 +0100",
       "minecraft:jungle": "2026-12-07 17:30:57 +0100",
+      "minecraft:windswept_savanna": "2026-12-09 13:28:12 +0100",
       "minecraft:warm_ocean": "2026-12-07 19:03:31 +0100",
+      "minecraft:deep_lukewarm_ocean": "2026-12-09 12:37:56 +0100",
       "minecraft:old_growth_birch_forest": "2026-12-05 00:37:04 +0100",
       "minecraft:deep_dark": "2026-12-06 23:45:37 +0100",
       "minecraft:meadow": "2026-12-05 01:14:30 +0100",
@@ -1412,6 +1416,7 @@
       "rocky_shrubland": "2026-12-05 01:46:13 +0100",
       "scrubland": "2026-12-05 00:15:52 +0100",
       "erupting_inferno": "2026-12-05 01:16:08 +0100",
+      "floodplain": "2026-12-09 12:36:25 +0100",
       "highland": "2026-12-04 23:27:38 +0100",
       "jacaranda_glade": "2026-12-04 23:54:11 +0100",
       "jade_cliffs": "2026-12-05 20:56:26 +0100",
@@ -1952,9 +1957,11 @@
       "mutton": "2026-12-05 22:21:20 +0100",
       "bread": "2026-12-05 00:03:46 +0100",
       "cookie": "2026-12-05 00:00:22 +0100",
+      "rotten_flesh": "2026-12-09 23:20:01 +0100",
       "golden_carrot": "2026-12-05 01:21:55 +0100",
       "cooked_chicken": "2026-12-05 01:07:18 +0100",
-      "mushroom_stew": "2026-12-05 02:40:41 +0100"
+      "mushroom_stew": "2026-12-05 02:40:41 +0100",
+      "carrot": "2026-12-09 14:25:57 +0100"
     },
     "done": false
   },
@@ -2268,6 +2275,7 @@
       "minecraft:evoker": "2026-12-06 16:57:18 +0100",
       "minecraft:slime": "2026-12-06 23:53:20 +0100",
       "minecraft:phantom": "2026-12-07 23:00:22 +0100",
+      "minecraft:zombified_piglin": "2026-12-09 20:49:15 +0100",
       "minecraft:witch": "2026-12-05 00:03:21 +0100",
       "minecraft:wither_skeleton": "2026-12-06 02:40:59 +0100",
       "minecraft:cave_spider": "2026-12-05 14:09:28 +0100",
@@ -10824,7 +10832,8 @@
     "criteria": {
       "minecraft:crimson_forest": "2026-12-06 01:59:50 +0100",
       "minecraft:nether_wastes": "2026-12-06 01:52:06 +0100",
-      "minecraft:soul_sand_valley": "2026-12-06 02:41:56 +0100"
+      "minecraft:soul_sand_valley": "2026-12-06 02:41:56 +0100",
+      "minecraft:basalt_deltas": "2026-12-09 16:16:40 +0100"
     },
     "done": false
   },
@@ -12252,6 +12261,7 @@
   },
   "minecraft:husbandry/bred_all_animals": {
     "criteria": {
+      "minecraft:turtle": "2026-12-09 14:09:07 +0100",
       "minecraft:wolf": "2026-12-08 20:02:13 +0100",
       "minecraft:bee": "2026-12-07 18:54:49 +0100"
     },
@@ -13796,6 +13806,282 @@
   "minecraft:adventure/ol_betsy": {
     "criteria": {
       "shot_crossbow": "2026-12-09 01:08:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/brown_dye": {
+    "criteria": {
+      "has_cocoa_beans": "2026-12-09 12:35:59 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cookie": {
+    "criteria": {
+      "has_cocoa": "2026-12-09 12:35:59 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/cooked_rice": {
+    "criteria": {
+      "has_rice": "2026-12-09 13:51:03 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/rice_bag": {
+    "criteria": {
+      "has_rice": "2026-12-09 13:51:03 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/turtle_helmet": {
+    "criteria": {
+      "has_scute": "2026-12-09 15:42:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/repeater": {
+    "criteria": {
+      "has_redstone_torch": "2026-12-09 16:13:13 +0100"
+    },
+    "done": true
+  },
+  "simpleores:main/onyx_bow": {
+    "criteria": {
+      "got_onyx_bow": "2026-12-09 19:31:40 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/globe_sepia": {
+    "criteria": {
+      "has_globe": "2026-12-09 22:19:36 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:adventure/globe": {
+    "criteria": {
+      "unlock": "2026-12-09 22:24:04 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_juice": {
+    "criteria": {
+      "has_melon_slice": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/advanced_feeding_upgrade": {
+    "criteria": {
+      "has_feeding_upgrade": "2026-12-09 23:14:58 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_popsicle": {
+    "criteria": {
+      "has_melon": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_cooler_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_rose_bush": {
+    "criteria": {
+      "has_rose_bush": "2026-12-09 23:29:17 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/light_blue_toilet": {
+    "criteria": {
+      "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "create:mechanical_crafter": {
+    "criteria": {
+      "0": "2026-12-09 23:51:00 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/decorations/display_case": {
+    "criteria": {
+      "has_item_frame": "2026-12-09 23:22:41 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_grill_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_kitchen_cabinetry_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/schematics/schematicannon": {
+    "criteria": {
+      "has_item": "2026-12-09 23:29:37 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/red_dye_from_rose_bush": {
+    "criteria": {
+      "has_rose_bush": "2026-12-09 23:29:17 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/light_blue_bath": {
+    "criteria": {
+      "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_sofa_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/melon": {
+    "criteria": {
+      "has_melon": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_stool_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/light_blue_kitchen_sink": {
+    "criteria": {
+      "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/light_blue_kitchen_cabinetry": {
+    "criteria": {
+      "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/light_blue_candle": {
+    "criteria": {
+      "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/melon_seeds": {
+    "criteria": {
+      "has_melon": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/light_blue_kitchen_storage_cabinet": {
+    "criteria": {
+      "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_trampoline_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_kitchen_storage_cabinet_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/schematics/schematic_table": {
+    "criteria": {
+      "has_item": "2026-12-09 23:29:37 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/light_blue_kitchen_drawer": {
+    "criteria": {
+      "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_toilet": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_lamp_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/light_blue_basin": {
+    "criteria": {
+      "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_kitchen_sink_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/glistering_melon_slice": {
+    "criteria": {
+      "has_melon": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_light_blue_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_light_blue_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/crafter_slot_cover": {
+    "criteria": {
+      "has_item": "2026-12-09 23:48:00 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:main/use_cutting_board": {
+    "criteria": {
+      "cutting_board": "2026-12-09 23:12:07 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/candle_holders/candle_holder_light_blue_dye": {
+    "criteria": {
+      "forge:dyes/light_blue": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_light_blue_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/light_blue_kitchen_drawer_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-09 23:28:52 +0100"
     },
     "done": true
   },

@@ -1,589 +1,199 @@
-[09dic2026 00:01:59.407] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  has made the advancement [Hidden in the Depths]
-[09dic2026 00:02:45.435] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2002ms or 40 ticks behind
-[09dic2026 00:03:37.995] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2012ms or 40 ticks behind
-[09dic2026 00:05:29.077] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1940, y=134, z=-19} BlockPos{x=-1940, y=133, z=-17}
-[09dic2026 00:05:34.656] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=130, z=-27} BlockPos{x=-1936, y=129, z=-27}
-[09dic2026 00:05:34.885] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1934, y=129, z=-27} BlockPos{x=-1934, y=129, z=-26}
-[09dic2026 00:05:34.958] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1934, y=129, z=-27} BlockPos{x=-1934, y=129, z=-26}
-[09dic2026 00:05:34.961] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1934, y=129, z=-27} BlockPos{x=-1934, y=129, z=-26}
-[09dic2026 00:05:35.012] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1934, y=129, z=-27} BlockPos{x=-1934, y=129, z=-26}
-[09dic2026 00:05:36.247] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=131, z=-28} BlockPos{x=-1933, y=128, z=-27}
-[09dic2026 00:05:36.400] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=129, z=-28} BlockPos{x=-1932, y=129, z=-28}
-[09dic2026 00:05:36.463] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=129, z=-28} BlockPos{x=-1932, y=129, z=-28}
-[09dic2026 00:05:36.519] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=129, z=-28} BlockPos{x=-1932, y=129, z=-28}
-[09dic2026 00:05:36.573] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=129, z=-28} BlockPos{x=-1932, y=129, z=-28}
-[09dic2026 00:05:36.626] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=129, z=-28} BlockPos{x=-1932, y=129, z=-28}
-[09dic2026 00:05:36.683] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=129, z=-28} BlockPos{x=-1932, y=129, z=-28}
-[09dic2026 00:05:36.730] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=129, z=-28} BlockPos{x=-1932, y=129, z=-28}
-[09dic2026 00:05:36.782] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1933, y=129, z=-28} BlockPos{x=-1932, y=129, z=-28}
-[09dic2026 00:05:45.722] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 815.5543522800649,55.5,-1295.557111620892
-[09dic2026 00:05:45.724] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 815.5543522800649,55.5,-1295.557111620892
-[09dic2026 00:05:45.734] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 815.5543522800649,55.5,-1295.557111620892
-[09dic2026 00:05:48.268] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2035ms or 40 ticks behind
-[09dic2026 00:05:48.466] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1935, y=132, z=-29} BlockPos{x=-1936, y=131, z=-29}
-[09dic2026 00:05:48.502] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1935, y=132, z=-29} BlockPos{x=-1936, y=131, z=-29}
-[09dic2026 00:05:48.579] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1935, y=132, z=-29} BlockPos{x=-1936, y=131, z=-29}
-[09dic2026 00:05:48.603] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1935, y=132, z=-29} BlockPos{x=-1936, y=131, z=-29}
-[09dic2026 00:05:54.470] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1937, y=133, z=-25} BlockPos{x=-1938, y=130, z=-26}
-[09dic2026 00:05:55.679] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1939, y=133, z=-22} BlockPos{x=-1939, y=130, z=-23}
-[09dic2026 00:05:55.750] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1939, y=133, z=-22} BlockPos{x=-1939, y=130, z=-23}
-[09dic2026 00:05:55.754] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1939, y=133, z=-22} BlockPos{x=-1939, y=130, z=-23}
-[09dic2026 00:06:02.056] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1934, y=128, z=-21} BlockPos{x=-1937, y=128, z=-22}
-[09dic2026 00:06:10.096] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6863ms or 137 ticks behind
-[09dic2026 00:06:27.852] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2769ms or 55 ticks behind
-[09dic2026 00:06:44.856] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2023ms or 40 ticks behind
-[09dic2026 00:07:08.946] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2014ms or 40 ticks behind
-[09dic2026 00:07:28.428] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4495ms or 89 ticks behind
-[09dic2026 00:07:47.353] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3970ms or 79 ticks behind
-[09dic2026 00:08:06.750] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4416ms or 88 ticks behind
-[09dic2026 00:08:23.752] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 171.8481215658735,6.5,101.4733052243962
-[09dic2026 00:08:23.771] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 171.8481215658735,6.5,101.4733052243962
-[09dic2026 00:08:23.780] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 171.8481215658735,6.5,101.4733052243962
-[09dic2026 00:08:28.050] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6316ms or 126 ticks behind
-[09dic2026 00:08:46.445] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3411ms or 68 ticks behind
-[09dic2026 00:09:16.873] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1932, y=121, z=-15} BlockPos{x=-1932, y=122, z=-16}
-[09dic2026 00:09:19.105] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1932, y=121, z=-13} BlockPos{x=-1932, y=121, z=-16}
-[09dic2026 00:11:18.976] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 47.4315759767303,3.5,4319.847216746969
-[09dic2026 00:11:46.935] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2001ms or 40 ticks behind
-[09dic2026 00:14:47.526] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] * Goldensio ➄  is dreaming...
-[09dic2026 00:14:54.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > zzzz
-[09dic2026 00:15:17.931] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > zzzz
-[09dic2026 00:18:14.285] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2001ms or 40 ticks behind
-[09dic2026 00:21:47.021] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2037ms or 40 ticks behind
-[09dic2026 00:22:45.389] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2006ms or 40 ticks behind
-[09dic2026 00:23:32.362] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2029ms or 40 ticks behind
-[09dic2026 00:23:49.860] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2526ms or 50 ticks behind
-[09dic2026 00:24:07.718] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2035ms or 40 ticks behind
-[09dic2026 00:24:26.664] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2031ms or 40 ticks behind
-[09dic2026 00:24:39.829] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2687.1655917397698,-2.5,1112.769114372687
-[09dic2026 00:24:39.832] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2687.1655917397698,-2.5,1112.769114372687
-[09dic2026 00:24:39.840] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2687.1655917397698,-2.5,1112.769114372687
-[09dic2026 00:24:47.376] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5742ms or 114 ticks behind
-[09dic2026 00:25:07.614] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5281ms or 105 ticks behind
-[09dic2026 00:25:11.373] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 8.26957293979558,6.28686390435719,-1.6127854600106275
-[09dic2026 00:25:11.487] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 0.0,-10.910448920378652,0.0
-[09dic2026 00:25:28.652] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6069ms or 121 ticks behind
-[09dic2026 00:25:48.292] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4659ms or 93 ticks behind
-[09dic2026 00:25:52.272] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  has made the advancement [Ice Bucket Challenge]
-[09dic2026 00:26:07.070] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3786ms or 75 ticks behind
-[09dic2026 00:26:24.543] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2510ms or 50 ticks behind
-[09dic2026 00:26:35.674] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player f4830182-ed57-345f-96f8-e44c53b1ff3f timed out
-[09dic2026 00:26:35.675] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player dracon8002
-[09dic2026 00:26:35.676] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to dracon8002
-[09dic2026 00:26:43.388] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3854ms or 77 ticks behind
-[09dic2026 00:26:45.240] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: dracon8002 lost connection: Disconnected
-[09dic2026 00:26:45.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  left the game
-[09dic2026 00:26:45.246] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client dracon8002
-[09dic2026 00:27:02.338] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3955ms or 79 ticks behind
-[09dic2026 00:27:12.549] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@68f1d00c[id=<null>,name=dracon8002,properties={},legacy=false] (/26.105.70.81:61395) lost connection: Disconnected
-[09dic2026 00:27:21.005] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3672ms or 73 ticks behind
-[09dic2026 00:27:38.831] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2847ms or 56 ticks behind
-[09dic2026 00:27:44.220] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@54d7ef3b[id=<null>,name=dracon8002,properties={},legacy=false] (/26.105.70.81:61397) lost connection: Timed out
-[09dic2026 00:28:24.944] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2011ms or 40 ticks behind
-[09dic2026 00:28:38.119] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: dracon8002[/26.105.70.81:61405] logged in with entity id 449332 at (5222.102433378175, 72.0, -407.090962718585)
-[09dic2026 00:28:38.129] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player dracon8002
-[09dic2026 00:28:38.132] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  joined the game
-[09dic2026 00:28:38.171] [Server thread/INFO] [Jade/]: Syncing config to dracon8002 (f4830182-ed57-345f-96f8-e44c53b1ff3f)
-[09dic2026 00:28:38.261] [Server thread/INFO] [pingwheel/]: Channel update: dracon8002 -> default
-[09dic2026 00:28:38.339] [Netty Server IO #2/INFO] [simplelogin/]: Player dracon8002 has successfully logged in.
-[09dic2026 00:28:38.358] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of dracon8002 (20)
-[09dic2026 00:28:38.358] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to dracon8002
-[09dic2026 00:28:38.362] [Server thread/INFO] [journeymap/]: JourneyMap client version for dracon8002: 6.0.7 (server version: 6.0.7)
-[09dic2026 00:28:41.556] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player f4830182-ed57-345f-96f8-e44c53b1ff3f
-[09dic2026 00:28:42.564] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player f4830182-ed57-345f-96f8-e44c53b1ff3f
-[09dic2026 00:28:42.565] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player dracon8002 (f4830182-ed57-345f-96f8-e44c53b1ff3f) successfully connected to voice chat
-[09dic2026 00:28:43.941] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2008ms or 40 ticks behind
-[09dic2026 00:29:19.121] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2037ms or 40 ticks behind
-[09dic2026 00:29:38.412] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4328ms or 86 ticks behind
-[09dic2026 00:29:55.712] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2329ms or 46 ticks behind
-[09dic2026 00:30:15.673] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4990ms or 99 ticks behind
-[09dic2026 00:30:34.858] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4224ms or 84 ticks behind
-[09dic2026 00:30:56.441] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2008ms or 40 ticks behind
-[09dic2026 00:31:14.305] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2872ms or 57 ticks behind
-[09dic2026 00:31:48.385] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2002ms or 40 ticks behind
-[09dic2026 00:31:59.818] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK moved too quickly! -7097.7707016877375,0.5,3761.199999988079
-[09dic2026 00:32:05.760] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2377ms or 47 ticks behind
-[09dic2026 00:32:07.251] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > zzzzzzzz
-[09dic2026 00:32:23.846] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > zzzzz
-[09dic2026 00:32:24.581] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3848ms or 76 ticks behind
-[09dic2026 00:32:26.526] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > zzzzzzzzzzzz
-[09dic2026 00:32:28.161] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > zzzzzz
-[09dic2026 00:32:48.916] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -1960.052543925373,60.5,3.004957438759895
-[09dic2026 00:32:49.232] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2048ms or 40 ticks behind
-[09dic2026 00:33:06.196] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2013ms or 40 ticks behind
-[09dic2026 00:33:11.237] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -6563.096811462105,-6.5,-732.4085868363663
-[09dic2026 00:33:24.455] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3272ms or 65 ticks behind
-[09dic2026 00:33:42.172] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2738ms or 54 ticks behind
-[09dic2026 00:34:00.325] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3191ms or 63 ticks behind
-[09dic2026 00:34:19.416] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4133ms or 82 ticks behind
-[09dic2026 00:34:37.778] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3394ms or 67 ticks behind
-[09dic2026 00:34:56.199] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3466ms or 69 ticks behind
-[09dic2026 00:35:17.831] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 3408.9786238303614,6.5,6349.261977397633
-[09dic2026 00:35:19.242] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2008ms or 40 ticks behind
-[09dic2026 00:35:36.676] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2410ms or 48 ticks behind
-[09dic2026 00:36:33.331] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1926, y=130, z=-47} BlockPos{x=-1927, y=129, z=-47}
-[09dic2026 00:36:36.809] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1927, y=130, z=-41} BlockPos{x=-1928, y=129, z=-42}
-[09dic2026 00:36:36.876] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1927, y=130, z=-41} BlockPos{x=-1928, y=129, z=-42}
-[09dic2026 00:36:36.881] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1927, y=130, z=-41} BlockPos{x=-1928, y=129, z=-42}
-[09dic2026 00:36:36.945] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1927, y=130, z=-41} BlockPos{x=-1928, y=129, z=-42}
-[09dic2026 00:36:45.619] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3336ms or 66 ticks behind
-[09dic2026 00:36:55.814] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1929, y=133, z=-50} BlockPos{x=-1928, y=133, z=-50}
-[09dic2026 00:36:55.830] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1929, y=133, z=-50} BlockPos{x=-1928, y=133, z=-50}
-[09dic2026 00:36:55.884] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1929, y=133, z=-50} BlockPos{x=-1928, y=133, z=-50}
-[09dic2026 00:37:04.941] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2008ms or 40 ticks behind
-[09dic2026 00:39:46.240] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2007ms or 40 ticks behind
-[09dic2026 00:40:08.868] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
-[09dic2026 00:40:08.869] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
-[09dic2026 00:40:08.872] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mastonmo
-[09dic2026 00:40:11.207] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2324ms or 46 ticks behind
-[09dic2026 00:40:30.101] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2018ms or 40 ticks behind
-[09dic2026 00:40:35.091] [VoiceChatPacketProcessingThread/WARN] [voicechat/]: [voicechat] Dropping voice chat packets! Your Server might be overloaded!
-[09dic2026 00:40:35.098] [VoiceChatPacketProcessingThread/WARN] [voicechat/]: [voicechat] Packet queue has 499 packets
-[09dic2026 00:40:37.321] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK moved too quickly! -8.103995394922094,0.49520087700592796,-5.909662440848024
-[09dic2026 00:40:54.605] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 9522ms or 190 ticks behind
-[09dic2026 00:41:10.949] [VoiceChatPacketProcessingThread/WARN] [voicechat/]: [voicechat] Dropping voice chat packets! Your Server might be overloaded!
-[09dic2026 00:41:10.952] [VoiceChatPacketProcessingThread/WARN] [voicechat/]: [voicechat] Packet queue has 413 packets
-[09dic2026 00:41:11.031] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: paulonga_33 moved too quickly! -0.04528635582619245,-0.17675927506424216,-10.128168987198023
-[09dic2026 00:41:14.816] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5233ms or 104 ticks behind
-[09dic2026 00:41:33.502] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player f4830182-ed57-345f-96f8-e44c53b1ff3f timed out
-[09dic2026 00:41:33.793] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player dracon8002
-[09dic2026 00:41:42.564] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to dracon8002
-[09dic2026 00:41:42.886] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: dracon8002 lost connection: Timed out
-[09dic2026 00:41:43.159] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  left the game
-[09dic2026 00:41:43.160] [VoiceChatPacketProcessingThread/WARN] [voicechat/]: [voicechat] Dropping voice chat packets! Your Server might be overloaded!
-[09dic2026 00:41:43.161] [VoiceChatPacketProcessingThread/WARN] [voicechat/]: [voicechat] Packet queue has 975 packets
-[09dic2026 00:41:43.161] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 3a4cd8f1-cece-34c9-996b-1b80c9086eeb timed out
-[09dic2026 00:41:43.161] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Manolo
-[09dic2026 00:41:43.161] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Manolo
-[09dic2026 00:41:43.162] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 102e3b1a-e463-3558-8846-9d0a7aa9fe1e timed out
-[09dic2026 00:41:43.162] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player RedVicky03
-[09dic2026 00:41:43.162] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to RedVicky03
-[09dic2026 00:41:43.162] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 4a8c4311-b682-335c-b668-14ef8142a922 timed out
-[09dic2026 00:41:43.163] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Goldensio
-[09dic2026 00:41:43.163] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[09dic2026 00:41:43.163] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 94f8f5d4-4aa5-37e4-a058-6dc165705432 timed out
-[09dic2026 00:41:43.163] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Mike2k73
-[09dic2026 00:41:43.164] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Mike2k73
-[09dic2026 00:41:43.206] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 9274df01-50eb-3f52-afe3-8d4e477aa182 timed out
-[09dic2026 00:41:43.495] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player VaDoRz007
-[09dic2026 00:41:43.495] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to VaDoRz007
-[09dic2026 00:41:43.496] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player babf614d-59a9-3f1e-a39c-3393739f16a9 timed out
-[09dic2026 00:41:43.496] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player KetaconK
-[09dic2026 00:41:43.497] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to KetaconK
-[09dic2026 00:41:43.497] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player d06b8622-b060-3a75-aa98-66aa35f91c99 timed out
-[09dic2026 00:41:43.498] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player paulonga_33
-[09dic2026 00:41:43.498] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to paulonga_33
-[09dic2026 00:41:47.167] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client dracon8002
-[09dic2026 00:41:48.967] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 7934ms or 158 ticks behind
-[09dic2026 00:41:50.560] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK moved too quickly! 10.302543922921359,-0.5757324641094499,0.40398743182595354
-[09dic2026 00:41:51.101] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 3a4cd8f1-cece-34c9-996b-1b80c9086eeb
-[09dic2026 00:41:51.101] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 94f8f5d4-4aa5-37e4-a058-6dc165705432
-[09dic2026 00:41:51.101] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 102e3b1a-e463-3558-8846-9d0a7aa9fe1e
-[09dic2026 00:41:51.102] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 9274df01-50eb-3f52-afe3-8d4e477aa182
-[09dic2026 00:41:51.103] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player d06b8622-b060-3a75-aa98-66aa35f91c99
-[09dic2026 00:41:51.104] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
-[09dic2026 00:41:51.104] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player babf614d-59a9-3f1e-a39c-3393739f16a9
-[09dic2026 00:41:51.174] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 3a4cd8f1-cece-34c9-996b-1b80c9086eeb
-[09dic2026 00:41:51.482] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Manolo (3a4cd8f1-cece-34c9-996b-1b80c9086eeb) successfully connected to voice chat
-[09dic2026 00:41:51.483] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 94f8f5d4-4aa5-37e4-a058-6dc165705432
-[09dic2026 00:41:51.484] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Mike2k73 (94f8f5d4-4aa5-37e4-a058-6dc165705432) successfully connected to voice chat
-[09dic2026 00:41:51.485] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 102e3b1a-e463-3558-8846-9d0a7aa9fe1e
-[09dic2026 00:41:51.485] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player RedVicky03 (102e3b1a-e463-3558-8846-9d0a7aa9fe1e) successfully connected to voice chat
-[09dic2026 00:41:52.057] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 9274df01-50eb-3f52-afe3-8d4e477aa182
-[09dic2026 00:41:52.057] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player VaDoRz007 (9274df01-50eb-3f52-afe3-8d4e477aa182) successfully connected to voice chat
-[09dic2026 00:41:52.058] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player d06b8622-b060-3a75-aa98-66aa35f91c99
-[09dic2026 00:41:52.059] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player paulonga_33 (d06b8622-b060-3a75-aa98-66aa35f91c99) successfully connected to voice chat
-[09dic2026 00:41:52.059] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player babf614d-59a9-3f1e-a39c-3393739f16a9
-[09dic2026 00:41:52.060] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player KetaconK (babf614d-59a9-3f1e-a39c-3393739f16a9) successfully connected to voice chat
-[09dic2026 00:41:52.314] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
-[09dic2026 00:41:52.315] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
-[09dic2026 00:42:18.558] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2025ms or 40 ticks behind
-[09dic2026 00:42:38.826] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 0.7009429307649953,-4.063376416655302,9.409592111702636
-[09dic2026 00:42:38.826] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3293ms or 65 ticks behind
-[09dic2026 00:45:59.517] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 1711.7937998213122,13.5,606.5159053303537
-[09dic2026 00:46:03.368] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: dracon8002[/26.105.70.81:61522] logged in with entity id 473873 at (-1363.3446571777406, 64.875, -1118.355111867233)
-[09dic2026 00:46:04.477] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player dracon8002
-[09dic2026 00:46:06.924] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  joined the game
-[09dic2026 00:46:07.309] [Server thread/INFO] [Jade/]: Syncing config to dracon8002 (f4830182-ed57-345f-96f8-e44c53b1ff3f)
-[09dic2026 00:46:07.411] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -0.5856595901611863,2.6557870915239192,10.221152659429825
-[09dic2026 00:46:07.423] [Netty Server IO #4/INFO] [simplelogin/]: Player dracon8002 has successfully logged in.
-[09dic2026 00:46:07.435] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5452ms or 109 ticks behind
-[09dic2026 00:46:07.497] [Server thread/INFO] [pingwheel/]: Channel update: dracon8002 -> default
-[09dic2026 00:46:07.498] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of dracon8002 (20)
-[09dic2026 00:46:07.498] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to dracon8002
-[09dic2026 00:46:07.505] [Server thread/INFO] [journeymap/]: JourneyMap client version for dracon8002: 6.0.7 (server version: 6.0.7)
-[09dic2026 00:46:16.248] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player f4830182-ed57-345f-96f8-e44c53b1ff3f
-[09dic2026 00:46:17.262] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player f4830182-ed57-345f-96f8-e44c53b1ff3f
-[09dic2026 00:46:17.263] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player dracon8002 (f4830182-ed57-345f-96f8-e44c53b1ff3f) successfully connected to voice chat
-[09dic2026 00:47:28.143] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2510ms or 50 ticks behind
-[09dic2026 00:47:28.209] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio moved too quickly! -9.68573213572563,0.0,-3.0653676713955065
-[09dic2026 00:48:16.015] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Mastonmo[/127.0.0.1:33385] logged in with entity id 475381 at (-4960.086712281103, 40.0, 4253.911208905356)
-[09dic2026 00:48:16.025] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Mastonmo
-[09dic2026 00:48:16.071] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  joined the game
-[09dic2026 00:48:16.096] [Server thread/INFO] [Jade/]: Syncing config to Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c)
-[09dic2026 00:48:17.104] [Server thread/INFO] [pingwheel/]: Channel update: Mastonmo -> default
-[09dic2026 00:48:17.197] [Netty Server IO #6/INFO] [simplelogin/]: Player mastonmo has successfully logged in.
-[09dic2026 00:48:17.210] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Mastonmo (20)
-[09dic2026 00:48:17.210] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Mastonmo
-[09dic2026 00:48:17.211] [Server thread/INFO] [journeymap/]: JourneyMap client version for Mastonmo: 6.0.7 (server version: 6.0.7)
-[09dic2026 00:48:21.982] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 92c2d1cc-d41b-3467-9a9a-15256e42060c
-[09dic2026 00:48:22.984] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 92c2d1cc-d41b-3467-9a9a-15256e42060c
-[09dic2026 00:48:22.985] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c) successfully connected to voice chat
-[09dic2026 00:51:09.688] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2005ms or 40 ticks behind
-[09dic2026 00:51:17.671] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK moved too quickly! 7102.816105335425,2.5,-3772.929155143909
-[09dic2026 00:51:27.024] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2341ms or 46 ticks behind
-[09dic2026 00:51:44.320] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2337ms or 46 ticks behind
-[09dic2026 00:52:02.700] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3417ms or 68 ticks behind
-[09dic2026 00:52:20.034] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2351ms or 47 ticks behind
-[09dic2026 00:52:37.316] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2283ms or 45 ticks behind
-[09dic2026 00:52:58.208] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -5.405033699497039,4.312563495399985,7.37505174220513
-[09dic2026 00:52:58.516] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK moved too quickly! -0.8523604983738551,-0.12129684053920187,10.006513148161446
-[09dic2026 00:52:58.605] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 moved too quickly! 4.139785677080994,-8.342463642701048,3.676536048962303
-[09dic2026 00:53:04.050] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  has made the advancement [Hunt and Gather]
-[09dic2026 00:53:04.084] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 moved too quickly! 8.889962726496833,4.579858565667919,2.2415508677887983
-[09dic2026 00:53:04.387] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-13, y=80, z=12} BlockPos{x=-13, y=79, z=11}
-[09dic2026 00:53:11.447] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 19163ms or 383 ticks behind
-[09dic2026 00:53:15.884] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Cuantos estais generando chunks mamones
-[09dic2026 00:53:19.853] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK moved too quickly! -10613.958354440605,-2.5,3864.333409911419
-[09dic2026 00:53:26.632] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > nadie
-[09dic2026 00:53:31.787] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -1242.797863320084,2.5,-1451.8107566490378
-[09dic2026 00:53:33.178] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6745ms or 134 ticks behind
-[09dic2026 00:53:36.885] [Server thread/INFO] [net.blay09.mods.netherportalfix.NetherPortalFix/]: No return portal found
-[09dic2026 00:53:39.317] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > maemia
-[09dic2026 00:53:53.284] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5151ms or 103 ticks behind
-[09dic2026 00:54:13.504] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 moved too quickly! 9.155065117809613,2.9836421081439823,-3.0800166104442326
-[09dic2026 00:54:14.664] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6381ms or 127 ticks behind
-[09dic2026 00:54:35.731] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6098ms or 121 ticks behind
-[09dic2026 00:54:54.841] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4158ms or 83 ticks behind
-[09dic2026 00:55:15.912] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6078ms or 121 ticks behind
-[09dic2026 00:55:35.442] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4558ms or 91 ticks behind
-[09dic2026 00:55:54.718] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4284ms or 85 ticks behind
-[09dic2026 00:56:11.874] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2191ms or 43 ticks behind
-[09dic2026 00:56:34.917] [Server thread/INFO] [net.blay09.mods.netherportalfix.NetherPortalFix/]: No return portal found
-[09dic2026 00:56:38.887] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2004ms or 40 ticks behind
-[09dic2026 00:56:58.464] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4581ms or 91 ticks behind
-[09dic2026 00:57:18.380] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4947ms or 98 ticks behind
-[09dic2026 00:57:37.709] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4376ms or 87 ticks behind
-[09dic2026 00:57:58.529] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5845ms or 116 ticks behind
-[09dic2026 00:58:17.758] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4274ms or 85 ticks behind
-[09dic2026 00:58:36.931] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4198ms or 83 ticks behind
-[09dic2026 00:58:58.195] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6312ms or 126 ticks behind
-[09dic2026 00:59:19.935] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6751ms or 135 ticks behind
-[09dic2026 00:59:40.428] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5495ms or 109 ticks behind
-[09dic2026 01:00:18.910] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2026ms or 40 ticks behind
-[09dic2026 01:00:38.880] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4997ms or 99 ticks behind
-[09dic2026 01:00:49.104] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.31526082404809586
-[09dic2026 01:00:49.157] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.1062527722018558
-[09dic2026 01:00:49.250] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.7078002934725873
-[09dic2026 01:00:49.351] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.713386529212471
-[09dic2026 01:00:49.352] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.5488477012646626
-[09dic2026 01:00:49.398] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.7179750114930812
-[09dic2026 01:00:49.449] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.5695112659959705
-[09dic2026 01:00:49.451] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.7401963446767468
-[09dic2026 01:00:49.496] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.6036227915207064
-[09dic2026 01:00:49.550] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.7465585495335745
-[09dic2026 01:00:49.600] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.7477451763412546
-[09dic2026 01:00:49.660] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.7483801166873718
-[09dic2026 01:00:49.708] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.6161855367673752
-[09dic2026 01:00:49.759] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 2.484172747045136
-[09dic2026 01:00:49.803] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 3.35225722963321
-[09dic2026 01:00:49.865] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 4.22039376069506
-[09dic2026 01:00:49.923] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.369131811790794
-[09dic2026 01:00:57.499] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3666ms or 73 ticks behind
-[09dic2026 01:00:59.435] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK moved too quickly! 5076.582445961593,-10.5,-510.71358837477425
-[09dic2026 01:00:59.453] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK moved too quickly! 5076.582445961593,-10.5,-510.71358837477425
-[09dic2026 01:01:03.338] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Gente hoy cortamos antes
-[09dic2026 01:01:09.333] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > efafofui
-[09dic2026 01:01:11.712] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.47649123400447024
-[09dic2026 01:01:18.329] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > cuando
-[09dic2026 01:01:19.274] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 6792ms or 135 ticks behind
-[09dic2026 01:01:27.759] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > No sabria decir exactamente pero
-[09dic2026 01:01:39.783] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5549ms or 110 ticks behind
-[09dic2026 01:01:40.825] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Si que pues va a ser antes
-[09dic2026 01:01:41.598] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.3522900187169853
-[09dic2026 01:01:41.603] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.1232910008786803
-[09dic2026 01:01:41.659] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.4845856156582613
-[09dic2026 01:01:41.716] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.6187343252345272
-[09dic2026 01:01:41.773] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.6905146250921916
-[09dic2026 01:01:41.823] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.2428402020343583
-[09dic2026 01:01:41.880] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.3601193781942129
-[09dic2026 01:01:41.940] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.5521349231567001
-[09dic2026 01:01:41.997] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.40124042830120743
-[09dic2026 01:01:42.001] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.32049979261569206
-[09dic2026 01:01:42.074] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.27729708825518173
-[09dic2026 01:01:42.077] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.6085181999046654
-[09dic2026 01:01:43.394] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.32301318254712896
-[09dic2026 01:01:43.463] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.1566501070674349
-[09dic2026 01:01:43.776] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Talvez en una hora
-[09dic2026 01:01:54.471] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Que mañana teneis clase y tengo reunion yo
-[09dic2026 01:01:59.120] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 0.47524141758390215
-[09dic2026 01:01:59.126] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.0
-[09dic2026 01:01:59.182] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of dracon8002) moved wrongly! 1.0
-[09dic2026 01:01:59.237] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4503ms or 90 ticks behind
-[09dic2026 01:02:01.578] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > tiene reunion dice
-[09dic2026 01:02:08.090] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > si se me resetea el mapa otra vez voy a decir cosas de adultos >:(
-[09dic2026 01:02:17.854] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3621ms or 72 ticks behind
-[09dic2026 01:02:22.825] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > JAJAJAJAJA
-[09dic2026 01:02:23.837] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > como por ejemplo
-[09dic2026 01:02:25.978] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > hacienda
-[09dic2026 01:02:34.666] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > irp
-[09dic2026 01:02:38.672] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > irpf
-[09dic2026 01:02:53.758] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > hipotecaç
-[09dic2026 01:03:00.517] [Server thread/INFO] [net.blay09.mods.netherportalfix.NetherPortalFix/]: No return portal found
-[09dic2026 01:03:05.870] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > declaracion de la renta
-[09dic2026 01:03:13.850] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > factura del gas
-[09dic2026 01:03:15.137] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > burdel
-[09dic2026 01:03:16.477] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 189.37486195997735,56.5,-46.64653322263166
-[09dic2026 01:03:19.652] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2019ms or 40 ticks behind
-[09dic2026 01:03:38.610] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3977ms or 79 ticks behind
-[09dic2026 01:03:50.839] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > manutención
-[09dic2026 01:03:59.070] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > eso se come?
-[09dic2026 01:04:09.891] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Bueno, sin ella no comes
-[09dic2026 01:04:10.091] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2008ms or 40 ticks behind
-[09dic2026 01:04:14.049] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > dam
-[09dic2026 01:04:20.692] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > zzzz
-[09dic2026 01:04:29.364] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4281ms or 85 ticks behind
-[09dic2026 01:04:47.683] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3350ms or 67 ticks behind
-[09dic2026 01:05:04.786] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > 21% IVA
-[09dic2026 01:05:05.045] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2361ms or 47 ticks behind
-[09dic2026 01:05:36.403] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2020ms or 40 ticks behind
-[09dic2026 01:06:35.246] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1725, y=60, z=239} BlockPos{x=-1724, y=61, z=240}
-[09dic2026 01:06:35.295] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-1725, y=60, z=239} BlockPos{x=-1724, y=61, z=240}
-[09dic2026 01:06:42.339] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2006ms or 40 ticks behind
-[09dic2026 01:06:59.788] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2005ms or 40 ticks behind
-[09dic2026 01:07:27.756] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 lost connection: Disconnected
-[09dic2026 01:07:27.756] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  left the game
-[09dic2026 01:07:27.771] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client RedVicky03
-[09dic2026 01:07:30.098] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: KetaconK lost connection: Disconnected
-[09dic2026 01:07:30.098] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: KetaconK ➃  left the game
-[09dic2026 01:07:30.103] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client KetaconK
-[09dic2026 01:08:06.389] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo was kicked for floating too long!
-[09dic2026 01:08:06.432] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Flying is not enabled on this server
-[09dic2026 01:08:06.432] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
-[09dic2026 01:08:06.439] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mastonmo
-[09dic2026 01:08:10.059] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Mastonmo[/127.0.0.1:33640] logged in with entity id 505274 at (-4718.640568303501, 113.39071726511459, 4394.471015852203)
-[09dic2026 01:08:10.092] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Mastonmo
-[09dic2026 01:08:10.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  joined the game
-[09dic2026 01:08:10.173] [Server thread/INFO] [Jade/]: Syncing config to Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c)
-[09dic2026 01:08:10.353] [Netty Server IO #7/INFO] [simplelogin/]: Player mastonmo has successfully logged in.
-[09dic2026 01:08:10.372] [Server thread/INFO] [pingwheel/]: Channel update: Mastonmo -> default
-[09dic2026 01:08:10.377] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Mastonmo (20)
-[09dic2026 01:08:10.381] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Mastonmo
-[09dic2026 01:08:10.386] [Server thread/INFO] [journeymap/]: JourneyMap client version for Mastonmo: 6.0.7 (server version: 6.0.7)
-[09dic2026 01:08:12.389] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 92c2d1cc-d41b-3467-9a9a-15256e42060c
-[09dic2026 01:08:13.390] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 92c2d1cc-d41b-3467-9a9a-15256e42060c
-[09dic2026 01:08:13.392] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c) successfully connected to voice chat
-[09dic2026 01:08:16.164] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has made the advancement [Ol' Betsy]
-[09dic2026 01:12:26.964] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  has made the advancement [Hidden in the Depths]
-[09dic2026 01:13:40.114] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > En mas o menos media hora o asi cerrare
-[09dic2026 01:13:51.661] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Que luego se tarda en subirse por llevar el server encendido +12 horas
-[09dic2026 01:14:16.261] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
-[09dic2026 01:14:16.262] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
-[09dic2026 01:14:16.268] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mastonmo
-[09dic2026 01:15:45.766] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > chicos poner +1 si quereis que miguel y yo cambiemos la casa a rosa
-[09dic2026 01:15:51.512] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > no
-[09dic2026 01:15:54.806] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > si
-[09dic2026 01:15:59.680] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > que no coño
-[09dic2026 01:16:02.883] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > deja que hable el pueblo
-[09dic2026 01:16:12.704] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > el pueblo me puede comer loshuevos
-[09dic2026 01:16:38.958] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -149.40705700877947,-4.5,-132.5646017613019
-[09dic2026 01:16:38.978] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -149.40705700877947,-4.5,-132.5646017613019
-[09dic2026 01:19:08.275] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 172.8170317445872,6.5,101.11113973230158
-[09dic2026 01:25:36.786] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio moved too quickly! 0.4766319759903581,0.0,10.136488822689671
-[09dic2026 01:28:55.202] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: dracon8002 lost connection: Disconnected
-[09dic2026 01:28:55.202] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  left the game
-[09dic2026 01:28:55.206] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client dracon8002
-[09dic2026 01:29:09.915] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 1362.737500011921,14.3125,1138.8237229750202
-[09dic2026 01:32:40.446] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -563.8244565938412,-174.5,1109.0740674825602
-[09dic2026 01:33:42.553] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > vadongo al libro de la venganza que te vas
-[09dic2026 01:33:50.301] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <paulonga_33 ➂ > vas a flipar
-[09dic2026 01:33:59.114] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > ?
-[09dic2026 01:34:09.157] [Server thread/INFO] [net.blay09.mods.netherportalfix.NetherPortalFix/]: No return portal found
-[09dic2026 01:41:01.456] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 was kicked for floating too long!
-[09dic2026 01:41:01.505] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 lost connection: Flying is not enabled on this server
-[09dic2026 01:41:01.506] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  left the game
-[09dic2026 01:41:01.509] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mike2k73
-[09dic2026 01:41:15.489] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Mike2k73[/26.62.89.85:65498] logged in with entity id 523548 at (-1393.5158032396228, 146.99445636158245, -1117.3796824770782)
-[09dic2026 01:41:15.495] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Mike2k73
-[09dic2026 01:41:15.497] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  joined the game
-[09dic2026 01:41:15.537] [Server thread/INFO] [Jade/]: Syncing config to Mike2k73 (94f8f5d4-4aa5-37e4-a058-6dc165705432)
-[09dic2026 01:41:15.955] [Server thread/INFO] [pingwheel/]: Channel update: Mike2k73 -> default
-[09dic2026 01:41:15.997] [Netty Server IO #9/INFO] [simplelogin/]: Player mike2k73 has successfully logged in.
-[09dic2026 01:41:16.008] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Mike2k73 (20)
-[09dic2026 01:41:16.008] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Mike2k73
-[09dic2026 01:41:16.009] [Server thread/INFO] [journeymap/]: JourneyMap client version for Mike2k73: 6.0.7 (server version: 6.0.7)
-[09dic2026 01:41:21.061] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 94f8f5d4-4aa5-37e4-a058-6dc165705432
-[09dic2026 01:41:22.062] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 94f8f5d4-4aa5-37e4-a058-6dc165705432
-[09dic2026 01:41:22.063] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Mike2k73 (94f8f5d4-4aa5-37e4-a058-6dc165705432) successfully connected to voice chat
-[09dic2026 01:42:22.950] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player d06b8622-b060-3a75-aa98-66aa35f91c99 timed out
-[09dic2026 01:42:22.950] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player paulonga_33
-[09dic2026 01:42:22.950] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to paulonga_33
-[09dic2026 01:42:32.154] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: paulonga_33 lost connection: Disconnected
-[09dic2026 01:42:32.154] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: paulonga_33 ➂  left the game
-[09dic2026 01:42:32.158] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client paulonga_33
-[09dic2026 01:42:42.585] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: paulonga_33[/26.237.242.58:60609] logged in with entity id 524243 at (-1386.5113410732013, 144.2503126881053, -1118.6959861202747)
-[09dic2026 01:42:42.592] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player paulonga_33
-[09dic2026 01:42:42.594] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: paulonga_33 ➂  joined the game
-[09dic2026 01:42:42.632] [Server thread/INFO] [Jade/]: Syncing config to paulonga_33 (d06b8622-b060-3a75-aa98-66aa35f91c99)
-[09dic2026 01:42:43.003] [Server thread/INFO] [pingwheel/]: Channel update: paulonga_33 -> default
-[09dic2026 01:42:43.060] [Netty Server IO #10/INFO] [simplelogin/]: Player paulonga_33 has successfully logged in.
-[09dic2026 01:42:43.060] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of paulonga_33 (20)
-[09dic2026 01:42:43.061] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to paulonga_33
-[09dic2026 01:42:43.061] [Server thread/INFO] [journeymap/]: JourneyMap client version for paulonga_33: 6.0.7 (server version: 6.0.7)
-[09dic2026 01:42:44.636] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player d06b8622-b060-3a75-aa98-66aa35f91c99
-[09dic2026 01:42:45.639] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player d06b8622-b060-3a75-aa98-66aa35f91c99
-[09dic2026 01:42:45.639] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player paulonga_33 (d06b8622-b060-3a75-aa98-66aa35f91c99) successfully connected to voice chat
-[09dic2026 01:45:03.964] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -38.89770569327993,-19.5,-130.59704401041586
-[09dic2026 01:45:14.420] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 171.74988464514763,6.5,101.20993350422555
-[09dic2026 01:46:24.117] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 4a8c4311-b682-335c-b668-14ef8142a922 timed out
-[09dic2026 01:46:24.117] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Goldensio
-[09dic2026 01:46:24.118] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[09dic2026 01:46:32.603] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[09dic2026 01:46:32.604] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[09dic2026 01:46:32.607] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
-[09dic2026 01:46:45.905] [Server thread/INFO] [net.blay09.mods.netherportalfix.NetherPortalFix/]: No return portal found
-[09dic2026 01:46:45.980] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:56941] logged in with entity id 526834 at (-1385.6957612680828, 60.0, -1121.6530456201567)
-[09dic2026 01:46:45.986] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
-[09dic2026 01:46:45.988] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
-[09dic2026 01:46:46.025] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
-[09dic2026 01:46:46.213] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
-[09dic2026 01:46:46.277] [Netty Server IO #11/INFO] [simplelogin/]: Player goldensio has successfully logged in.
-[09dic2026 01:46:46.278] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
-[09dic2026 01:46:46.278] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[09dic2026 01:46:46.279] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
-[09dic2026 01:46:56.910] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
-[09dic2026 01:46:57.911] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
-[09dic2026 01:46:57.911] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
-[09dic2026 01:47:18.105] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: paulonga_33 lost connection: Disconnected
-[09dic2026 01:47:18.106] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: paulonga_33 ➂  left the game
-[09dic2026 01:47:18.109] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client paulonga_33
-[09dic2026 01:47:25.828] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 509.75490893227493,1.5,70.25697547911864
-[09dic2026 01:47:25.830] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 509.75490893227493,1.5,70.25697547911864
-[09dic2026 01:51:15.252] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 lost connection: Disconnected
-[09dic2026 01:51:15.252] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  left the game
-[09dic2026 01:51:15.256] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client VaDoRz007
-[09dic2026 01:52:54.111] [Server thread/INFO] [journeymap/]: mp (FileLoaded) Setting config file to version "6.0.7": journeymap.server.mp.config
-[09dic2026 01:53:59.426] [Server thread/INFO] [journeymap/]: mp (FileLoaded) Setting config file to version "6.0.7": journeymap.server.mp.config
-[09dic2026 01:54:42.109] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > mike tienes pan?
-[09dic2026 01:55:07.666] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > tal vez tenga
-[09dic2026 01:55:13.854] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > en una de las 6 mochilas
-[09dic2026 01:55:17.698] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > dame pansito
-[09dic2026 01:56:36.464] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > solo tengo 11 de pan
-[09dic2026 01:56:46.408] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > no pasa nada entonces
-[09dic2026 01:57:12.103] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > y una preguntita
-[09dic2026 01:57:48.166] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > si pillo a un individuo haciendo una "broma" le puedo meter a palos?
-[09dic2026 01:58:34.448] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > El nivel solo especifica que puedes defenderte cuando te abren los cofres
-[09dic2026 01:58:39.171] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > pq?
-[09dic2026 01:58:59.601] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > pues que no puedo dejar la casa sola si la vadonga esta online
-[09dic2026 01:59:13.603] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > vadorz se ha ido
-[09dic2026 01:59:20.061] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > antes de que se fuera
-[09dic2026 01:59:59.060] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > pues no se, guarda tus cosas o algo
-[09dic2026 02:00:08.697] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > por eso tengo 6 mochilas
-[09dic2026 02:00:12.346] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > lo que no puede hacer es destruirte bastamente todo
-[09dic2026 02:00:14.118] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > porque no me fio
-[09dic2026 02:00:28.697] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > literal en los cofres nada es mio
-[09dic2026 02:01:31.931] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > alabado sea el que creó el mod de las mochilas
-[09dic2026 02:01:50.445] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[09dic2026 02:01:50.445] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[09dic2026 02:01:50.448] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
-[09dic2026 02:02:00.175] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:53196] logged in with entity id 533037 at (-1389.699999988079, 38.0, -1131.699999988079)
-[09dic2026 02:02:00.182] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
-[09dic2026 02:02:00.183] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
-[09dic2026 02:02:00.215] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
-[09dic2026 02:02:00.410] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
-[09dic2026 02:02:00.471] [Netty Server IO #12/INFO] [simplelogin/]: Player goldensio has successfully logged in.
-[09dic2026 02:02:00.471] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
-[09dic2026 02:02:00.472] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[09dic2026 02:02:00.472] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
-[09dic2026 02:02:11.527] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
-[09dic2026 02:02:12.531] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
-[09dic2026 02:02:12.531] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
-[09dic2026 02:03:11.814] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > y el server no que se iba a cerrar?
-[09dic2026 02:03:26.097] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > no se despues supongo
-[09dic2026 02:03:30.467] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > si no pues salte y ya esta
-[09dic2026 02:03:37.846] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > dudo que el hector se vuelva a unir
-[09dic2026 02:03:53.181] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > pues como no se va a unir me puedo ir a dormir tranquilo
-[09dic2026 02:04:30.395] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 lost connection: Disconnected
-[09dic2026 02:04:30.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  left the game
-[09dic2026 02:04:30.398] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mike2k73
-[09dic2026 02:07:17.948] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > alguien tiene azulejos amarillos?
-[09dic2026 02:12:22.320] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > hay alguien?
-[09dic2026 02:12:27.646] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > no, solo tu y yo
-[09dic2026 02:12:33.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > donde estas
-[09dic2026 02:12:35.696] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] gente voy a ir cerrando
-[09dic2026 02:12:41.404] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > ayuda
-[09dic2026 02:12:42.295] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] vayan preparando
-[09dic2026 02:12:44.471] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > esp
-[09dic2026 02:12:47.004] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > ven
-[09dic2026 02:12:56.073] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > espera manu
-[09dic2026 02:12:56.146] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] que luego tengo que subirlo y no tarda poco
-[09dic2026 02:12:58.145] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > espera marc
-[09dic2026 02:12:59.916] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > un segundo
-[09dic2026 02:13:04.044] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] bruh
-[09dic2026 02:13:04.782] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > estoy haciendo algo importante
-[09dic2026 02:13:22.778] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: VaDoRz007[/26.199.250.189:54699] logged in with entity id 536065 at (-1952.359411442878, 138.0, -14.643276702804778)
-[09dic2026 02:13:22.784] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player VaDoRz007
-[09dic2026 02:13:22.786] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  joined the game
-[09dic2026 02:13:22.804] [Server thread/INFO] [Jade/]: Syncing config to VaDoRz007 (9274df01-50eb-3f52-afe3-8d4e477aa182)
-[09dic2026 02:13:23.871] [Server thread/INFO] [pingwheel/]: Channel update: VaDoRz007 -> default
-[09dic2026 02:13:23.974] [Netty Server IO #13/INFO] [simplelogin/]: Player vadorz007 has successfully logged in.
-[09dic2026 02:13:23.975] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of VaDoRz007 (20)
-[09dic2026 02:13:23.975] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to VaDoRz007
-[09dic2026 02:13:24.018] [Server thread/INFO] [journeymap/]: JourneyMap client version for VaDoRz007: 6.0.7 (server version: 6.0.7)
-[09dic2026 02:13:28.531] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 9274df01-50eb-3f52-afe3-8d4e477aa182
-[09dic2026 02:13:29.299] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > aiuda
-[09dic2026 02:13:29.555] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 9274df01-50eb-3f52-afe3-8d4e477aa182
-[09dic2026 02:13:29.555] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player VaDoRz007 (9274df01-50eb-3f52-afe3-8d4e477aa182) successfully connected to voice chat
-[09dic2026 02:13:40.599] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] vadonga, en poco voy a cerrar que les estoy esperando
-[09dic2026 02:13:47.482] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > vale
-[09dic2026 02:13:49.252] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] no tardeis niggas
-[09dic2026 02:13:50.813] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > grax
-[09dic2026 02:13:59.677] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > pero aiuda
-[09dic2026 02:15:20.515] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > aiuda joder
-[09dic2026 02:15:28.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > que te paso
-[09dic2026 02:15:39.216] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > mi picina esta deforme
-[09dic2026 02:17:05.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] que tan importante es
-[09dic2026 02:17:09.044] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] que me quiero ir a dormir
-[09dic2026 02:17:12.993] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] que mañana tengo reunion
-[09dic2026 02:17:16.496] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > Nivel prank
-[09dic2026 02:17:36.191] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] lleva todo el dia abierto el server
-[09dic2026 02:17:42.468] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > un pokito ma
-[09dic2026 02:17:53.251] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > a mi me guta serber
-[09dic2026 02:18:00.191] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] a y 25 cierro
-[09dic2026 02:18:07.391] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] que luego tengo que subirlo además
-[09dic2026 02:19:07.847] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! 1386.856013082362,17.42159999847412,1110.8293439111187
-[09dic2026 02:20:28.223] [Server thread/WARN] [net.geforcemods.securitycraft.SecurityCraft/]: Player "VaDoRz007" tried to enter a passcode into "Passcode-protected Chest" at position [ResourceKey[minecraft:dimension / minecraft:overworld] BlockPos{x=-1383, y=59, z=-1127}] too quickly!
-[09dic2026 02:25:09.200] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.7518754771899694
-[09dic2026 02:25:09.271] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.954013026352465
-[09dic2026 02:25:09.301] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.9479363408203261
-[09dic2026 02:25:09.353] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.9460342169543519
-[09dic2026 02:25:09.399] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.9454058552720391
-[09dic2026 02:25:09.448] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.9451814171995156
-[09dic2026 02:25:09.501] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of Goldensio) moved wrongly! 0.9451814171995156
-[09dic2026 02:25:35.147] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[09dic2026 02:25:35.148] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[09dic2026 02:25:35.168] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
-[09dic2026 02:25:36.594] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] cierro ya
-[09dic2026 02:25:42.743] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] 5
-[09dic2026 02:25:43.843] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] 4
-[09dic2026 02:25:44.943] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] 3
-[09dic2026 02:25:46.296] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] 2
-[09dic2026 02:25:47.193] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] 1
-[09dic2026 02:25:48.896] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
-[09dic2026 02:25:49.077] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[09dic2026 02:25:49.081] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[09dic2026 02:25:49.112] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[09dic2026 02:25:49.237] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[09dic2026 02:25:49.670] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[09dic2026 02:25:49.722] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[09dic2026 02:25:49.756] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[09dic2026 02:25:49.756] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[09dic2026 02:25:49.757] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[09dic2026 02:25:49.770] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
-[09dic2026 02:25:50.528] [Server thread/INFO] [simplelogin/]: Shutting down player login handler
-[09dic2026 02:25:50.528] [Server thread/INFO] [simplelogin/]: Disabling all plugins
-[09dic2026 02:25:50.532] [Server thread/INFO] [simplelogin/]: Saving all entries
-[09dic2026 02:25:50.536] [Server thread/INFO] [Framework/]: Unloading server configs...
-[09dic2026 02:25:50.557] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
-[09dic2026 02:25:50.561] [Server thread/INFO] [Framework/]: Finished unloading server configs
-[09dic2026 02:25:50.619] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped
+[10dic2026 00:01:08.696] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -6563.496680924174,-6.5,-732.2281226698428
+[10dic2026 00:01:21.428] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.4431447864936,33.5,4769.883052564426
+[10dic2026 00:01:21.430] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.4431447864936,33.5,4769.883052564426
+[10dic2026 00:04:53.258] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -1930.9529811923107,-13.5,3323.6265595787136
+[10dic2026 00:04:53.275] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -1930.9529811923107,-13.5,3323.6265595787136
+[10dic2026 00:09:39.768] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=9682, y=19, z=-4376} BlockPos{x=9678, y=20, z=-4376}
+[10dic2026 00:13:28.979] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 4a8c4311-b682-335c-b668-14ef8142a922 timed out
+[10dic2026 00:13:28.979] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Goldensio
+[10dic2026 00:13:28.980] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
+[10dic2026 00:13:37.336] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[10dic2026 00:13:37.336] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[10dic2026 00:13:37.342] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
+[10dic2026 00:15:22.221] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -777.3492689394475,-38.5,-4822.107056244331
+[10dic2026 00:15:22.223] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -777.3492689394475,-38.5,-4822.107056244331
+[10dic2026 00:16:20.752] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.7718051110073,38.5,4771.569678922858
+[10dic2026 00:16:20.764] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.7718051110073,38.5,4771.569678922858
+[10dic2026 00:16:20.777] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.7718051110073,38.5,4771.569678922858
+[10dic2026 00:16:42.878] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:50608] logged in with entity id 426846 at (9687.40962300769, 21.0, -4378.092782077001)
+[10dic2026 00:16:42.888] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
+[10dic2026 00:16:42.891] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
+[10dic2026 00:16:42.908] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
+[10dic2026 00:16:43.659] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
+[10dic2026 00:16:43.718] [Netty Server IO #17/INFO] [simplelogin/]: Player goldensio has successfully logged in.
+[10dic2026 00:16:43.729] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
+[10dic2026 00:16:43.860] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
+[10dic2026 00:16:43.889] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
+[10dic2026 00:16:47.508] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
+[10dic2026 00:16:48.518] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
+[10dic2026 00:16:48.518] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
+[10dic2026 00:16:59.445] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > invita
+[10dic2026 00:17:27.334] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > pera
+[10dic2026 00:17:39.136] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  fell from a high place
+[10dic2026 00:17:39.138] [Server thread/INFO] [gravestone/]: The death ID of player Manolo is 8c337d90-427f-46c9-9422-14a0a1129b6c
+[10dic2026 00:18:37.907] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1593.737500011921,-93.6875,-3527.1422388647525
+[10dic2026 00:19:30.623] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Unemployed'/428408, l='ServerLevel[world]', x=-2733.49, y=9.06, z=4595.50] died, message: 'Unemployed was slain by Zombitonio'
+[10dic2026 00:20:38.628] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Unemployed'/428406, l='ServerLevel[world]', x=-2733.49, y=9.06, z=4595.50] died, message: 'Unemployed was slain by Zombitonio'
+[10dic2026 00:22:33.420] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -2016.7303229758174,-112.5,-54.43343000641183
+[10dic2026 00:22:51.396] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2748.7606188768204,69.5,-4620.320698737288
+[10dic2026 00:22:51.397] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2748.7606188768204,69.5,-4620.320698737288
+[10dic2026 00:23:23.880] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 4a8c4311-b682-335c-b668-14ef8142a922 timed out
+[10dic2026 00:23:23.881] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Goldensio
+[10dic2026 00:23:23.883] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
+[10dic2026 00:23:32.678] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[10dic2026 00:23:32.679] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[10dic2026 00:23:32.683] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
+[10dic2026 00:23:43.613] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:56125] logged in with entity id 432690 at (-126.67658835380904, 96.23152379758702, -134.42313083795045)
+[10dic2026 00:23:43.621] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
+[10dic2026 00:23:43.623] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
+[10dic2026 00:23:43.653] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
+[10dic2026 00:23:43.868] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
+[10dic2026 00:23:43.964] [Netty Server IO #18/INFO] [simplelogin/]: Player goldensio has successfully logged in.
+[10dic2026 00:23:43.994] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
+[10dic2026 00:23:43.995] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
+[10dic2026 00:23:43.997] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
+[10dic2026 00:23:52.398] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
+[10dic2026 00:23:53.400] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
+[10dic2026 00:23:53.400] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
+[10dic2026 00:24:18.171] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 9274df01-50eb-3f52-afe3-8d4e477aa182 timed out
+[10dic2026 00:24:18.171] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player VaDoRz007
+[10dic2026 00:24:18.173] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to VaDoRz007
+[10dic2026 00:24:27.278] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 lost connection: Disconnected
+[10dic2026 00:24:27.278] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  left the game
+[10dic2026 00:24:27.283] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client VaDoRz007
+[10dic2026 00:24:48.068] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@2f8f74c[id=<null>,name=VaDoRz007,properties={},legacy=false] (/[fdfd::1ac7:fabd]:55370) lost connection: Disconnected
+[10dic2026 00:24:51.359] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: VaDoRz007[/[fdfd::1ac7:fabd]:62670] logged in with entity id 433206 at (5.477711239034583, 78.0, 3.145588649545798)
+[10dic2026 00:24:51.366] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player VaDoRz007
+[10dic2026 00:24:51.367] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  joined the game
+[10dic2026 00:24:51.409] [Server thread/INFO] [Jade/]: Syncing config to VaDoRz007 (9274df01-50eb-3f52-afe3-8d4e477aa182)
+[10dic2026 00:24:51.680] [Server thread/INFO] [pingwheel/]: Channel update: VaDoRz007 -> default
+[10dic2026 00:24:51.745] [Netty Server IO #20/INFO] [simplelogin/]: Player vadorz007 has successfully logged in.
+[10dic2026 00:24:51.745] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of VaDoRz007 (20)
+[10dic2026 00:24:51.747] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to VaDoRz007
+[10dic2026 00:24:51.748] [Server thread/INFO] [journeymap/]: JourneyMap client version for VaDoRz007: 6.0.7 (server version: 6.0.7)
+[10dic2026 00:24:53.142] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 9274df01-50eb-3f52-afe3-8d4e477aa182
+[10dic2026 00:24:54.143] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 9274df01-50eb-3f52-afe3-8d4e477aa182
+[10dic2026 00:24:54.143] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player VaDoRz007 (9274df01-50eb-3f52-afe3-8d4e477aa182) successfully connected to voice chat
+[10dic2026 00:26:04.128] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[10dic2026 00:26:04.129] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[10dic2026 00:26:04.135] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
+[10dic2026 00:26:08.377] [Server thread/INFO] [journeymap/]: Mastonmo teleported to 3226.0 63.0 1158.0 minecraft:overworld
+[10dic2026 00:26:08.385] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3220.729058315326,-15.0,1174.8092702228446
+[10dic2026 00:26:08.400] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3220.729058315326,-15.0,1174.8092702228446
+[10dic2026 00:26:09.377] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -1362.506833909908,-12.5,-1139.6232495806137
+[10dic2026 00:26:14.200] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:53287] logged in with entity id 434054 at (5.260959271906135, 78.0, -15.384417414453097)
+[10dic2026 00:26:14.209] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
+[10dic2026 00:26:14.212] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
+[10dic2026 00:26:14.269] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
+[10dic2026 00:26:14.487] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
+[10dic2026 00:26:14.553] [Netty Server IO #21/INFO] [simplelogin/]: Player goldensio has successfully logged in.
+[10dic2026 00:26:14.585] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
+[10dic2026 00:26:14.586] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
+[10dic2026 00:26:14.587] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
+[10dic2026 00:26:29.438] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
+[10dic2026 00:26:30.439] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
+[10dic2026 00:26:30.440] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
+[10dic2026 00:26:46.729] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > ven
+[10dic2026 00:26:50.477] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > no ya esta
+[10dic2026 00:26:56.429] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Me hice tp y ya
+[10dic2026 00:27:08.477] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 lost connection: Disconnected
+[10dic2026 00:27:08.477] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  left the game
+[10dic2026 00:27:08.482] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client VaDoRz007
+[10dic2026 00:27:14.347] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -6001.5679469923825,-48.5,3361.910616166733
+[10dic2026 00:27:14.349] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -6001.5679469923825,-48.5,3361.910616166733
+[10dic2026 00:28:02.744] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 1372.3606454025064,15.5,1133.3486156309355
+[10dic2026 00:38:27.049] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=9676, y=20, z=-4379} BlockPos{x=9676, y=20, z=-4380}
+[10dic2026 00:41:43.737] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2747.1051916220035,69.5,-4620.5890806932175
+[10dic2026 00:41:43.740] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2747.1051916220035,69.5,-4620.5890806932175
+[10dic2026 00:42:03.162] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1156.5018262587637,25.5,8147.742279470963
+[10dic2026 00:42:06.187] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1593.0,-93.5,-3526.0
+[10dic2026 00:42:06.188] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1593.0,-93.5,-3526.0
+[10dic2026 00:45:03.447] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3618.306514744739,-24.5,-2197.2295874838455
+[10dic2026 00:45:03.449] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3618.306514744739,-24.5,-2197.2295874838455
+[10dic2026 00:45:03.460] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3618.306514744739,-24.5,-2197.2295874838455
+[10dic2026 00:45:12.946] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2998.7703750235123,88.5,2379.456840706982
+[10dic2026 00:45:12.948] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2998.7703750235123,88.5,2379.456840706982
+[10dic2026 00:46:31.901] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  has made the advancement [Whatever Floats Your Goat!]
+[10dic2026 00:47:05.502] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 949.6960691368549,28.5,3338.058380641536
+[10dic2026 00:47:05.513] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 949.6960691368549,28.5,3338.058380641536
+[10dic2026 00:47:05.522] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 949.6960691368549,28.5,3338.058380641536
+[10dic2026 00:54:41.000] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 94f8f5d4-4aa5-37e4-a058-6dc165705432 timed out
+[10dic2026 00:54:41.001] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Mike2k73
+[10dic2026 00:54:41.003] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Mike2k73
+[10dic2026 00:54:46.140] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 94f8f5d4-4aa5-37e4-a058-6dc165705432
+[10dic2026 00:54:47.141] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 94f8f5d4-4aa5-37e4-a058-6dc165705432
+[10dic2026 00:54:47.142] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Mike2k73 (94f8f5d4-4aa5-37e4-a058-6dc165705432) successfully connected to voice chat
+[10dic2026 01:00:52.628] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 lost connection: Disconnected
+[10dic2026 01:00:52.628] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  left the game
+[10dic2026 01:00:52.633] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mike2k73
+[10dic2026 01:14:58.429] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > manu
+[10dic2026 01:15:01.920] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > tienes hilo?
+[10dic2026 01:15:02.748] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > dime
+[10dic2026 01:15:08.031] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > esp
+[10dic2026 01:15:15.180] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > estoy en llamada
+[10dic2026 01:17:15.217] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 lost connection: Disconnected
+[10dic2026 01:17:15.217] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  left the game
+[10dic2026 01:17:15.222] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client RedVicky03
+[10dic2026 01:18:40.796] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -1931.203921903705,-13.5,3323.385288402199
+[10dic2026 01:21:34.724] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
+[10dic2026 01:21:34.724] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
+[10dic2026 01:21:34.729] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mastonmo
+[10dic2026 01:21:58.866] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: You whisper to Goldensio ➄ : would you rather have 1$ or 2$
+[10dic2026 01:23:21.881] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 1933.1291146197611,15.4375,-3328.032483025627
+[10dic2026 01:23:21.882] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 1933.1291146197611,15.4375,-3328.032483025627
+[10dic2026 01:23:21.898] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 1933.1291146197611,15.4375,-3328.032483025627
+[10dic2026 01:23:52.963] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[10dic2026 01:23:52.963] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[10dic2026 01:23:52.968] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
+[10dic2026 01:25:05.950] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:64421] logged in with entity id 475966 at (9689.861610910973, 22.0, -4380.061688990508)
+[10dic2026 01:25:05.960] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
+[10dic2026 01:25:05.962] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
+[10dic2026 01:25:05.994] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
+[10dic2026 01:25:06.634] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
+[10dic2026 01:25:06.696] [Netty Server IO #23/INFO] [simplelogin/]: Player goldensio has successfully logged in.
+[10dic2026 01:25:06.725] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
+[10dic2026 01:25:06.725] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
+[10dic2026 01:25:06.727] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
+[10dic2026 01:25:18.258] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
+[10dic2026 01:25:19.261] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
+[10dic2026 01:25:19.261] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
+[10dic2026 01:59:53.994] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio moved too quickly! -8.41962575476871,-5.592604597635059,-1.1463344312009536
+[10dic2026 02:14:01.763] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] gente, preparense para salir
+[10dic2026 02:14:09.342] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > callate perra
+[10dic2026 02:14:16.112] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] voy a mear e ire cerrando
+[10dic2026 02:14:23.112] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > las dos y cuarto broder
+[10dic2026 02:14:34.062] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] que mañana tengo que irme al medico cerdo
+[10dic2026 02:14:49.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > me la foking pela chaval
+[10dic2026 02:15:41.763] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] id saliendo conforme podais va
+[10dic2026 02:15:56.162] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] mañana mas y mejor
+[10dic2026 02:16:12.315] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > gay
+[10dic2026 02:16:12.601] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > gay
+[10dic2026 02:16:20.318] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > gaygaygaygaygaygaygay
+[10dic2026 02:16:21.163] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] gays los dos
+[10dic2026 02:16:27.489] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > hay
+[10dic2026 02:16:29.722] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > gay
+[10dic2026 02:16:35.887] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > adios pequeño bujarrilla
+[10dic2026 02:16:43.063] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo lost connection: Disconnected
+[10dic2026 02:16:43.063] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  left the game
+[10dic2026 02:16:43.067] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Manolo
+[10dic2026 02:16:44.209] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[10dic2026 02:16:44.209] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[10dic2026 02:16:44.213] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
+[10dic2026 02:18:40.653] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
+[10dic2026 02:18:40.865] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[10dic2026 02:18:40.870] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[10dic2026 02:18:40.871] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[10dic2026 02:18:40.898] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[10dic2026 02:18:41.481] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[10dic2026 02:18:41.514] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[10dic2026 02:18:41.548] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[10dic2026 02:18:41.548] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[10dic2026 02:18:41.550] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[10dic2026 02:18:41.550] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[10dic2026 02:18:42.619] [Server thread/INFO] [simplelogin/]: Shutting down player login handler
+[10dic2026 02:18:42.619] [Server thread/INFO] [simplelogin/]: Disabling all plugins
+[10dic2026 02:18:42.622] [Server thread/INFO] [simplelogin/]: Saving all entries
+[10dic2026 02:18:42.624] [Server thread/INFO] [Framework/]: Unloading server configs...
+[10dic2026 02:18:42.630] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[10dic2026 02:18:42.634] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[10dic2026 02:18:42.680] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped
