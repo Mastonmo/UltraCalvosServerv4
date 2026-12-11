@@ -1,199 +1,207 @@
-[10dic2026 00:01:08.696] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -6563.496680924174,-6.5,-732.2281226698428
-[10dic2026 00:01:21.428] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.4431447864936,33.5,4769.883052564426
-[10dic2026 00:01:21.430] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.4431447864936,33.5,4769.883052564426
-[10dic2026 00:04:53.258] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -1930.9529811923107,-13.5,3323.6265595787136
-[10dic2026 00:04:53.275] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -1930.9529811923107,-13.5,3323.6265595787136
-[10dic2026 00:09:39.768] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=9682, y=19, z=-4376} BlockPos{x=9678, y=20, z=-4376}
-[10dic2026 00:13:28.979] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 4a8c4311-b682-335c-b668-14ef8142a922 timed out
-[10dic2026 00:13:28.979] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Goldensio
-[10dic2026 00:13:28.980] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[10dic2026 00:13:37.336] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[10dic2026 00:13:37.336] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[10dic2026 00:13:37.342] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
-[10dic2026 00:15:22.221] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -777.3492689394475,-38.5,-4822.107056244331
-[10dic2026 00:15:22.223] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -777.3492689394475,-38.5,-4822.107056244331
-[10dic2026 00:16:20.752] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.7718051110073,38.5,4771.569678922858
-[10dic2026 00:16:20.764] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.7718051110073,38.5,4771.569678922858
-[10dic2026 00:16:20.777] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 748.7718051110073,38.5,4771.569678922858
-[10dic2026 00:16:42.878] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:50608] logged in with entity id 426846 at (9687.40962300769, 21.0, -4378.092782077001)
-[10dic2026 00:16:42.888] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
-[10dic2026 00:16:42.891] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
-[10dic2026 00:16:42.908] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
-[10dic2026 00:16:43.659] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
-[10dic2026 00:16:43.718] [Netty Server IO #17/INFO] [simplelogin/]: Player goldensio has successfully logged in.
-[10dic2026 00:16:43.729] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
-[10dic2026 00:16:43.860] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[10dic2026 00:16:43.889] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
-[10dic2026 00:16:47.508] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
-[10dic2026 00:16:48.518] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
-[10dic2026 00:16:48.518] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
-[10dic2026 00:16:59.445] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > invita
-[10dic2026 00:17:27.334] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > pera
-[10dic2026 00:17:39.136] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  fell from a high place
-[10dic2026 00:17:39.138] [Server thread/INFO] [gravestone/]: The death ID of player Manolo is 8c337d90-427f-46c9-9422-14a0a1129b6c
-[10dic2026 00:18:37.907] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1593.737500011921,-93.6875,-3527.1422388647525
-[10dic2026 00:19:30.623] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Unemployed'/428408, l='ServerLevel[world]', x=-2733.49, y=9.06, z=4595.50] died, message: 'Unemployed was slain by Zombitonio'
-[10dic2026 00:20:38.628] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Unemployed'/428406, l='ServerLevel[world]', x=-2733.49, y=9.06, z=4595.50] died, message: 'Unemployed was slain by Zombitonio'
-[10dic2026 00:22:33.420] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -2016.7303229758174,-112.5,-54.43343000641183
-[10dic2026 00:22:51.396] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2748.7606188768204,69.5,-4620.320698737288
-[10dic2026 00:22:51.397] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2748.7606188768204,69.5,-4620.320698737288
-[10dic2026 00:23:23.880] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 4a8c4311-b682-335c-b668-14ef8142a922 timed out
-[10dic2026 00:23:23.881] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Goldensio
-[10dic2026 00:23:23.883] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[10dic2026 00:23:32.678] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[10dic2026 00:23:32.679] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[10dic2026 00:23:32.683] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
-[10dic2026 00:23:43.613] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:56125] logged in with entity id 432690 at (-126.67658835380904, 96.23152379758702, -134.42313083795045)
-[10dic2026 00:23:43.621] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
-[10dic2026 00:23:43.623] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
-[10dic2026 00:23:43.653] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
-[10dic2026 00:23:43.868] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
-[10dic2026 00:23:43.964] [Netty Server IO #18/INFO] [simplelogin/]: Player goldensio has successfully logged in.
-[10dic2026 00:23:43.994] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
-[10dic2026 00:23:43.995] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[10dic2026 00:23:43.997] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
-[10dic2026 00:23:52.398] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
-[10dic2026 00:23:53.400] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
-[10dic2026 00:23:53.400] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
-[10dic2026 00:24:18.171] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 9274df01-50eb-3f52-afe3-8d4e477aa182 timed out
-[10dic2026 00:24:18.171] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player VaDoRz007
-[10dic2026 00:24:18.173] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to VaDoRz007
-[10dic2026 00:24:27.278] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 lost connection: Disconnected
-[10dic2026 00:24:27.278] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  left the game
-[10dic2026 00:24:27.283] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client VaDoRz007
-[10dic2026 00:24:48.068] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@2f8f74c[id=<null>,name=VaDoRz007,properties={},legacy=false] (/[fdfd::1ac7:fabd]:55370) lost connection: Disconnected
-[10dic2026 00:24:51.359] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: VaDoRz007[/[fdfd::1ac7:fabd]:62670] logged in with entity id 433206 at (5.477711239034583, 78.0, 3.145588649545798)
-[10dic2026 00:24:51.366] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player VaDoRz007
-[10dic2026 00:24:51.367] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  joined the game
-[10dic2026 00:24:51.409] [Server thread/INFO] [Jade/]: Syncing config to VaDoRz007 (9274df01-50eb-3f52-afe3-8d4e477aa182)
-[10dic2026 00:24:51.680] [Server thread/INFO] [pingwheel/]: Channel update: VaDoRz007 -> default
-[10dic2026 00:24:51.745] [Netty Server IO #20/INFO] [simplelogin/]: Player vadorz007 has successfully logged in.
-[10dic2026 00:24:51.745] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of VaDoRz007 (20)
-[10dic2026 00:24:51.747] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to VaDoRz007
-[10dic2026 00:24:51.748] [Server thread/INFO] [journeymap/]: JourneyMap client version for VaDoRz007: 6.0.7 (server version: 6.0.7)
-[10dic2026 00:24:53.142] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 9274df01-50eb-3f52-afe3-8d4e477aa182
-[10dic2026 00:24:54.143] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 9274df01-50eb-3f52-afe3-8d4e477aa182
-[10dic2026 00:24:54.143] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player VaDoRz007 (9274df01-50eb-3f52-afe3-8d4e477aa182) successfully connected to voice chat
-[10dic2026 00:26:04.128] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[10dic2026 00:26:04.129] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[10dic2026 00:26:04.135] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
-[10dic2026 00:26:08.377] [Server thread/INFO] [journeymap/]: Mastonmo teleported to 3226.0 63.0 1158.0 minecraft:overworld
-[10dic2026 00:26:08.385] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3220.729058315326,-15.0,1174.8092702228446
-[10dic2026 00:26:08.400] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3220.729058315326,-15.0,1174.8092702228446
-[10dic2026 00:26:09.377] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -1362.506833909908,-12.5,-1139.6232495806137
-[10dic2026 00:26:14.200] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:53287] logged in with entity id 434054 at (5.260959271906135, 78.0, -15.384417414453097)
-[10dic2026 00:26:14.209] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
-[10dic2026 00:26:14.212] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
-[10dic2026 00:26:14.269] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
-[10dic2026 00:26:14.487] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
-[10dic2026 00:26:14.553] [Netty Server IO #21/INFO] [simplelogin/]: Player goldensio has successfully logged in.
-[10dic2026 00:26:14.585] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
-[10dic2026 00:26:14.586] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[10dic2026 00:26:14.587] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
-[10dic2026 00:26:29.438] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
-[10dic2026 00:26:30.439] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
-[10dic2026 00:26:30.440] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
-[10dic2026 00:26:46.729] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > ven
-[10dic2026 00:26:50.477] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > no ya esta
-[10dic2026 00:26:56.429] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Me hice tp y ya
-[10dic2026 00:27:08.477] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 lost connection: Disconnected
-[10dic2026 00:27:08.477] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  left the game
-[10dic2026 00:27:08.482] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client VaDoRz007
-[10dic2026 00:27:14.347] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -6001.5679469923825,-48.5,3361.910616166733
-[10dic2026 00:27:14.349] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -6001.5679469923825,-48.5,3361.910616166733
-[10dic2026 00:28:02.744] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 1372.3606454025064,15.5,1133.3486156309355
-[10dic2026 00:38:27.049] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=9676, y=20, z=-4379} BlockPos{x=9676, y=20, z=-4380}
-[10dic2026 00:41:43.737] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2747.1051916220035,69.5,-4620.5890806932175
-[10dic2026 00:41:43.740] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 2747.1051916220035,69.5,-4620.5890806932175
-[10dic2026 00:42:03.162] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1156.5018262587637,25.5,8147.742279470963
-[10dic2026 00:42:06.187] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1593.0,-93.5,-3526.0
-[10dic2026 00:42:06.188] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1593.0,-93.5,-3526.0
-[10dic2026 00:45:03.447] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3618.306514744739,-24.5,-2197.2295874838455
-[10dic2026 00:45:03.449] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3618.306514744739,-24.5,-2197.2295874838455
-[10dic2026 00:45:03.460] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3618.306514744739,-24.5,-2197.2295874838455
-[10dic2026 00:45:12.946] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2998.7703750235123,88.5,2379.456840706982
-[10dic2026 00:45:12.948] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2998.7703750235123,88.5,2379.456840706982
-[10dic2026 00:46:31.901] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  has made the advancement [Whatever Floats Your Goat!]
-[10dic2026 00:47:05.502] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 949.6960691368549,28.5,3338.058380641536
-[10dic2026 00:47:05.513] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 949.6960691368549,28.5,3338.058380641536
-[10dic2026 00:47:05.522] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 949.6960691368549,28.5,3338.058380641536
-[10dic2026 00:54:41.000] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 94f8f5d4-4aa5-37e4-a058-6dc165705432 timed out
-[10dic2026 00:54:41.001] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Mike2k73
-[10dic2026 00:54:41.003] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Mike2k73
-[10dic2026 00:54:46.140] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 94f8f5d4-4aa5-37e4-a058-6dc165705432
-[10dic2026 00:54:47.141] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 94f8f5d4-4aa5-37e4-a058-6dc165705432
-[10dic2026 00:54:47.142] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Mike2k73 (94f8f5d4-4aa5-37e4-a058-6dc165705432) successfully connected to voice chat
-[10dic2026 01:00:52.628] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 lost connection: Disconnected
-[10dic2026 01:00:52.628] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  left the game
-[10dic2026 01:00:52.633] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mike2k73
-[10dic2026 01:14:58.429] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > manu
-[10dic2026 01:15:01.920] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > tienes hilo?
-[10dic2026 01:15:02.748] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > dime
-[10dic2026 01:15:08.031] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > esp
-[10dic2026 01:15:15.180] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > estoy en llamada
-[10dic2026 01:17:15.217] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 lost connection: Disconnected
-[10dic2026 01:17:15.217] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  left the game
-[10dic2026 01:17:15.222] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client RedVicky03
-[10dic2026 01:18:40.796] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -1931.203921903705,-13.5,3323.385288402199
-[10dic2026 01:21:34.724] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
-[10dic2026 01:21:34.724] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
-[10dic2026 01:21:34.729] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mastonmo
-[10dic2026 01:21:58.866] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: You whisper to Goldensio ➄ : would you rather have 1$ or 2$
-[10dic2026 01:23:21.881] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 1933.1291146197611,15.4375,-3328.032483025627
-[10dic2026 01:23:21.882] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 1933.1291146197611,15.4375,-3328.032483025627
-[10dic2026 01:23:21.898] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 1933.1291146197611,15.4375,-3328.032483025627
-[10dic2026 01:23:52.963] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[10dic2026 01:23:52.963] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[10dic2026 01:23:52.968] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
-[10dic2026 01:25:05.950] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Goldensio[/26.180.120.172:64421] logged in with entity id 475966 at (9689.861610910973, 22.0, -4380.061688990508)
-[10dic2026 01:25:05.960] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Goldensio
-[10dic2026 01:25:05.962] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  joined the game
-[10dic2026 01:25:05.994] [Server thread/INFO] [Jade/]: Syncing config to Goldensio (4a8c4311-b682-335c-b668-14ef8142a922)
-[10dic2026 01:25:06.634] [Server thread/INFO] [pingwheel/]: Channel update: Goldensio -> default
-[10dic2026 01:25:06.696] [Netty Server IO #23/INFO] [simplelogin/]: Player goldensio has successfully logged in.
-[10dic2026 01:25:06.725] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Goldensio (20)
-[10dic2026 01:25:06.725] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Goldensio
-[10dic2026 01:25:06.727] [Server thread/INFO] [journeymap/]: JourneyMap client version for Goldensio: 6.0.7 (server version: 6.0.7)
-[10dic2026 01:25:18.258] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 4a8c4311-b682-335c-b668-14ef8142a922
-[10dic2026 01:25:19.261] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 4a8c4311-b682-335c-b668-14ef8142a922
-[10dic2026 01:25:19.261] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Goldensio (4a8c4311-b682-335c-b668-14ef8142a922) successfully connected to voice chat
-[10dic2026 01:59:53.994] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio moved too quickly! -8.41962575476871,-5.592604597635059,-1.1463344312009536
-[10dic2026 02:14:01.763] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] gente, preparense para salir
-[10dic2026 02:14:09.342] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > callate perra
-[10dic2026 02:14:16.112] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] voy a mear e ire cerrando
-[10dic2026 02:14:23.112] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > las dos y cuarto broder
-[10dic2026 02:14:34.062] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] que mañana tengo que irme al medico cerdo
-[10dic2026 02:14:49.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > me la foking pela chaval
-[10dic2026 02:15:41.763] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] id saliendo conforme podais va
-[10dic2026 02:15:56.162] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] mañana mas y mejor
-[10dic2026 02:16:12.315] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > gay
-[10dic2026 02:16:12.601] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > gay
-[10dic2026 02:16:20.318] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > gaygaygaygaygaygaygay
-[10dic2026 02:16:21.163] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] gays los dos
-[10dic2026 02:16:27.489] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > hay
-[10dic2026 02:16:29.722] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Goldensio ➄ > gay
-[10dic2026 02:16:35.887] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > adios pequeño bujarrilla
-[10dic2026 02:16:43.063] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo lost connection: Disconnected
-[10dic2026 02:16:43.063] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  left the game
-[10dic2026 02:16:43.067] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Manolo
-[10dic2026 02:16:44.209] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
-[10dic2026 02:16:44.209] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
-[10dic2026 02:16:44.213] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
-[10dic2026 02:18:40.653] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
-[10dic2026 02:18:40.865] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[10dic2026 02:18:40.870] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[10dic2026 02:18:40.871] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[10dic2026 02:18:40.898] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[10dic2026 02:18:41.481] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[10dic2026 02:18:41.514] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[10dic2026 02:18:41.548] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[10dic2026 02:18:41.548] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[10dic2026 02:18:41.550] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[10dic2026 02:18:41.550] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
-[10dic2026 02:18:42.619] [Server thread/INFO] [simplelogin/]: Shutting down player login handler
-[10dic2026 02:18:42.619] [Server thread/INFO] [simplelogin/]: Disabling all plugins
-[10dic2026 02:18:42.622] [Server thread/INFO] [simplelogin/]: Saving all entries
-[10dic2026 02:18:42.624] [Server thread/INFO] [Framework/]: Unloading server configs...
-[10dic2026 02:18:42.630] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
-[10dic2026 02:18:42.634] [Server thread/INFO] [Framework/]: Finished unloading server configs
-[10dic2026 02:18:42.680] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped
+[11dic2026 00:00:41.131] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[11dic2026 00:00:43.133] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -6496.987018090935,-138.0,-5616.639926638109
+[11dic2026 00:00:43.143] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -6496.987018090935,-138.0,-5616.639926638109
+[11dic2026 00:00:43.153] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -6496.987018090935,-138.0,-5616.639926638109
+[11dic2026 00:01:10.330] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  has made the advancement [Eye Spy]
+[11dic2026 00:01:19.035] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 6504.62539051018,96.51726652191667,5760.659203717907
+[11dic2026 00:01:19.045] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 6504.62539051018,96.51726652191667,5760.659203717907
+[11dic2026 00:01:19.054] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 6504.62539051018,96.51726652191667,5760.659203717907
+[11dic2026 00:01:23.878] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Survival Mode]
+[11dic2026 00:01:27.684] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > solamente lo he llevado para que tenga la waystone
+[11dic2026 00:02:36.749] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -3004.9405638543567,169.94999998807907,-1905.5895035196045
+[11dic2026 00:03:57.355] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -1.6946482273451693,-1.5,9.77362928835555
+[11dic2026 00:04:43.938] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! 1955.7575133474427,-33.5,-66.93596792716656
+[11dic2026 00:04:43.952] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! 1955.7575133474427,-33.5,-66.93596792716656
+[11dic2026 00:04:46.055] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -1960.0,60.5,2.0
+[11dic2026 00:04:46.069] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -1960.0,60.5,2.0
+[11dic2026 00:05:42.848] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -5710.985773674465,-142.5,2391.644627646272
+[11dic2026 00:05:42.850] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -5710.985773674465,-142.5,2391.644627646272
+[11dic2026 00:05:42.860] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -5710.985773674465,-142.5,2391.644627646272
+[11dic2026 00:06:05.171] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -776.8693313545814,-38.5,-4821.898000582131
+[11dic2026 00:06:47.347] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 6488.5345022979645,139.5,2286.692326489541
+[11dic2026 00:06:47.348] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 6488.5345022979645,139.5,2286.692326489541
+[11dic2026 00:07:13.340] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! 1960.005636594053,-59.6875,-3.737500011920929
+[11dic2026 00:08:11.253] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -1958.67338237929,60.5,-0.7184631027881316
+[11dic2026 00:11:41.499] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: dracon8002 moved too quickly! 1.1269375074771233,-10.404176150516633,-1.1015707321821537
+[11dic2026 00:11:51.405] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -5711.199999988079,-142.5,2450.2308955781546
+[11dic2026 00:11:51.417] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -5711.199999988079,-142.5,2450.2308955781546
+[11dic2026 00:11:56.902] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > ZZZ
+[11dic2026 00:12:07.393] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > znigaz
+[11dic2026 00:12:44.596] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -775.7375000119209,-38.6875,-4820.485537373037
+[11dic2026 00:12:44.597] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -775.7375000119209,-38.6875,-4820.485537373037
+[11dic2026 00:13:30.501] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > ZZZZZZ
+[11dic2026 00:13:30.686] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > Z
+[11dic2026 00:13:31.153] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > Z
+[11dic2026 00:13:31.304] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <VaDoRz007 ➃ > Z
+[11dic2026 00:14:15.182] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player f4830182-ed57-345f-96f8-e44c53b1ff3f timed out
+[11dic2026 00:14:15.182] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player dracon8002
+[11dic2026 00:14:15.183] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to dracon8002
+[11dic2026 00:14:23.833] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player f4830182-ed57-345f-96f8-e44c53b1ff3f
+[11dic2026 00:14:24.835] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player f4830182-ed57-345f-96f8-e44c53b1ff3f
+[11dic2026 00:14:24.837] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player dracon8002 (f4830182-ed57-345f-96f8-e44c53b1ff3f) successfully connected to voice chat
+[11dic2026 00:14:58.204] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 750.9453272639591,38.5,4770.722273875406
+[11dic2026 00:14:58.217] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 750.9453272639591,38.5,4770.722273875406
+[11dic2026 00:16:18.857] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player 94f8f5d4-4aa5-37e4-a058-6dc165705432 timed out
+[11dic2026 00:16:18.857] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Reconnecting player Mike2k73
+[11dic2026 00:16:18.858] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Sent secret to Mike2k73
+[11dic2026 00:16:27.358] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -7.204145074687858,6.218109910596169,4.876874405832723
+[11dic2026 00:16:27.467] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 94f8f5d4-4aa5-37e4-a058-6dc165705432
+[11dic2026 00:16:28.467] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 94f8f5d4-4aa5-37e4-a058-6dc165705432
+[11dic2026 00:16:28.467] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Mike2k73 (94f8f5d4-4aa5-37e4-a058-6dc165705432) successfully connected to voice chat
+[11dic2026 00:16:34.885] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Unemployed'/1312431, l='ServerLevel[world]', x=-1923.78, y=88.00, z=162.72] died, message: 'Unemployed was slain by Vindicator'
+[11dic2026 00:17:45.172] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 264.96370482151775,15.5,-353.858392706938
+[11dic2026 00:18:28.816] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1594.88681455401,-93.5,-3527.541143008326
+[11dic2026 00:19:39.767] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 749.1027430578981,38.5,4771.666323002206
+[11dic2026 00:19:39.769] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 749.1027430578981,38.5,4771.666323002206
+[11dic2026 00:21:17.736] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -4798.053683069391,8.5,-6755.946123483827
+[11dic2026 00:21:17.746] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -4798.053683069391,8.5,-6755.946123483827
+[11dic2026 00:21:17.755] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -4798.053683069391,8.5,-6755.946123483827
+[11dic2026 00:21:47.168] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
+[11dic2026 00:21:47.169] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
+[11dic2026 00:21:47.173] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mastonmo
+[11dic2026 00:21:47.881] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: RedVicky03 lost connection: Disconnected
+[11dic2026 00:21:47.881] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: RedVicky03 ➁  left the game
+[11dic2026 00:21:47.884] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client RedVicky03
+[11dic2026 00:22:21.749] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 4801.005875042081,-5.5,6725.431641285284
+[11dic2026 00:24:38.994] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > pregunta preguntosa
+[11dic2026 00:24:47.631] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > que tan rara es encontrar una tortuga?
+[11dic2026 00:28:48.384] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -86.80000001192093,4.5,495.88996747156864
+[11dic2026 00:28:48.385] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -86.80000001192093,4.5,495.88996747156864
+[11dic2026 00:28:48.401] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -86.80000001192093,4.5,495.88996747156864
+[11dic2026 00:32:13.522] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Goldensio lost connection: Disconnected
+[11dic2026 00:32:13.522] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Goldensio ➄  left the game
+[11dic2026 00:32:13.526] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Goldensio
+[11dic2026 00:37:40.504] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 5730.433599463205,96.3125,8231.262499988079
+[11dic2026 00:38:45.308] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -5701.597205891633,-98.5,-8260.308284979961
+[11dic2026 00:38:55.037] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 5730.860327535585,96.5,8232.399532350253
+[11dic2026 00:39:51.393] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! -148.95280795434496,-4.5,-131.31401346631333
+[11dic2026 00:40:01.245] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 172.31619797825306,6.5,101.54785738065175
+[11dic2026 00:40:09.537] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! 64.39703041906579,173.5,55.47884432380188
+[11dic2026 00:40:09.552] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! 64.39703041906579,173.5,55.47884432380188
+[11dic2026 00:40:36.075] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  has made the advancement [Qliphoth Awakening]
+[11dic2026 00:45:45.745] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -2021.8352690677855,-112.5,-52.43061718622462
+[11dic2026 00:45:54.087] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! 2023.097393515863,113.5,51.872969693213804
+[11dic2026 00:45:54.101] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! 2023.097393515863,113.5,51.872969693213804
+[11dic2026 00:46:25.991] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -60.927387259231494,-172.5,-54.679524990589165
+[11dic2026 00:46:25.992] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -60.927387259231494,-172.5,-54.679524990589165
+[11dic2026 00:46:26.658] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 moved too quickly! -2024.2177550094677,-112.5,-52.24651317086748
+[11dic2026 00:46:28.234] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: VaDoRz007 lost connection: Disconnected
+[11dic2026 00:46:28.235] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: VaDoRz007 ➃  left the game
+[11dic2026 00:46:28.237] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client VaDoRz007
+[11dic2026 00:48:53.888] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  has made the advancement [Enchanter]
+[11dic2026 00:57:06.637] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > alguien me deja probar mi nueva espada?
+[11dic2026 00:57:27.500] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 moved too quickly! 6574.482120828624,9.5,726.298609475261
+[11dic2026 00:57:30.805] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 63.09525416718215,173.5,51.846701459891506
+[11dic2026 01:00:49.702] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -59.34666647612167,-172.5,-54.86903452582212
+[11dic2026 01:00:49.703] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -59.34666647612167,-172.5,-54.86903452582212
+[11dic2026 01:01:24.855] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -22.336522300126177,175.5,549.2183660375055
+[11dic2026 01:04:50.952] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -60.586957300614586,-172.5,-54.73750001192093
+[11dic2026 01:04:50.953] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -60.586957300614586,-172.5,-54.73750001192093
+[11dic2026 01:11:24.600] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 9686.059206797645,-56.5,-4359.519157790583
+[11dic2026 01:12:34.551] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -9683.329409288957,69.5,4361.178054995887
+[11dic2026 01:12:34.552] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -9683.329409288957,69.5,4361.178054995887
+[11dic2026 01:13:16.954] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -263.4697010965074,-15.5,352.9374914084463
+[11dic2026 01:16:28.451] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -5.676173852152386,-52.5,33.665865332619646
+[11dic2026 01:18:45.774] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  has made the advancement [Neither Gold nor Iron]
+[11dic2026 01:37:43.507] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 85.69377880250833,50.5,-564.8752308848059
+[11dic2026 01:41:09.688] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -53.95631641631793,-53.05000001192093,558.6030933964003
+[11dic2026 01:41:09.689] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -53.95631641631793,-53.05000001192093,558.6030933964003
+[11dic2026 01:41:09.705] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -53.95631641631793,-53.05000001192093,558.6030933964003
+[11dic2026 01:41:22.472] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 4.911414708716444,52.5,-70.55848602684432
+[11dic2026 01:41:22.473] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 4.911414708716444,52.5,-70.55848602684432
+[11dic2026 01:41:22.488] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 4.911414708716444,52.5,-70.55848602684432
+[11dic2026 01:45:00.875] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Mastonmo[/127.0.0.1:4603] logged in with entity id 1373158 at (-1139.8908900176018, 104.0, 8136.518066758029)
+[11dic2026 01:45:00.888] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Mastonmo
+[11dic2026 01:45:00.897] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  joined the game
+[11dic2026 01:45:00.930] [Server thread/INFO] [Jade/]: Syncing config to Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c)
+[11dic2026 01:45:01.908] [Server thread/INFO] [pingwheel/]: Channel update: Mastonmo -> default
+[11dic2026 01:45:02.006] [Netty Server IO #11/INFO] [simplelogin/]: Player mastonmo has successfully logged in.
+[11dic2026 01:45:02.008] [Server thread/INFO] [voicechat/]: [voicechat] Received secret request of Mastonmo (20)
+[11dic2026 01:45:02.009] [Server thread/INFO] [voicechat/]: [voicechat] Sent secret to Mastonmo
+[11dic2026 01:45:02.014] [Server thread/INFO] [journeymap/]: JourneyMap client version for Mastonmo: 6.0.7 (server version: 6.0.7)
+[11dic2026 01:45:06.284] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully authenticated player 92c2d1cc-d41b-3467-9a9a-15256e42060c
+[11dic2026 01:45:07.286] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Successfully validated connection of player 92c2d1cc-d41b-3467-9a9a-15256e42060c
+[11dic2026 01:45:07.286] [VoiceChatPacketProcessingThread/INFO] [voicechat/]: [voicechat] Player Mastonmo (92c2d1cc-d41b-3467-9a9a-15256e42060c) successfully connected to voice chat
+[11dic2026 01:45:14.042] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[11dic2026 01:45:19.143] [Server thread/INFO] [journeymap/]: Mastonmo teleported to -1344.0 63.0 -1128.0 minecraft:overworld
+[11dic2026 01:45:19.152] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -204.1091099823982,-41.0,-9264.518066758028
+[11dic2026 01:46:27.343] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -92.23091596224488,-53.05000001192093,605.9088061358985
+[11dic2026 01:46:27.344] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -92.23091596224488,-53.05000001192093,605.9088061358985
+[11dic2026 01:46:33.428] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > oye mark es peligroso generar 2500 de pierda en menos de 30 segundos?
+[11dic2026 01:46:43.137] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > No, lo que puede tanquear tus fps
+[11dic2026 01:46:56.236] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > a mi se me esta parando el minecraft
+[11dic2026 01:47:10.932] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mike2k73 ➂ > a funcionado, si, a funcionado demasiado bien
+[11dic2026 01:47:30.529] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <dracon8002 ➂ > es que genera demasiada piedra :sob:
+[11dic2026 01:47:51.725] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Mastonmo ➁ > Lo se, tienes que buscar la forma de hacer que se triture mas rapido
+[11dic2026 01:48:21.775] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Survival Mode]
+[11dic2026 01:48:45.527] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[11dic2026 01:49:47.194] [Server thread/INFO] [journeymap/]: Mastonmo teleported to -1124.0 107.0 8138.0 minecraft:overworld
+[11dic2026 01:49:47.201] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 253.37872694504313,39.12499952305292,9264.54848673237
+[11dic2026 01:50:48.949] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Survival Mode]
+[11dic2026 01:53:40.579] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mike2k73 lost connection: Disconnected
+[11dic2026 01:53:40.580] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mike2k73 ➂  left the game
+[11dic2026 01:53:40.583] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mike2k73
+[11dic2026 01:53:49.990] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -2.479659507047562,-52.5,41.52992554857899
+[11dic2026 01:53:49.991] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -2.479659507047562,-52.5,41.52992554857899
+[11dic2026 01:54:06.991] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Manolo ➀ > duerman
+[11dic2026 01:54:10.024] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: dracon8002 lost connection: Disconnected
+[11dic2026 01:54:10.024] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: dracon8002 ➂  left the game
+[11dic2026 01:54:10.027] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client dracon8002
+[11dic2026 01:54:46.850] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -3517.1173275732817,-39.5,-6450.119271259418
+[11dic2026 01:54:46.852] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -3517.1173275732817,-39.5,-6450.119271259418
+[11dic2026 01:54:58.996] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2027.0,119.5,5723.0
+[11dic2026 01:54:58.999] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2027.0,119.5,5723.0
+[11dic2026 01:54:59.013] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2027.0,119.5,5723.0
+[11dic2026 01:54:59.026] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2027.0,119.5,5723.0
+[11dic2026 02:07:23.379] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 65.23299766492184,225.5,-13.626135935883347
+[11dic2026 02:07:23.395] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 65.23299766492184,225.5,-13.626135935883347
+[11dic2026 02:08:00.532] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -63.97268988605515,-224.5,18.11438823475251
+[11dic2026 02:08:00.533] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -63.97268988605515,-224.5,18.11438823475251
+[11dic2026 02:08:00.548] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! -63.97268988605515,-224.5,18.11438823475251
+[11dic2026 02:08:23.550] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo moved too quickly! 86.69103057019421,50.5,-556.1437637445271
+[11dic2026 02:09:18.539] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  has made the advancement [What a Deal!]
+[11dic2026 02:10:10.620] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Manolo lost connection: Disconnected
+[11dic2026 02:10:10.620] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Manolo ➀  left the game
+[11dic2026 02:10:10.624] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Manolo
+[11dic2026 02:14:56.702] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 1146.698435791283,-20.5,-8155.800000011921
+[11dic2026 02:16:30.188] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1153.487832516641,77.5,8074.221296408801
+[11dic2026 02:16:30.190] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1153.487832516641,77.5,8074.221296408801
+[11dic2026 02:16:30.199] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1153.487832516641,77.5,8074.221296408801
+[11dic2026 02:17:46.315] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[11dic2026 02:17:52.545] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Survival Mode]
+[11dic2026 02:26:32.055] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -3519.1742401081674,-39.5,-6451.552120019151
+[11dic2026 02:26:38.266] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! 3512.769481493491,40.5,6447.289452698873
+[11dic2026 02:30:21.445] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2380.0950526871334,10.5,-3458.596325859032
+[11dic2026 02:30:21.455] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2380.0950526871334,10.5,-3458.596325859032
+[11dic2026 02:35:29.644] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -777.574478758419,-38.5,-4820.342152356431
+[11dic2026 02:35:29.656] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -777.574478758419,-38.5,-4820.342152356431
+[11dic2026 02:36:30.928] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1646.5047942982837,43.5,1318.4116314897565
+[11dic2026 02:36:30.940] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1646.5047942982837,43.5,1318.4116314897565
+[11dic2026 02:36:30.953] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -1646.5047942982837,43.5,1318.4116314897565
+[11dic2026 02:44:23.635] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  has reached the goal [Tapping the Mantle]
+[11dic2026 02:48:12.602] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -3517.488333656296,-39.5,-6450.045007036501
+[11dic2026 02:58:09.598] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2382.5533864581967,10.5,-3458.796083217564
+[11dic2026 02:58:09.607] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo moved too quickly! -2382.5533864581967,10.5,-3458.796083217564
+[11dic2026 03:02:06.016] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Spectator Mode]
+[11dic2026 03:02:35.873] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Mastonmo ➁ : Set own game mode to Survival Mode]
+[11dic2026 03:03:52.515] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Mastonmo lost connection: Disconnected
+[11dic2026 03:03:52.515] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Mastonmo ➁  left the game
+[11dic2026 03:03:52.521] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client Mastonmo
+[11dic2026 03:04:08.862] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping the server
+[11dic2026 03:04:09.988] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[11dic2026 03:04:10.005] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[11dic2026 03:04:10.005] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[11dic2026 03:04:10.089] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11dic2026 03:04:10.581] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[11dic2026 03:04:10.582] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[11dic2026 03:04:10.686] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[11dic2026 03:04:10.686] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11dic2026 03:04:10.686] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11dic2026 03:04:10.687] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11dic2026 03:04:11.650] [Server thread/INFO] [simplelogin/]: Shutting down player login handler
+[11dic2026 03:04:11.650] [Server thread/INFO] [simplelogin/]: Disabling all plugins
+[11dic2026 03:04:11.658] [Server thread/INFO] [simplelogin/]: Saving all entries
+[11dic2026 03:04:11.665] [Server thread/INFO] [Framework/]: Unloading server configs...
+[11dic2026 03:04:11.707] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[11dic2026 03:04:11.732] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[11dic2026 03:04:11.845] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped

@@ -146,6 +146,7 @@
       "rotten_flesh": "2026-12-04 22:38:27 +0100",
       "cookie": "2026-12-07 20:50:10 +0100",
       "suspicious_stew": "2026-12-07 17:41:12 +0100",
+      "dried_kelp": "2026-12-10 19:15:52 +0100",
       "melon_slice": "2026-12-05 21:08:42 +0100",
       "cooked_chicken": "2026-12-05 00:47:07 +0100",
       "carrot": "2026-12-08 01:34:00 +0100"
@@ -1880,6 +1881,7 @@
       "orchard": "2026-12-06 17:53:12 +0100",
       "field": "2026-12-06 20:56:17 +0100",
       "overgrown_greens": "2026-12-04 23:04:39 +0100",
+      "moor": "2026-12-10 17:11:28 +0100",
       "mediterranean_forest": "2026-12-05 00:18:19 +0100",
       "coniferous_forest": "2026-12-06 19:54:22 +0100",
       "spider_nest": "2026-12-06 18:57:42 +0100",
@@ -13664,6 +13666,66 @@
   "doggytalents:recipes/decorations/demon_horns": {
     "criteria": {
       "has_leather_helmet": "2026-12-09 00:54:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:story/enchant_item": {
+    "criteria": {
+      "enchanted_item": "2026-12-10 16:48:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp": {
+    "criteria": {
+      "has_dried_kelp_block": "2026-12-10 19:25:08 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/spruce_cabinet": {
+    "criteria": {
+      "has_spruce_trapdoor": "2026-12-10 19:34:45 +0100"
+    },
+    "done": true
+  },
+  "create:copper_casing": {
+    "criteria": {
+      "0": "2026-12-10 20:21:32 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/portable_fluid_interface": {
+    "criteria": {
+      "has_item": "2026-12-10 20:21:35 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/spout": {
+    "criteria": {
+      "has_item": "2026-12-10 20:21:35 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/copper_door": {
+    "criteria": {
+      "has_item": "2026-12-10 20:21:35 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/item_drain": {
+    "criteria": {
+      "has_item": "2026-12-10 20:21:35 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/advanced_alchemy_upgrade": {
+    "criteria": {
+      "has_alchemy_upgrade": "2026-12-10 21:24:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:story/follow_ender_eye": {
+    "criteria": {
+      "in_stronghold": "2026-12-11 00:01:10 +0100"
     },
     "done": true
   },

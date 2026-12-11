@@ -2424,6 +2424,7 @@
       "minecraft:spider": "2026-12-05 00:05:16 +0100",
       "minecraft:creeper": "2026-12-06 23:38:28 +0100",
       "minecraft:phantom": "2026-12-05 21:14:59 +0100",
+      "minecraft:witch": "2026-12-10 22:44:31 +0100",
       "minecraft:piglin": "2026-12-08 23:59:29 +0100",
       "minecraft:enderman": "2026-12-09 14:53:29 +0100",
       "minecraft:zombie": "2026-12-04 23:46:19 +0100",
@@ -9224,33 +9225,21 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/stone_brick_stairs": {
+  "minecraft:husbandry/plant_seed": {
     "criteria": {
-      "has_stone_bricks": "2026-12-09 23:14:29 +0100"
+      "nether_wart": "2026-12-09 23:04:57 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/black_carpet": {
+  "supplementaries:recipes/sign_post_oak": {
     "criteria": {
-      "has_black_wool": "2026-12-10 01:19:00 +0100"
+      "has_oak_sign": "2026-12-09 23:08:21 +0100"
     },
     "done": true
   },
   "minecraft:recipes/tools/spyglass": {
     "criteria": {
       "has_amethyst_shard": "2026-12-09 23:13:25 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/gray_carpet": {
-    "criteria": {
-      "has_gray_wool": "2026-12-10 01:19:02 +0100"
-    },
-    "done": true
-  },
-  "doggytalents:recipes/decorations/flatcap": {
-    "criteria": {
-      "has_white_carpet": "2026-12-10 00:05:01 +0100"
     },
     "done": true
   },
@@ -9266,21 +9255,33 @@
     },
     "done": true
   },
-  "supplementaries:recipes/pedestal": {
+  "securitycraft:recipes/building_blocks/reinforced_tinted_glass": {
+    "criteria": {
+      "has_amethyst_shard": "2026-12-09 23:13:25 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/crystal_display": {
+    "criteria": {
+      "has_amethyst_shard": "2026-12-09 23:13:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/amethyst_block": {
+    "criteria": {
+      "has_amethyst_shard": "2026-12-09 23:13:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_stairs": {
     "criteria": {
       "has_stone_bricks": "2026-12-09 23:14:29 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/black_bed": {
+  "supplementaries:recipes/pedestal": {
     "criteria": {
-      "has_black_wool": "2026-12-10 01:19:00 +0100"
-    },
-    "done": true
-  },
-  "supplementaries:recipes/sign_post_oak": {
-    "criteria": {
-      "has_oak_sign": "2026-12-09 23:08:21 +0100"
+      "has_stone_bricks": "2026-12-09 23:14:29 +0100"
     },
     "done": true
   },
@@ -9296,39 +9297,15 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/gray_banner": {
-    "criteria": {
-      "has_gray_wool": "2026-12-10 01:19:02 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/grindstone": {
-    "criteria": {
-      "has_stone_slab": "2026-12-09 23:53:42 +0100"
-    },
-    "done": true
-  },
   "supplementaries:recipes/stone_tile": {
     "criteria": {
       "has_stone_bricks": "2026-12-09 23:14:29 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/gray_bed": {
-    "criteria": {
-      "has_gray_wool": "2026-12-10 01:19:02 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/stone_brick_wall": {
     "criteria": {
       "has_stone_bricks": "2026-12-09 23:14:29 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_tinted_glass": {
-    "criteria": {
-      "has_amethyst_shard": "2026-12-09 23:13:25 +0100"
     },
     "done": true
   },
@@ -9344,15 +9321,63 @@
     },
     "done": true
   },
-  "comforts:hammock_gray": {
-    "criteria": {
-      "has_gray_wool": "2026-12-10 01:19:02 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/chiseled_stone_bricks": {
     "criteria": {
       "has_tag": "2026-12-09 23:14:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stone_brick_wall_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-09 23:14:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_slab_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-09 23:14:29 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/stonecutting/stone_tile": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-09 23:14:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/paper": {
+    "criteria": {
+      "has_reeds": "2026-12-09 23:35:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/sugar_from_sugar_cane": {
+    "criteria": {
+      "has_sugar_cane": "2026-12-09 23:35:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/grindstone": {
+    "criteria": {
+      "has_stone_slab": "2026-12-09 23:53:42 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/flatcap": {
+    "criteria": {
+      "has_white_carpet": "2026-12-10 00:05:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/black_carpet": {
+    "criteria": {
+      "has_black_wool": "2026-12-10 01:19:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/black_bed": {
+    "criteria": {
+      "has_black_wool": "2026-12-10 01:19:00 +0100"
     },
     "done": true
   },
@@ -9368,21 +9393,33 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/paper": {
+  "comforts:hammock_black": {
     "criteria": {
-      "has_reeds": "2026-12-09 23:35:34 +0100"
+      "has_black_wool": "2026-12-10 01:19:00 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/stone_brick_wall_from_stone_bricks_stonecutting": {
+  "minecraft:recipes/decorations/gray_carpet": {
     "criteria": {
-      "has_stone_bricks": "2026-12-09 23:14:29 +0100"
+      "has_gray_wool": "2026-12-10 01:19:02 +0100"
     },
     "done": true
   },
-  "supplementaries:recipes/crystal_display": {
+  "minecraft:recipes/decorations/gray_banner": {
     "criteria": {
-      "has_amethyst_shard": "2026-12-09 23:13:25 +0100"
+      "has_gray_wool": "2026-12-10 01:19:02 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/gray_bed": {
+    "criteria": {
+      "has_gray_wool": "2026-12-10 01:19:02 +0100"
+    },
+    "done": true
+  },
+  "comforts:hammock_gray": {
+    "criteria": {
+      "has_gray_wool": "2026-12-10 01:19:02 +0100"
     },
     "done": true
   },
@@ -9392,39 +9429,303 @@
     },
     "done": true
   },
-  "comforts:hammock_black": {
+  "minecraft:recipes/redstone/acacia_button": {
     "criteria": {
-      "has_black_wool": "2026-12-10 01:19:00 +0100"
+      "has_planks": "2026-12-11 01:38:26 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/stone_brick_slab_from_stone_bricks_stonecutting": {
+  "supplementaries:recipes/decorations/sign_post_acacia": {
     "criteria": {
-      "has_stone_bricks": "2026-12-09 23:14:29 +0100"
+      "has_item": "2026-12-11 01:38:26 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/misc/sugar_from_sugar_cane": {
+  "refurbished_furniture:recipes/misc/constructing/acacia_table": {
     "criteria": {
-      "has_sugar_cane": "2026-12-09 23:35:34 +0100"
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/amethyst_block": {
+  "refurbished_furniture:recipes/misc/constructing/acacia_mail_box": {
     "criteria": {
-      "has_amethyst_shard": "2026-12-09 23:13:25 +0100"
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
     },
     "done": true
   },
-  "minecraft:husbandry/plant_seed": {
+  "simpleores:main/copper_ore": {
     "criteria": {
-      "nether_wart": "2026-12-09 23:04:57 +0100"
+      "got_copper_ore": "2026-12-11 01:18:45 +0100"
     },
     "done": true
   },
-  "supplementaries:recipes/stonecutting/stone_tile": {
+  "minecraft:recipes/building_blocks/acacia_stairs": {
     "criteria": {
-      "has_stone_bricks": "2026-12-09 23:14:29 +0100"
+      "has_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/acacia_cutting_board": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/acacia_chair": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_door": {
+    "criteria": {
+      "has_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/head_band_blank": {
+    "criteria": {
+      "has_paper": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/copper_block": {
+    "criteria": {
+      "has_the_recipe": "2026-12-11 01:18:45 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_blasting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-12-11 01:18:45 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_copper_block": {
+    "criteria": {
+      "has_raw_copper": "2026-12-11 01:18:45 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/birthday_hat_alt": {
+    "criteria": {
+      "has_paper": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/acacia_window": {
+    "criteria": {
+      "has_ingredient": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/acacia_sign": {
+    "criteria": {
+      "has_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/acacia_kitchen_drawer": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/candy": {
+    "criteria": {
+      "has_paper": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/acacia_kitchen_storage_cabinet": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_wood": {
+    "criteria": {
+      "has_log": "2026-12-11 01:38:00 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/item_shelf": {
+    "criteria": {
+      "minecraft:wooden_slabs": "2026-12-11 01:52:50 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/present": {
+    "criteria": {
+      "has_paper": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/food/super_treat": {
+    "criteria": {
+      "has_golden_apple": "2026-12-10 23:25:45 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/dog_gift_costume": {
+    "criteria": {
+      "has_paper": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/book": {
+    "criteria": {
+      "has_paper": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/acacia_drawer": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_slab": {
+    "criteria": {
+      "has_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/diamond_backpack": {
+    "criteria": {
+      "has_gold_backpack": "2026-12-10 22:53:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/composter": {
+    "criteria": {
+      "has_wood_slab": "2026-12-11 01:52:50 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/bamboo_spikes": {
+    "criteria": {
+      "minecraft:wooden_slabs": "2026-12-11 01:52:50 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/schematics/schematic_and_quill": {
+    "criteria": {
+      "has_item": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/schematics/empty_schematic": {
+    "criteria": {
+      "has_item": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "minecraft:story/enchant_item": {
+    "criteria": {
+      "enchanted_item": "2026-12-11 00:48:53 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/acacia_desk": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/trade": {
+    "criteria": {
+      "traded": "2026-12-11 02:09:18 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/sand_paper": {
+    "criteria": {
+      "has_item": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/sign_post_acacia": {
+    "criteria": {
+      "has_the_recipe": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/red_sand_paper": {
+    "criteria": {
+      "has_item": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot": {
+    "criteria": {
+      "has_the_recipe": "2026-12-11 01:18:45 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/acacia_kitchen_cabinetry": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/acacia_crate": {
+    "criteria": {
+      "has_acacia_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/acacia_fence": {
+    "criteria": {
+      "has_planks": "2026-12-11 01:38:26 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/misc/reinforced_lectern": {
+    "criteria": {
+      "has_bookshelf": "2026-12-10 23:25:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cartography_table": {
+    "criteria": {
+      "has_paper": "2026-12-10 23:23:06 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_planks": {
+    "criteria": {
+      "has_log": "2026-12-11 01:38:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_smelting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-12-11 01:18:45 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/mojang_banner_pattern": {
+    "criteria": {
+      "has_enchanted_golden_apple": "2026-12-10 22:52:15 +0100"
     },
     "done": true
   },

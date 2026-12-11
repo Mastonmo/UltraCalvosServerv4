@@ -1647,14 +1647,18 @@
   },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
+      "minecraft:pillager": "2026-12-10 23:42:23 +0100",
       "minecraft:skeleton": "2026-12-06 00:40:02 +0100",
+      "minecraft:vindicator": "2026-12-10 23:48:02 +0100",
       "minecraft:magma_cube": "2026-12-06 02:57:50 +0100",
       "minecraft:spider": "2026-12-06 00:43:05 +0100",
       "minecraft:creeper": "2026-12-06 00:38:41 +0100",
       "minecraft:phantom": "2026-12-06 22:23:13 +0100",
       "minecraft:zombified_piglin": "2026-12-06 02:41:29 +0100",
+      "minecraft:witch": "2026-12-10 22:03:03 +0100",
       "minecraft:piglin": "2026-12-06 02:33:01 +0100",
       "minecraft:silverfish": "2026-12-09 22:40:33 +0100",
+      "minecraft:enderman": "2026-12-10 23:39:32 +0100",
       "minecraft:zombie": "2026-12-06 00:25:01 +0100",
       "minecraft:drowned": "2026-12-06 23:05:34 +0100",
       "minecraft:zombie_villager": "2026-12-06 23:10:24 +0100"
@@ -11679,6 +11683,54 @@
   "farmersdelight:recipes/food/onion": {
     "criteria": {
       "has_onion_crate": "2026-12-09 23:29:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/voluntary_exile": {
+    "criteria": {
+      "voluntary_exile": "2026-12-10 23:42:23 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/advanced_jukebox_upgrade": {
+    "criteria": {
+      "has_jukebox_upgrade": "2026-12-10 22:03:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 23:52:03 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/spectral_arrow": {
+    "criteria": {
+      "has_glowstone_dust": "2026-12-10 23:56:56 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/iron_backpack_from_copper": {
+    "criteria": {
+      "has_copper_backpack": "2026-12-10 22:03:42 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/melon_slice_from_melon": {
+    "criteria": {
+      "has_melon": "2026-12-11 00:06:47 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glowstone": {
+    "criteria": {
+      "has_glowstone_dust": "2026-12-10 23:56:56 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_planks": {
+    "criteria": {
+      "has_log": "2026-12-10 23:52:03 +0100"
     },
     "done": true
   },

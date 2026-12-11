@@ -1447,6 +1447,7 @@
       "grassland": "2026-12-04 22:59:57 +0100",
       "prairie": "2026-12-05 00:12:53 +0100",
       "snowy_fir_clearing": "2026-12-06 16:49:15 +0100",
+      "snowy_coniferous_forest": "2026-12-10 20:23:24 +0100",
       "gravel_beach": "2026-12-04 23:56:40 +0100",
       "glowing_grotto": "2026-12-08 01:01:50 +0100",
       "undergrowth": "2026-12-06 01:54:50 +0100",
@@ -1956,6 +1957,7 @@
       "cooked_beef": "2026-12-04 23:00:25 +0100",
       "mutton": "2026-12-05 22:21:20 +0100",
       "bread": "2026-12-05 00:03:46 +0100",
+      "golden_apple": "2026-12-10 20:23:44 +0100",
       "cookie": "2026-12-05 00:00:22 +0100",
       "rotten_flesh": "2026-12-09 23:20:01 +0100",
       "golden_carrot": "2026-12-05 01:21:55 +0100",
@@ -2272,6 +2274,7 @@
       "minecraft:spider": "2026-12-04 23:30:19 +0100",
       "minecraft:piglin_brute": "2026-12-08 20:49:50 +0100",
       "minecraft:creeper": "2026-12-04 23:04:52 +0100",
+      "minecraft:wither": "2026-12-10 20:23:47 +0100",
       "minecraft:evoker": "2026-12-06 16:57:18 +0100",
       "minecraft:slime": "2026-12-06 23:53:20 +0100",
       "minecraft:phantom": "2026-12-07 23:00:22 +0100",
@@ -7512,6 +7515,7 @@
       "red_mushroom": "2026-12-05 02:38:15 +0100",
       "nether_wart": "2026-12-06 13:07:37 +0100",
       "wheat": "2026-12-05 22:07:28 +0100",
+      "pumpkin": "2026-12-10 18:08:31 +0100",
       "carrot": "2026-12-05 22:31:18 +0100"
     },
     "done": false
@@ -12262,6 +12266,7 @@
   "minecraft:husbandry/bred_all_animals": {
     "criteria": {
       "minecraft:turtle": "2026-12-09 14:09:07 +0100",
+      "minecraft:chicken": "2026-12-10 19:10:54 +0100",
       "minecraft:wolf": "2026-12-08 20:02:13 +0100",
       "minecraft:bee": "2026-12-07 18:54:49 +0100"
     },
@@ -13869,15 +13874,45 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/melon_popsicle": {
+    "criteria": {
+      "has_melon": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/melon": {
+    "criteria": {
+      "has_melon": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/melon_seeds": {
+    "criteria": {
+      "has_melon": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/glistering_melon_slice": {
+    "criteria": {
+      "has_melon": "2026-12-09 23:07:09 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:main/use_cutting_board": {
+    "criteria": {
+      "cutting_board": "2026-12-09 23:12:07 +0100"
+    },
+    "done": true
+  },
   "sophisticatedbackpacks:recipes/misc/advanced_feeding_upgrade": {
     "criteria": {
       "has_feeding_upgrade": "2026-12-09 23:14:58 +0100"
     },
     "done": true
   },
-  "farmersdelight:recipes/food/melon_popsicle": {
+  "securitycraft:recipes/decorations/display_case": {
     "criteria": {
-      "has_melon": "2026-12-09 23:07:09 +0100"
+      "has_item_frame": "2026-12-09 23:22:41 +0100"
     },
     "done": true
   },
@@ -13887,27 +13922,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/red_dye_from_rose_bush": {
-    "criteria": {
-      "has_rose_bush": "2026-12-09 23:29:17 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/light_blue_toilet": {
     "criteria": {
       "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
-    },
-    "done": true
-  },
-  "create:mechanical_crafter": {
-    "criteria": {
-      "0": "2026-12-09 23:51:00 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/decorations/display_case": {
-    "criteria": {
-      "has_item_frame": "2026-12-09 23:22:41 +0100"
     },
     "done": true
   },
@@ -13923,18 +13940,6 @@
     },
     "done": true
   },
-  "create:recipes/misc/crafting/schematics/schematicannon": {
-    "criteria": {
-      "has_item": "2026-12-09 23:29:37 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/slicing/red_dye_from_rose_bush": {
-    "criteria": {
-      "has_rose_bush": "2026-12-09 23:29:17 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/light_blue_bath": {
     "criteria": {
       "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
@@ -13944,12 +13949,6 @@
   "refurbished_furniture:recipes/decorations/light_blue_sofa_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-09 23:28:52 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/melon": {
-    "criteria": {
-      "has_melon": "2026-12-09 23:07:09 +0100"
     },
     "done": true
   },
@@ -13977,12 +13976,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/melon_seeds": {
-    "criteria": {
-      "has_melon": "2026-12-09 23:07:09 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/light_blue_kitchen_storage_cabinet": {
     "criteria": {
       "has_light_blue_dye": "2026-12-09 23:28:52 +0100"
@@ -13998,12 +13991,6 @@
   "refurbished_furniture:recipes/decorations/light_blue_kitchen_storage_cabinet_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-09 23:28:52 +0100"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/schematics/schematic_table": {
-    "criteria": {
-      "has_item": "2026-12-09 23:29:37 +0100"
     },
     "done": true
   },
@@ -14037,12 +14024,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/brewing/glistering_melon_slice": {
-    "criteria": {
-      "has_melon": "2026-12-09 23:07:09 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/dye_light_blue_wool": {
     "criteria": {
       "has_needed_dye": "2026-12-09 23:28:52 +0100"
@@ -14052,18 +14033,6 @@
   "minecraft:recipes/building_blocks/dye_light_blue_bed": {
     "criteria": {
       "has_needed_dye": "2026-12-09 23:28:52 +0100"
-    },
-    "done": true
-  },
-  "create:recipes/misc/crafting/kinetics/crafter_slot_cover": {
-    "criteria": {
-      "has_item": "2026-12-09 23:48:00 +0100"
-    },
-    "done": true
-  },
-  "farmersdelight:main/use_cutting_board": {
-    "criteria": {
-      "cutting_board": "2026-12-09 23:12:07 +0100"
     },
     "done": true
   },
@@ -14082,6 +14051,474 @@
   "refurbished_furniture:recipes/decorations/light_blue_kitchen_drawer_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-09 23:28:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_rose_bush": {
+    "criteria": {
+      "has_rose_bush": "2026-12-09 23:29:17 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/red_dye_from_rose_bush": {
+    "criteria": {
+      "has_rose_bush": "2026-12-09 23:29:17 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/schematics/schematicannon": {
+    "criteria": {
+      "has_item": "2026-12-09 23:29:37 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/schematics/schematic_table": {
+    "criteria": {
+      "has_item": "2026-12-09 23:29:37 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/crafter_slot_cover": {
+    "criteria": {
+      "has_item": "2026-12-09 23:48:00 +0100"
+    },
+    "done": true
+  },
+  "create:mechanical_crafter": {
+    "criteria": {
+      "0": "2026-12-09 23:51:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/raw_iron": {
+    "criteria": {
+      "has_raw_iron_block": "2026-12-10 14:26:47 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/appliances/filter_clear": {
+    "criteria": {
+      "has_item": "2026-12-10 14:39:40 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/sign_post_oak": {
+    "criteria": {
+      "has_oak_sign": "2026-12-10 14:47:38 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/oak_cabinet": {
+    "criteria": {
+      "has_oak_trapdoor": "2026-12-10 14:48:44 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall": {
+    "criteria": {
+      "has_sandstone": "2026-12-10 14:52:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone_slab_from_smooth_sandstone_stonecutting": {
+    "criteria": {
+      "has_smooth_sandstone": "2026-12-10 14:52:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone_slab": {
+    "criteria": {
+      "has_smooth_sandstone": "2026-12-10 14:52:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone_stairs_from_smooth_sandstone_stonecutting": {
+    "criteria": {
+      "has_smooth_sandstone": "2026-12-10 14:52:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone_stairs": {
+    "criteria": {
+      "has_smooth_sandstone": "2026-12-10 14:52:29 +0100"
+    },
+    "done": true
+  },
+  "create:crushing_wheel": {
+    "criteria": {
+      "0": "2026-12-10 16:23:46 +0100"
+    },
+    "done": true
+  },
+  "create:crusher_maxed_0000": {
+    "criteria": {
+      "0": "2026-12-10 16:26:38 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/advanced_void_upgrade": {
+    "criteria": {
+      "has_void_upgrade": "2026-12-10 16:47:41 +0100"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/stack_upgrade_tier_3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-10 17:01:57 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/misc/crystal_quartz_item": {
+    "criteria": {
+      "has_prismarine_crystals": "2026-12-10 17:09:18 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sea_lantern": {
+    "criteria": {
+      "has_prismarine_crystals": "2026-12-10 17:09:18 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/misc/raw_tin": {
+    "criteria": {
+      "has_item": "2026-12-10 17:52:40 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/building_blocks/raw_tin_block": {
+    "criteria": {
+      "has_item": "2026-12-10 17:52:40 +0100"
+    },
+    "done": true
+  },
+  "simpleores:main/tin_ore": {
+    "criteria": {
+      "got_tin_ore": "2026-12-10 17:52:40 +0100"
+    },
+    "done": true
+  },
+  "simpleores:recipes/misc/tin_ingot_from_smelting": {
+    "criteria": {
+      "tin_ingot_from_smelting": "2026-12-10 17:52:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/summon_iron_golem": {
+    "criteria": {
+      "summoned_golem": "2026-12-10 18:35:54 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/spruce_table": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_fence": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/spruce_window": {
+    "criteria": {
+      "has_ingredient": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_button": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/sign_post_spruce": {
+    "criteria": {
+      "has_the_recipe": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/spruce_mail_box": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/spruce_crate": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_sign": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/decorations/sign_post_spruce": {
+    "criteria": {
+      "has_item": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_slab": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/spruce_cutting_board": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_door": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/spruce_desk": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/spruce_chair": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/spruce_drawer": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-10 18:49:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/ride_a_boat_with_a_goat": {
+    "criteria": {
+      "ride_a_boat_with_a_goat": "2026-12-10 18:50:38 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/redwood_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 19:00:32 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/building_blocks/full_grass_stairs": {
+    "criteria": {
+      "has_block": "2026-12-10 19:37:13 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/full_grass_fence": {
+    "criteria": {
+      "has_block": "2026-12-10 19:37:13 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/full_grass_fence_gate": {
+    "criteria": {
+      "has_block": "2026-12-10 19:37:13 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/full_grass_slab": {
+    "criteria": {
+      "has_block": "2026-12-10 19:37:13 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/full_grass_trapdoor": {
+    "criteria": {
+      "has_block": "2026-12-10 19:37:13 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/redstone/full_grass_door": {
+    "criteria": {
+      "has_block": "2026-12-10 19:37:13 +0100"
+    },
+    "done": true
+  },
+  "dirtdeco:recipes/decorations/full_grass_block": {
+    "criteria": {
+      "has_block": "2026-12-10 19:37:13 +0100"
+    },
+    "done": true
+  },
+  "create:glass_pipe": {
+    "criteria": {
+      "0": "2026-12-10 19:50:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/spyglass_at_parrot": {
+    "criteria": {
+      "spyglass_at_parrot": "2026-12-10 19:51:36 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/summon_wither": {
+    "criteria": {
+      "summoned": "2026-12-10 20:22:50 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/tools/codebreaker": {
+    "criteria": {
+      "has_nether_star": "2026-12-10 20:23:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/beacon": {
+    "criteria": {
+      "has_nether_star": "2026-12-10 20:23:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/black_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2026-12-10 20:38:56 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond": {
+    "criteria": {
+      "has_diamond_block": "2026-12-10 20:39:13 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/create_full_beacon": {
+    "criteria": {
+      "beacon": "2026-12-10 20:43:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/create_beacon": {
+    "criteria": {
+      "beacon": "2026-12-10 20:43:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp": {
+    "criteria": {
+      "has_dried_kelp_block": "2026-12-10 21:21:01 +0100"
+    },
+    "done": true
+  },
+  "create:hose_pulley": {
+    "criteria": {
+      "0": "2026-12-10 21:27:30 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/misc/keypad_item": {
+    "criteria": {
+      "has_stone_button": "2026-12-11 00:06:02 +0100"
+    },
+    "done": true
+  },
+  "create:hose_pulley_lava": {
+    "criteria": {
+      "0": "2026-12-11 02:44:23 +0100"
+    },
+    "done": true
+  },
+  "create:speed_controller": {
+    "criteria": {
+      "0": "2026-12-11 02:52:55 +0100"
     },
     "done": true
   },

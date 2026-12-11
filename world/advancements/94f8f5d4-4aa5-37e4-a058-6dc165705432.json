@@ -23,6 +23,7 @@
       "minecraft:windswept_hills": "2026-12-07 16:12:30 +0100",
       "minecraft:bamboo_jungle": "2026-12-06 21:35:00 +0100",
       "minecraft:wooded_badlands": "2026-12-09 21:43:10 +0100",
+      "minecraft:savanna_plateau": "2026-12-10 21:39:13 +0100",
       "minecraft:beach": "2026-12-06 20:10:58 +0100",
       "minecraft:dark_forest": "2026-12-06 19:19:18 +0100",
       "minecraft:stony_peaks": "2026-12-07 19:35:57 +0100",
@@ -43,6 +44,7 @@
       "minecraft:frozen_ocean": "2026-12-08 01:28:12 +0100",
       "minecraft:desert": "2026-12-06 21:11:04 +0100",
       "minecraft:windswept_forest": "2026-12-08 01:08:43 +0100",
+      "minecraft:deep_frozen_ocean": "2026-12-10 19:28:29 +0100",
       "minecraft:jungle": "2026-12-06 21:20:58 +0100",
       "minecraft:ocean": "2026-12-06 20:39:58 +0100",
       "minecraft:old_growth_spruce_taiga": "2026-12-08 01:36:20 +0100",
@@ -50,6 +52,7 @@
       "minecraft:windswept_savanna": "2026-12-06 21:11:02 +0100",
       "minecraft:warm_ocean": "2026-12-06 21:12:52 +0100",
       "minecraft:deep_lukewarm_ocean": "2026-12-06 21:31:11 +0100",
+      "minecraft:flower_forest": "2026-12-10 19:37:07 +0100",
       "minecraft:old_growth_birch_forest": "2026-12-06 20:15:54 +0100",
       "minecraft:deep_dark": "2026-12-06 19:33:43 +0100",
       "minecraft:meadow": "2026-12-06 22:54:44 +0100",
@@ -88,6 +91,7 @@
       "field": "2026-12-06 22:53:11 +0100",
       "orchard": "2026-12-06 20:12:53 +0100",
       "overgrown_greens": "2026-12-06 23:38:20 +0100",
+      "moor": "2026-12-10 18:30:22 +0100",
       "mediterranean_forest": "2026-12-06 19:32:16 +0100",
       "bog": "2026-12-08 01:09:50 +0100",
       "coniferous_forest": "2026-12-06 19:53:26 +0100",
@@ -102,6 +106,7 @@
       "aspen_glade": "2026-12-06 19:49:13 +0100",
       "dune_beach": "2026-12-06 20:36:17 +0100",
       "seasonal_forest": "2026-12-06 20:10:26 +0100",
+      "volcano": "2026-12-10 18:59:56 +0100",
       "pasture": "2026-12-06 20:41:36 +0100",
       "rocky_rainforest": "2026-12-06 21:34:14 +0100",
       "volcanic_plains": "2026-12-06 21:35:39 +0100",
@@ -112,6 +117,7 @@
       "prairie": "2026-12-06 20:36:08 +0100",
       "snowy_coniferous_forest": "2026-12-06 22:57:37 +0100",
       "snowy_fir_clearing": "2026-12-08 01:20:16 +0100",
+      "tundra": "2026-12-10 19:26:30 +0100",
       "gravel_beach": "2026-12-07 16:14:46 +0100",
       "glowing_grotto": "2026-12-07 22:11:01 +0100",
       "undergrowth": "2026-12-07 21:36:30 +0100",
@@ -478,6 +484,7 @@
       "suspicious_stew": "2026-12-08 00:43:30 +0100",
       "cookie": "2026-12-09 22:14:45 +0100",
       "glow_berries": "2026-12-09 16:53:21 +0100",
+      "cooked_chicken": "2026-12-10 16:10:03 +0100",
       "cod": "2026-12-07 22:25:27 +0100",
       "rabbit_stew": "2026-12-09 21:49:57 +0100",
       "cooked_salmon": "2026-12-07 02:15:03 +0100",
@@ -3258,6 +3265,7 @@
       "minecraft:piglin": "2026-12-07 15:05:35 +0100",
       "minecraft:enderman": "2026-12-06 21:15:26 +0100",
       "minecraft:silverfish": "2026-12-07 02:04:19 +0100",
+      "minecraft:stray": "2026-12-10 22:09:27 +0100",
       "minecraft:vex": "2026-12-10 00:12:07 +0100",
       "minecraft:zombie": "2026-12-06 19:54:42 +0100",
       "minecraft:drowned": "2026-12-07 16:00:51 +0100",
@@ -5657,10 +5665,11 @@
     "criteria": {
       "minecraft:crimson_forest": "2026-12-06 23:11:45 +0100",
       "minecraft:nether_wastes": "2026-12-06 21:47:12 +0100",
+      "minecraft:soul_sand_valley": "2026-12-10 18:14:36 +0100",
       "minecraft:basalt_deltas": "2026-12-08 19:54:02 +0100",
       "minecraft:warped_forest": "2026-12-08 20:12:31 +0100"
     },
-    "done": false
+    "done": true
   },
   "create:recipes/building_blocks/cut_asurine_brick_wall_from_stone_types_asurine_stonecutting": {
     "criteria": {
@@ -7848,6 +7857,7 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
+      "onion": "2026-12-10 22:34:38 +0100",
       "wheat": "2026-12-07 14:32:53 +0100",
       "carrot": "2026-12-09 01:10:57 +0100"
     },
@@ -11905,21 +11915,9 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/food/grilled_salmon": {
+  "farmersdelight:main/eat_nourishing_food": {
     "criteria": {
-      "has_salmon": "2026-12-10 00:43:11 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
-    "criteria": {
-      "has_chicken": "2026-12-09 21:59:10 +0100"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/food/roast_chicken_block": {
-    "criteria": {
-      "has_cooked_chicken": "2026-12-10 00:38:30 +0100"
+      "nourishment": "2026-12-09 21:49:57 +0100"
     },
     "done": true
   },
@@ -11929,9 +11927,9 @@
     },
     "done": true
   },
-  "minecraft:husbandry/ride_a_boat_with_a_goat": {
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
     "criteria": {
-      "ride_a_boat_with_a_goat": "2026-12-10 00:46:31 +0100"
+      "has_chicken": "2026-12-09 21:59:10 +0100"
     },
     "done": true
   },
@@ -11941,15 +11939,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/cooked_salmon_from_campfire_cooking": {
+  "minecraft:recipes/food/cooked_chicken": {
     "criteria": {
-      "has_salmon": "2026-12-10 00:43:11 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/yellow_dye_from_sunflower": {
-    "criteria": {
-      "has_sunflower": "2026-12-10 00:39:04 +0100"
+      "has_chicken": "2026-12-09 21:59:10 +0100"
     },
     "done": true
   },
@@ -11959,15 +11951,63 @@
     },
     "done": true
   },
-  "minecraft:recipes/transportation/warped_fungus_on_a_stick": {
+  "minecraft:recipes/building_blocks/glowstone": {
     "criteria": {
-      "has_warped_fungus": "2026-12-10 00:58:23 +0100"
+      "has_glowstone_dust": "2026-12-09 22:47:15 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/food/cooked_chicken": {
+  "minecraft:adventure/sniper_duel": {
     "criteria": {
-      "has_chicken": "2026-12-09 21:59:10 +0100"
+      "killed_skeleton": "2026-12-09 22:58:40 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:adventure/globe": {
+    "criteria": {
+      "unlock": "2026-12-09 23:16:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/use_lodestone": {
+    "criteria": {
+      "use_lodestone": "2026-12-09 23:21:30 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/roast_chicken_block": {
+    "criteria": {
+      "has_cooked_chicken": "2026-12-10 00:38:30 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/chicken_sandwich": {
+    "criteria": {
+      "has_cooked_chicken": "2026-12-10 00:38:30 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_sunflower": {
+    "criteria": {
+      "has_sunflower": "2026-12-10 00:39:04 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/yellow_dye_from_sunflower": {
+    "criteria": {
+      "has_sunflower": "2026-12-10 00:39:04 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/grilled_salmon": {
+    "criteria": {
+      "has_salmon": "2026-12-10 00:43:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_salmon_from_campfire_cooking": {
+    "criteria": {
+      "has_salmon": "2026-12-10 00:43:11 +0100"
     },
     "done": true
   },
@@ -11983,45 +12023,321 @@
     },
     "done": true
   },
-  "minecraft:adventure/sniper_duel": {
+  "minecraft:husbandry/ride_a_boat_with_a_goat": {
     "criteria": {
-      "killed_skeleton": "2026-12-09 22:58:40 +0100"
+      "ride_a_boat_with_a_goat": "2026-12-10 00:46:31 +0100"
     },
     "done": true
   },
-  "farmersdelight:main/eat_nourishing_food": {
+  "minecraft:recipes/transportation/warped_fungus_on_a_stick": {
     "criteria": {
-      "nourishment": "2026-12-09 21:49:57 +0100"
+      "has_warped_fungus": "2026-12-10 00:58:23 +0100"
     },
     "done": true
   },
-  "refurbished_furniture:recipes/misc/slicing/yellow_dye_from_sunflower": {
+  "minecraft:recipes/building_blocks/smooth_basalt": {
     "criteria": {
-      "has_sunflower": "2026-12-10 00:39:04 +0100"
+      "has_basalt": "2026-12-10 18:18:36 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/glowstone": {
+  "minecraft:recipes/building_blocks/polished_basalt": {
     "criteria": {
-      "has_glowstone_dust": "2026-12-09 22:47:15 +0100"
+      "has_basalt": "2026-12-10 18:18:36 +0100"
     },
     "done": true
   },
-  "farmersdelight:recipes/food/chicken_sandwich": {
+  "minecraft:recipes/building_blocks/polished_basalt_from_basalt_stonecutting": {
     "criteria": {
-      "has_cooked_chicken": "2026-12-10 00:38:30 +0100"
+      "has_basalt": "2026-12-10 18:18:36 +0100"
     },
     "done": true
   },
-  "minecraft:nether/use_lodestone": {
+  "minecraft:nether/fast_travel": {
     "criteria": {
-      "use_lodestone": "2026-12-09 23:21:30 +0100"
+      "travelled": "2026-12-10 18:28:57 +0100"
     },
     "done": true
   },
-  "supplementaries:adventure/globe": {
+  "farmersdelight:recipes/decorations/spruce_cabinet": {
     "criteria": {
-      "unlock": "2026-12-09 23:16:38 +0100"
+      "has_spruce_trapdoor": "2026-12-10 20:07:21 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/head_band_blank": {
+    "criteria": {
+      "has_paper": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/birthday_hat_alt": {
+    "criteria": {
+      "has_paper": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/present": {
+    "criteria": {
+      "has_paper": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/dog_gift_costume": {
+    "criteria": {
+      "has_paper": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/book": {
+    "criteria": {
+      "has_paper": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/schematics/schematic_and_quill": {
+    "criteria": {
+      "has_item": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/schematics/empty_schematic": {
+    "criteria": {
+      "has_item": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/sand_paper": {
+    "criteria": {
+      "has_item": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/red_sand_paper": {
+    "criteria": {
+      "has_item": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cartography_table": {
+    "criteria": {
+      "has_paper": "2026-12-10 20:09:42 +0100"
+    },
+    "done": true
+  },
+  "takesapillage:bastille": {
+    "criteria": {
+      "in_bastille": "2026-12-10 22:14:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-10 22:57:23 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stripped_spruce_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 22:57:23 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/fodder": {
+    "criteria": {
+      "has_hay_block": "2026-12-10 23:10:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/wheat": {
+    "criteria": {
+      "has_hay_block": "2026-12-10 23:10:14 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_saw": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/rose_quartz_lamp": {
+    "criteria": {
+      "has_item": "2026-12-11 00:46:23 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/package_filter": {
+    "criteria": {
+      "has_item": "2026-12-11 00:46:23 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_press": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/appliances/chain_from_zinc": {
+    "criteria": {
+      "has_item": "2026-12-11 00:46:23 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/andesite_door": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/portable_storage_interface": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/weighted_ejector": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_plough": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_harvester": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/clutch": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/depot": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/copycat_panel_from_ingots_zinc_stonecutting": {
+    "criteria": {
+      "has_ingots_zinc": "2026-12-11 00:46:23 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/encased_chain_drive": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_drill": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/nozzle": {
+    "criteria": {
+      "has_item": "2026-12-11 01:08:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_piston": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "fdbosses:qliphoth_awakening/root": {
+    "criteria": {
+      "boss_find_item_crafted": "2026-12-11 00:40:36 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/redstone_link": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/desk_bell": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_roller": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_bearing": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/gantry_carriage": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/millstone": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/zinc_block_from_compacting": {
+    "criteria": {
+      "has_item": "2026-12-11 00:46:23 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/chain_conveyor": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/encased_chain_drive_from_zinc": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/copycat_step_from_ingots_zinc_stonecutting": {
+    "criteria": {
+      "has_ingots_zinc": "2026-12-11 00:46:23 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/andesite_alloy_from_zinc": {
+    "criteria": {
+      "has_item": "2026-12-11 00:46:23 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/zinc_nugget_from_decompacting": {
+    "criteria": {
+      "has_item": "2026-12-11 00:46:23 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/gearshift": {
+    "criteria": {
+      "has_item": "2026-12-11 01:07:41 +0100"
     },
     "done": true
   },

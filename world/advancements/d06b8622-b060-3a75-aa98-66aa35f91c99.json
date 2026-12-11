@@ -6318,6 +6318,7 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
+      "glow_berries": "2026-12-10 22:18:06 +0100",
       "tomato": "2026-12-08 19:24:06 +0100",
       "potato": "2026-12-06 18:26:52 +0100",
       "wheat": "2026-12-08 19:23:17 +0100",
@@ -11255,6 +11256,30 @@
   "sophisticatedbackpacks:recipes/misc/iron_backpack_from_copper": {
     "criteria": {
       "has_copper_backpack": "2026-12-09 01:06:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_poppy": {
+    "criteria": {
+      "has_poppy": "2026-12-10 22:29:16 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/red_dye_from_poppy": {
+    "criteria": {
+      "has_poppy": "2026-12-10 22:29:16 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/misc/white_dye_from_white_lavender": {
+    "criteria": {
+      "has_white_lavender": "2026-12-10 22:32:10 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/misc/pink_dye_from_pink_daffodil": {
+    "criteria": {
+      "has_pink_daffodil": "2026-12-10 22:28:44 +0100"
     },
     "done": true
   },

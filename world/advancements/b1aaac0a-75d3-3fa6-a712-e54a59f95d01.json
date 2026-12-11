@@ -1950,10 +1950,12 @@
   },
   "biomesoplenty:biomesoplenty/all_biomes": {
     "criteria": {
+      "muskeg": "2026-12-10 22:11:01 +0100",
       "woodland": "2026-12-05 01:19:37 +0100",
       "shrubland": "2026-12-06 18:03:33 +0100",
       "rocky_shrubland": "2026-12-06 18:28:12 +0100",
       "scrubland": "2026-12-05 01:21:25 +0100",
+      "erupting_inferno": "2026-12-10 20:54:01 +0100",
       "floodplain": "2026-12-05 01:18:00 +0100",
       "highland": "2026-12-06 18:02:27 +0100",
       "jacaranda_glade": "2026-12-06 18:21:53 +0100",
@@ -1984,6 +1986,7 @@
       "prairie": "2026-12-06 18:17:44 +0100",
       "snowy_coniferous_forest": "2026-12-06 19:56:01 +0100",
       "snowy_fir_clearing": "2026-12-06 19:54:39 +0100",
+      "tundra": "2026-12-10 21:58:44 +0100",
       "gravel_beach": "2026-12-06 19:25:25 +0100",
       "undergrowth": "2026-12-06 16:38:56 +0100",
       "rainforest": "2026-12-05 01:10:43 +0100",
@@ -8336,7 +8339,8 @@
   "minecraft:nether/explore_nether": {
     "criteria": {
       "minecraft:crimson_forest": "2026-12-06 01:02:50 +0100",
-      "minecraft:nether_wastes": "2026-12-06 01:00:51 +0100"
+      "minecraft:nether_wastes": "2026-12-06 01:00:51 +0100",
+      "minecraft:basalt_deltas": "2026-12-10 20:54:03 +0100"
     },
     "done": false
   },
@@ -14884,6 +14888,108 @@
   "minecraft:recipes/misc/eye_armor_trim_smithing_template": {
     "criteria": {
       "has_eye_armor_trim_smithing_template": "2026-12-08 19:48:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/snow": {
+    "criteria": {
+      "has_snowball": "2026-12-10 22:12:51 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/maple_door": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/maple_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 21:54:12 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/maple_slab": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/maple_sign": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/maple_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald_from_blasting_emerald_ore": {
+    "criteria": {
+      "has_emerald_ore": "2026-12-10 22:01:58 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/maple_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/maple_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/maple_button": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald_from_smelting_emerald_ore": {
+    "criteria": {
+      "has_emerald_ore": "2026-12-10 22:01:58 +0100"
+    },
+    "done": true
+  },
+  "artifacts:chest_slayer": {
+    "criteria": {
+      "kill_mimic": "2026-12-10 22:00:38 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/maple_fence": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/redstone/maple_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/maple_planks": {
+    "criteria": {
+      "has_logs": "2026-12-10 21:54:12 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/decorations/biomesoplenty/sign_post_maple": {
+    "criteria": {
+      "has_item": "2026-12-10 21:54:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/snow_block": {
+    "criteria": {
+      "has_snowball": "2026-12-10 22:12:51 +0100"
     },
     "done": true
   },

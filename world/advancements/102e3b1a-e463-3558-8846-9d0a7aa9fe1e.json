@@ -81,6 +81,7 @@
       "minecraft:cave_spider": "2026-12-06 20:11:26 +0100",
       "minecraft:enderman": "2026-12-05 02:46:36 +0100",
       "minecraft:silverfish": "2026-12-04 23:45:46 +0100",
+      "minecraft:stray": "2026-12-10 22:28:51 +0100",
       "minecraft:zombie": "2026-12-04 22:48:30 +0100",
       "minecraft:drowned": "2026-12-06 16:37:16 +0100",
       "minecraft:zombie_villager": "2026-12-05 00:09:15 +0100"
@@ -1888,6 +1889,7 @@
       "highland": "2026-12-04 23:34:45 +0100",
       "jacaranda_glade": "2026-12-05 23:26:17 +0100",
       "jade_cliffs": "2026-12-04 23:45:00 +0100",
+      "cold_desert": "2026-12-10 20:00:04 +0100",
       "old_growth_woodland": "2026-12-05 00:22:04 +0100",
       "maple_woods": "2026-12-05 02:18:01 +0100",
       "crystalline_chasm": "2026-12-07 20:06:40 +0100",
@@ -1912,6 +1914,8 @@
       "pumpkin_patch": "2026-12-05 02:21:53 +0100",
       "grassland": "2026-12-04 23:02:19 +0100",
       "prairie": "2026-12-05 00:40:33 +0100",
+      "snowy_coniferous_forest": "2026-12-10 20:05:59 +0100",
+      "snowy_fir_clearing": "2026-12-10 20:05:51 +0100",
       "glowing_grotto": "2026-12-06 22:49:35 +0100",
       "gravel_beach": "2026-12-08 01:59:14 +0100",
       "undergrowth": "2026-12-07 18:34:26 +0100",
@@ -13491,6 +13495,36 @@
   "farmersdelight:recipes/decorations/oak_cabinet": {
     "criteria": {
       "has_oak_trapdoor": "2026-12-10 01:10:28 +0100"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/ride_a_boat_with_a_goat": {
+    "criteria": {
+      "ride_a_boat_with_a_goat": "2026-12-10 19:38:03 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/spyglass_at_parrot": {
+    "criteria": {
+      "spyglass_at_parrot": "2026-12-10 19:51:44 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/fir_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 20:06:13 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/fir_planks": {
+    "criteria": {
+      "has_logs": "2026-12-10 20:06:13 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/black_dye": {
+    "criteria": {
+      "has_ink_sac": "2026-12-10 22:53:21 +0100"
     },
     "done": true
   },
