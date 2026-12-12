@@ -1,0 +1,277 @@
+
+#Species settings. Disabling a species stops new animals without removing saved ones.
+#Food choices are customized with the mod's item tags in a datapack.
+[species]
+
+	[species.capybara]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 4
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 2
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 3
+
+	[species.raccoon]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 3
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 1
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 2
+
+	[species.red_panda]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 2
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 1
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 2
+
+	[species.gundi]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 4
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 2
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 3
+
+	[species.brown_bear]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 1
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 1
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 2
+
+	[species.squirrel]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = false
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 3
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 1
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 2
+
+	[species.deer]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 2
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 2
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 3
+
+	[species.otter]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 1
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 1
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 2
+
+	[species.duck]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 3
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 2
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 4
+
+	[species.skunk]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 2
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 1
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 2
+
+	[species.penguin]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 2
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 2
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 4
+
+	[species.owl]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 2
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 1
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 2
+
+	[species.seal]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 3
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 2
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 3
+
+	[species.opossum]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 3
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 1
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 2
+
+	[species.pelican]
+		#Allow new animals, including spawn eggs, spawners and breeding.
+		#Existing animals remain in the world and can still be cared for.
+		enabled = true
+		#Allow natural and chunk-generation spawning; eggs and breeding stay available.
+		#Restart the world/server after changing spawn settings.
+		naturalSpawning = true
+		#Relative selection weight, not a percent. Zero disables natural spawning.
+		#Range: 0 ~ 1000
+		spawnWeight = 2
+		#Minimum attempted group size. Actual groups may be smaller due to terrain.
+		#Range: 1 ~ 8
+		minGroupSize = 2
+		#Maximum attempted group size; values below minGroupSize are clamped to it.
+		#Range: 1 ~ 8
+		maxGroupSize = 3
+
+[population]
+	#1.1 availability tuning: multiplies every positive per-species spawnWeight, without changing habitats, group sizes or vanilla caps.
+	#New setting defaults to 2.0 even when upgrading an existing config. Set 1.0 for previous weights; explicit disabled/zero species remain disabled.
+	#Restart the world/server after changing spawn settings.
+	#Range: 0.25 ~ 4.0
+	naturalSpawnWeightMultiplier = 2.0
+	#Limit new nearby Friendly Animals across all species and ages.
+	#Existing animals, naming, care, loading and transport remain available.
+	enabled = true
+	#Maximum existing nearby animals before a new admission is refused.
+	#Initial gameplay default, not a performance guarantee or a global world cap.
+	#Range: 1 ~ 1024
+	maxNearbyAnimals = 48
+	#Loaded-area counting radius in blocks; never loads chunks.
+	#Range: 1 ~ 64
+	radius = 32
+

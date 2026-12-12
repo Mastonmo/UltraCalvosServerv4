@@ -1,0 +1,9 @@
+#Blocks others from changing the mark status of blocks they did not mark
+#This does *NOT* stop players from simply breaking the block to remove the status.
+#Default: false
+lockToPlayer = false
+#A list of registry names for extra POI types to be added to checks. Format: modid:name
+#Examples: "morevillagers:oceanographer", "morevillagers:miner", "immersiveengineering:workbench", "immersiveengineering:craftingtable"
+#Each entry must be surrounded by double quotes
+extraPoiTypes = []
+
