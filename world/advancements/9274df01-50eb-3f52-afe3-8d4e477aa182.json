@@ -3995,6 +3995,7 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
+      "cabbage": "2026-12-12 00:03:00 +0100",
       "onion": "2026-12-07 01:26:32 +0100",
       "sweet_berries": "2026-12-09 23:17:18 +0100",
       "tomato": "2026-12-09 00:42:58 +0100",
@@ -11686,9 +11687,9 @@
     },
     "done": true
   },
-  "minecraft:adventure/voluntary_exile": {
+  "sophisticatedbackpacks:recipes/misc/iron_backpack_from_copper": {
     "criteria": {
-      "voluntary_exile": "2026-12-10 23:42:23 +0100"
+      "has_copper_backpack": "2026-12-10 22:03:42 +0100"
     },
     "done": true
   },
@@ -11698,7 +11699,19 @@
     },
     "done": true
   },
+  "minecraft:adventure/voluntary_exile": {
+    "criteria": {
+      "voluntary_exile": "2026-12-10 23:42:23 +0100"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/acacia_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 23:52:03 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_planks": {
     "criteria": {
       "has_log": "2026-12-10 23:52:03 +0100"
     },
@@ -11710,9 +11723,9 @@
     },
     "done": true
   },
-  "sophisticatedbackpacks:recipes/misc/iron_backpack_from_copper": {
+  "minecraft:recipes/building_blocks/glowstone": {
     "criteria": {
-      "has_copper_backpack": "2026-12-10 22:03:42 +0100"
+      "has_glowstone_dust": "2026-12-10 23:56:56 +0100"
     },
     "done": true
   },
@@ -11722,15 +11735,147 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/glowstone": {
+  "supplementaries:husbandry/soap": {
     "criteria": {
-      "has_glowstone_dust": "2026-12-10 23:56:56 +0100"
+      "stew": "2026-12-11 23:26:11 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/acacia_planks": {
+  "farmersdelight:recipes/cooking/cabbage_rolls": {
     "criteria": {
-      "has_log": "2026-12-10 23:52:03 +0100"
+      "has_any_ingredient": "2026-12-12 00:02:59 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/cabbage_crate": {
+    "criteria": {
+      "has_cabbage": "2026-12-12 00:02:59 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:main/get_rich_soil": {
+    "criteria": {
+      "get_rich_soil": "2026-12-12 00:03:09 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/gold_nugget_from_smelting_knife": {
+    "criteria": {
+      "has_golden_knife": "2026-12-12 00:03:50 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/gold_nugget_from_blasting_knife": {
+    "criteria": {
+      "has_golden_knife": "2026-12-12 00:03:50 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/hopper_minecart": {
+    "criteria": {
+      "has_minecart": "2026-12-12 00:31:45 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/rail": {
+    "criteria": {
+      "has_minecart": "2026-12-12 00:31:45 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/tnt_minecart": {
+    "criteria": {
+      "has_minecart": "2026-12-12 00:31:45 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/chest_minecart": {
+    "criteria": {
+      "has_minecart": "2026-12-12 00:31:45 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/dispenser_minecart": {
+    "criteria": {
+      "has_minecart": "2026-12-12 00:31:45 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/furnace_minecart": {
+    "criteria": {
+      "has_minecart": "2026-12-12 00:31:45 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/grilled_salmon": {
+    "criteria": {
+      "has_salmon": "2026-12-12 00:40:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_salmon_from_campfire_cooking": {
+    "criteria": {
+      "has_salmon": "2026-12-12 00:40:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_salmon": {
+    "criteria": {
+      "has_salmon": "2026-12-12 00:40:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_salmon_from_smoking": {
+    "criteria": {
+      "has_salmon": "2026-12-12 00:40:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/string_from_cobweb": {
+    "criteria": {
+      "has_cobweb": "2026-12-12 00:54:49 +0100"
+    },
+    "done": true
+  },
+  "artifacts:chest_slayer": {
+    "criteria": {
+      "kill_mimic": "2026-12-12 00:56:35 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/slicing/stick_from_dead_bush": {
+    "criteria": {
+      "has_dead_bush": "2026-12-12 01:17:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_cod_from_smoking": {
+    "criteria": {
+      "has_cod": "2026-12-12 01:33:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_cod_from_campfire_cooking": {
+    "criteria": {
+      "has_cod": "2026-12-12 01:33:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_cod": {
+    "criteria": {
+      "has_cod": "2026-12-12 01:33:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/glow_item_frame": {
+    "criteria": {
+      "has_glow_ink_sac": "2026-12-12 02:54:36 +0100"
+    },
+    "done": true
+  },
+  "fdbosses:qliphoth_awakening/chesed": {
+    "criteria": {
+      "killed_chesed": "2026-12-12 03:00:40 +0100"
     },
     "done": true
   },

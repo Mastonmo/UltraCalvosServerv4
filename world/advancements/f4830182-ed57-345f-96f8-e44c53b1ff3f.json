@@ -143,6 +143,7 @@
       "cooked_cod": "2026-12-09 00:58:02 +0100",
       "mutton": "2026-12-05 00:08:23 +0100",
       "bread": "2026-12-06 20:30:28 +0100",
+      "golden_apple": "2026-12-12 01:59:59 +0100",
       "rotten_flesh": "2026-12-04 22:38:27 +0100",
       "cookie": "2026-12-07 20:50:10 +0100",
       "suspicious_stew": "2026-12-07 17:41:12 +0100",
@@ -13726,6 +13727,30 @@
   "minecraft:story/follow_ender_eye": {
     "criteria": {
       "in_stronghold": "2026-12-11 00:01:10 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/totem_of_undying": {
+    "criteria": {
+      "used_totem": "2026-12-12 01:59:40 +0100"
+    },
+    "done": true
+  },
+  "fdbosses:qliphoth_awakening/root": {
+    "criteria": {
+      "boss_find_item_crafted": "2026-12-12 02:34:09 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/misc/purple_dye_from_violet": {
+    "criteria": {
+      "has_violet": "2026-12-12 02:34:09 +0100"
+    },
+    "done": true
+  },
+  "fdbosses:qliphoth_awakening/chesed": {
+    "criteria": {
+      "killed_chesed": "2026-12-12 03:00:40 +0100"
     },
     "done": true
   },

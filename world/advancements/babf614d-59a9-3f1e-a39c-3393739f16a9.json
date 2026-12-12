@@ -36,6 +36,7 @@
       "minecraft:old_growth_spruce_taiga": "2026-12-09 14:33:08 +0100",
       "minecraft:windswept_savanna": "2026-12-09 14:27:27 +0100",
       "minecraft:warm_ocean": "2026-12-09 13:53:18 +0100",
+      "minecraft:deep_lukewarm_ocean": "2026-12-11 16:53:10 +0100",
       "minecraft:flower_forest": "2026-12-07 21:49:37 +0100",
       "minecraft:old_growth_birch_forest": "2026-12-04 23:14:41 +0100",
       "minecraft:deep_dark": "2026-12-04 23:58:37 +0100",
@@ -73,6 +74,7 @@
     "criteria": {
       "cooked_porkchop": "2026-12-04 23:01:24 +0100",
       "cooked_beef": "2026-12-04 22:55:10 +0100",
+      "apple": "2026-12-11 17:20:29 +0100",
       "cooked_cod": "2026-12-04 23:38:05 +0100",
       "bread": "2026-12-04 23:30:11 +0100",
       "golden_apple": "2026-12-04 23:34:54 +0100",
@@ -1688,6 +1690,7 @@
       "bayou": "2026-12-09 14:21:18 +0100",
       "erupting_inferno": "2026-12-08 22:24:44 +0100",
       "floodplain": "2026-12-08 19:10:55 +0100",
+      "lush_savanna": "2026-12-11 17:11:08 +0100",
       "highland": "2026-12-04 23:31:59 +0100",
       "jacaranda_glade": "2026-12-06 21:18:54 +0100",
       "jade_cliffs": "2026-12-04 23:36:20 +0100",
@@ -10846,6 +10849,12 @@
   "minecraft:recipes/misc/green_dye": {
     "criteria": {
       "has_cactus": "2026-12-09 13:54:57 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/soap/map": {
+    "criteria": {
+      "has_filled_map": "2026-12-11 16:53:35 +0100"
     },
     "done": true
   },
