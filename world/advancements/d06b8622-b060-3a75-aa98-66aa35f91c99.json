@@ -1582,6 +1582,7 @@
       "redwood_forest": "2026-12-09 01:34:54 +0100",
       "dune_beach": "2026-12-06 19:03:36 +0100",
       "seasonal_forest": "2026-12-06 18:34:54 +0100",
+      "pasture": "2026-12-14 23:09:29 +0100",
       "volcanic_plains": "2026-12-13 21:32:24 +0100",
       "lavender_field": "2026-12-04 23:46:58 +0100",
       "fir_clearing": "2026-12-04 23:57:51 +0100",
@@ -11790,15 +11791,21 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/beetroot_soup": {
-    "criteria": {
-      "has_beetroot": "2026-12-13 21:28:42 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/misc/sentry_armor_trim_smithing_template": {
     "criteria": {
       "has_sentry_armor_trim_smithing_template": "2026-12-13 21:28:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/sentry_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-12-13 21:28:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/beetroot_soup": {
+    "criteria": {
+      "has_beetroot": "2026-12-13 21:28:42 +0100"
     },
     "done": true
   },
@@ -11814,6 +11821,12 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/cooking/beetroot_soup": {
+    "criteria": {
+      "has_beetroot": "2026-12-13 21:28:42 +0100"
+    },
+    "done": true
+  },
   "securitycraft:recipes/redstone/reinforced_sticky_piston": {
     "criteria": {
       "has_slime_ball": "2026-12-13 22:43:00 +0100"
@@ -11823,12 +11836,6 @@
   "minecraft:recipes/redstone/slime_block": {
     "criteria": {
       "has_slime_ball": "2026-12-13 22:43:00 +0100"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/beetroot_soup": {
-    "criteria": {
-      "has_beetroot": "2026-12-13 21:28:42 +0100"
     },
     "done": true
   },
@@ -11856,9 +11863,21 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/sentry_armor_trim_smithing_template_smithing_trim": {
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
     "criteria": {
-      "has_smithing_trim_template": "2026-12-13 21:28:25 +0100"
+      "has_chicken": "2026-12-14 23:09:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-12-14 23:09:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-12-14 23:09:29 +0100"
     },
     "done": true
   },

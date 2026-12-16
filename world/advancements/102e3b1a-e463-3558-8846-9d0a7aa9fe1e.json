@@ -14332,21 +14332,39 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/orange_lamp_from_dyeing": {
+  "minecraft:adventure/avoid_vibration": {
     "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
+      "avoid_vibration": "2026-12-13 15:22:53 +0100"
     },
     "done": true
   },
-  "refurbished_furniture:recipes/misc/constructing/pink_bath": {
+  "minecraft:recipes/decorations/cyan_glazed_terracotta": {
     "criteria": {
-      "has_pink_dye": "2026-12-13 20:47:38 +0100"
+      "has_cyan_terracotta": "2026-12-13 20:01:39 +0100"
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/pink_kitchen_storage_cabinet_from_dyeing": {
+  "paraglider:recipes/misc/cosmetic/goddess_statue": {
     "criteria": {
-      "has_dye": "2026-12-13 20:47:38 +0100"
+      "has_goddess_statue": "2026-12-13 20:07:28 +0100"
+    },
+    "done": true
+  },
+  "paraglider:recipes/misc/cosmetic/rito_goddess_statue": {
+    "criteria": {
+      "has_goddess_statue": "2026-12-13 20:07:28 +0100"
+    },
+    "done": true
+  },
+  "paraglider:recipes/misc/cosmetic/kakariko_goddess_statue": {
+    "criteria": {
+      "has_goddess_statue": "2026-12-13 20:07:28 +0100"
+    },
+    "done": true
+  },
+  "paraglider:recipes/misc/cosmetic/goron_goddess_statue": {
+    "criteria": {
+      "has_goddess_statue": "2026-12-13 20:07:28 +0100"
     },
     "done": true
   },
@@ -14356,63 +14374,15 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/orange_toilet": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/decorations/magenta_sofa_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-13 20:36:00 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/pink_candle": {
-    "criteria": {
-      "has_pink_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/decorations/magenta_grill_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/orange_kitchen_cabinetry_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/orange_cooler_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dye_pink_bed": {
-    "criteria": {
-      "has_needed_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/magenta_dye_from_purple_and_pink": {
-    "criteria": {
-      "has_pink_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/orange_stool_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "supplementaries:recipes/candle_holders/candle_holder_orange_dye": {
-    "criteria": {
-      "forge:dyes/orange": "2026-12-13 21:27:48 +0100"
     },
     "done": true
   },
@@ -14428,51 +14398,9 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/misc/constructing/pink_kitchen_cabinetry": {
-    "criteria": {
-      "has_pink_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/cyan_glazed_terracotta": {
-    "criteria": {
-      "has_cyan_terracotta": "2026-12-13 20:01:39 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/pink_stool_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/pink_sofa_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dye_orange_bed": {
-    "criteria": {
-      "has_needed_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/orange_bath": {
-    "criteria": {
-      "has_orange_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/magenta_kitchen_cabinetry": {
     "criteria": {
       "has_magenta_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "paraglider:recipes/misc/cosmetic/goddess_statue": {
-    "criteria": {
-      "has_goddess_statue": "2026-12-13 20:07:28 +0100"
     },
     "done": true
   },
@@ -14488,18 +14416,6 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/pink_toilet": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/lime_banner": {
-    "criteria": {
-      "has_lime_wool": "2026-12-13 20:50:37 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/decorations/magenta_cooler_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-13 20:36:00 +0100"
@@ -14512,45 +14428,9 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/pink_kitchen_sink_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/pink_kitchen_drawer_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/orange_kitchen_sink": {
-    "criteria": {
-      "has_orange_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/orange_kitchen_storage_cabinet": {
-    "criteria": {
-      "has_orange_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/orange_candle": {
-    "criteria": {
-      "has_orange_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/magenta_kitchen_sink": {
     "criteria": {
       "has_magenta_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/pink_toilet": {
-    "criteria": {
-      "has_pink_dye": "2026-12-13 20:47:38 +0100"
     },
     "done": true
   },
@@ -14572,27 +14452,129 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/dye_orange_carpet": {
-    "criteria": {
-      "has_needed_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/orange_grill_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
   "supplementaries:recipes/candle_holders/candle_holder_magenta_dye": {
     "criteria": {
       "forge:dyes/magenta": "2026-12-13 20:36:00 +0100"
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/orange_kitchen_drawer_from_dyeing": {
+  "refurbished_furniture:recipes/decorations/magenta_kitchen_storage_cabinet_from_dyeing": {
     "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
+      "has_dye": "2026-12-13 20:36:00 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/magenta_trampoline_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:36:00 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/magenta_kitchen_cabinetry_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:36:00 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/magenta_basin": {
+    "criteria": {
+      "has_magenta_dye": "2026-12-13 20:36:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_magenta_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-12-13 20:36:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_magenta_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-12-13 20:36:00 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/magenta_kitchen_drawer_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:36:00 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/magenta_kitchen_sink_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:36:00 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/pink_bath": {
+    "criteria": {
+      "has_pink_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/pink_kitchen_storage_cabinet_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_candle": {
+    "criteria": {
+      "has_pink_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_pink_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_purple_and_pink": {
+    "criteria": {
+      "has_pink_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/pink_kitchen_cabinetry": {
+    "criteria": {
+      "has_pink_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/pink_stool_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/pink_sofa_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/pink_toilet": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/pink_kitchen_sink_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/pink_kitchen_drawer_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/pink_toilet": {
+    "criteria": {
+      "has_pink_dye": "2026-12-13 20:47:38 +0100"
     },
     "done": true
   },
@@ -14605,24 +14587,6 @@
   "minecraft:recipes/building_blocks/dye_pink_wool": {
     "criteria": {
       "has_needed_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/orange_kitchen_drawer": {
-    "criteria": {
-      "has_orange_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/orange_sofa_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/orange_basin": {
-    "criteria": {
-      "has_orange_dye": "2026-12-13 21:27:48 +0100"
     },
     "done": true
   },
@@ -14644,33 +14608,9 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/magenta_kitchen_storage_cabinet_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/lime_bed": {
-    "criteria": {
-      "has_lime_wool": "2026-12-13 20:50:37 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/magenta_trampoline_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/decorations/pink_trampoline_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "paraglider:recipes/misc/cosmetic/rito_goddess_statue": {
-    "criteria": {
-      "has_goddess_statue": "2026-12-13 20:07:28 +0100"
     },
     "done": true
   },
@@ -14680,99 +14620,9 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/magenta_kitchen_cabinetry_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/magenta_basin": {
-    "criteria": {
-      "has_magenta_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/orange_kitchen_cabinetry": {
-    "criteria": {
-      "has_orange_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/lime_carpet": {
-    "criteria": {
-      "has_lime_wool": "2026-12-13 20:50:37 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/decorations/pink_grill_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-13 20:47:38 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dye_magenta_bed": {
-    "criteria": {
-      "has_needed_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dye_magenta_wool": {
-    "criteria": {
-      "has_needed_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/orange_trampoline_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/misc/constructing/orange_toilet": {
-    "criteria": {
-      "has_orange_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/magenta_kitchen_drawer_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
-  "paraglider:recipes/misc/cosmetic/kakariko_goddess_statue": {
-    "criteria": {
-      "has_goddess_statue": "2026-12-13 20:07:28 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/orange_kitchen_sink_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dye_orange_wool": {
-    "criteria": {
-      "has_needed_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "comforts:hammock_lime": {
-    "criteria": {
-      "has_lime_wool": "2026-12-13 20:50:37 +0100"
-    },
-    "done": true
-  },
-  "minecraft:adventure/avoid_vibration": {
-    "criteria": {
-      "avoid_vibration": "2026-12-13 15:22:53 +0100"
-    },
-    "done": true
-  },
-  "comforts:sleeping_bag_lime": {
-    "criteria": {
-      "has_lime_wool": "2026-12-13 20:50:37 +0100"
     },
     "done": true
   },
@@ -14788,24 +14638,6 @@
     },
     "done": true
   },
-  "refurbished_furniture:recipes/decorations/orange_kitchen_storage_cabinet_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 21:27:48 +0100"
-    },
-    "done": true
-  },
-  "paraglider:recipes/misc/cosmetic/goron_goddess_statue": {
-    "criteria": {
-      "has_goddess_statue": "2026-12-13 20:07:28 +0100"
-    },
-    "done": true
-  },
-  "refurbished_furniture:recipes/decorations/magenta_kitchen_sink_from_dyeing": {
-    "criteria": {
-      "has_dye": "2026-12-13 20:36:00 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/pink_kitchen_drawer": {
     "criteria": {
       "has_pink_dye": "2026-12-13 20:47:38 +0100"
@@ -14815,6 +14647,396 @@
   "refurbished_furniture:recipes/decorations/pink_lamp_from_dyeing": {
     "criteria": {
       "has_dye": "2026-12-13 20:47:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lime_banner": {
+    "criteria": {
+      "has_lime_wool": "2026-12-13 20:50:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lime_bed": {
+    "criteria": {
+      "has_lime_wool": "2026-12-13 20:50:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lime_carpet": {
+    "criteria": {
+      "has_lime_wool": "2026-12-13 20:50:37 +0100"
+    },
+    "done": true
+  },
+  "comforts:hammock_lime": {
+    "criteria": {
+      "has_lime_wool": "2026-12-13 20:50:37 +0100"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_lime": {
+    "criteria": {
+      "has_lime_wool": "2026-12-13 20:50:37 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_lamp_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_toilet": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_kitchen_cabinetry_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_cooler_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_stool_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/candle_holders/candle_holder_orange_dye": {
+    "criteria": {
+      "forge:dyes/orange": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_orange_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/orange_bath": {
+    "criteria": {
+      "has_orange_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/orange_kitchen_sink": {
+    "criteria": {
+      "has_orange_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/orange_kitchen_storage_cabinet": {
+    "criteria": {
+      "has_orange_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_candle": {
+    "criteria": {
+      "has_orange_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_orange_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_grill_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_kitchen_drawer_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/orange_kitchen_drawer": {
+    "criteria": {
+      "has_orange_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_sofa_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/orange_basin": {
+    "criteria": {
+      "has_orange_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/orange_kitchen_cabinetry": {
+    "criteria": {
+      "has_orange_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_trampoline_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/orange_toilet": {
+    "criteria": {
+      "has_orange_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_kitchen_sink_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_orange_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/decorations/orange_kitchen_storage_cabinet_from_dyeing": {
+    "criteria": {
+      "has_dye": "2026-12-13 21:27:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/allay_deliver_cake_to_note_block": {
+    "criteria": {
+      "allay_deliver_cake_to_note_block": "2026-12-14 23:35:49 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_brick_wall_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/deepslate_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_deepslate_wall_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/deepslate_pillar_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_deepslate_brick_slab_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_stairs_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_deepslate_bricks_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_deepslate_brick_stairs_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_deepslate_brick_wall_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/deepslate_stepping_stones": {
+    "criteria": {
+      "has_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_slab_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_wall_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_deepslate_stairs_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_brick_stairs_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/deepslate_lamp": {
+    "criteria": {
+      "has_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_brick_slab_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_deepslate_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_deepslate_slab_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_bricks_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/layered_deepslate_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-14 23:45:19 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_diorite_wall": {
+    "criteria": {
+      "has_polished_cut_diorite": "2026-12-15 23:20:06 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_diorite_stairs": {
+    "criteria": {
+      "has_polished_cut_diorite": "2026-12-15 23:20:06 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_diorite_slab": {
+    "criteria": {
+      "has_polished_cut_diorite": "2026-12-15 23:20:06 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_diorite_brick_wall": {
+    "criteria": {
+      "has_cut_diorite_bricks": "2026-12-15 23:20:10 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_diorite_brick_stairs": {
+    "criteria": {
+      "has_cut_diorite_bricks": "2026-12-15 23:20:10 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_diorite_brick_slab": {
+    "criteria": {
+      "has_cut_diorite_bricks": "2026-12-15 23:20:10 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_brick_stairs": {
+    "criteria": {
+      "has_cut_limestone_bricks": "2026-12-15 23:24:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_brick_wall": {
+    "criteria": {
+      "has_cut_limestone_bricks": "2026-12-15 23:24:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_brick_slab": {
+    "criteria": {
+      "has_cut_limestone_bricks": "2026-12-15 23:24:41 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_slab": {
+    "criteria": {
+      "has_cut_limestone": "2026-12-15 23:25:29 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_wall": {
+    "criteria": {
+      "has_cut_limestone": "2026-12-15 23:25:29 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_limestone_stairs": {
+    "criteria": {
+      "has_cut_limestone": "2026-12-15 23:25:29 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_brick_wall": {
+    "criteria": {
+      "has_cut_calcite_bricks": "2026-12-15 23:32:05 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_brick_stairs": {
+    "criteria": {
+      "has_cut_calcite_bricks": "2026-12-15 23:32:05 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_brick_slab": {
+    "criteria": {
+      "has_cut_calcite_bricks": "2026-12-15 23:32:05 +0100"
     },
     "done": true
   },

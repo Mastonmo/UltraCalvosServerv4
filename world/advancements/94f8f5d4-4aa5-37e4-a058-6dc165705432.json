@@ -56,6 +56,7 @@
       "minecraft:warm_ocean": "2026-12-06 21:12:52 +0100",
       "minecraft:deep_lukewarm_ocean": "2026-12-06 21:31:11 +0100",
       "minecraft:flower_forest": "2026-12-10 19:37:07 +0100",
+      "minecraft:frozen_peaks": "2026-12-15 22:03:49 +0100",
       "minecraft:old_growth_birch_forest": "2026-12-06 20:15:54 +0100",
       "minecraft:deep_dark": "2026-12-06 19:33:43 +0100",
       "minecraft:meadow": "2026-12-06 22:54:44 +0100",
@@ -13157,6 +13158,72 @@
     },
     "done": true
   },
+  "securitycraft:recipes/building_blocks/reinforced_cracked_deepslate_bricks": {
+    "criteria": {
+      "has_item": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_tile_wall_from_reinforced_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_slab_from_reinforced_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_slab": {
+    "criteria": {
+      "has_block": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_tile_stairs_from_reinforced_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_stairs": {
+    "criteria": {
+      "has_block": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_tiles_from_reinforced_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_stairs_from_reinforced_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_tile_slab_from_reinforced_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_wall_from_reinforced_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/decorations/reinforced_deepslate_brick_wall": {
+    "criteria": {
+      "has_block": "2026-12-13 16:56:52 +0100"
+    },
+    "done": true
+  },
   "refurbished_furniture:recipes/misc/constructing/lime_toilet": {
     "criteria": {
       "has_toilets": "2026-12-13 17:04:59 +0100"
@@ -13172,12 +13239,6 @@
   "refurbished_furniture:recipes/misc/constructing/red_toilet": {
     "criteria": {
       "has_toilets": "2026-12-13 17:04:59 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_cracked_deepslate_bricks": {
-    "criteria": {
-      "has_item": "2026-12-13 16:56:52 +0100"
     },
     "done": true
   },
@@ -13217,27 +13278,9 @@
     },
     "done": true
   },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_tile_wall_from_reinforced_deepslate_bricks_stonecutting": {
-    "criteria": {
-      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_slab_from_reinforced_deepslate_bricks_stonecutting": {
-    "criteria": {
-      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/black_toilet": {
     "criteria": {
       "has_toilets": "2026-12-13 17:04:59 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/redstone/reinforced_oak_button": {
-    "criteria": {
-      "has_block": "2026-12-13 17:11:37 +0100"
     },
     "done": true
   },
@@ -13250,24 +13293,6 @@
   "refurbished_furniture:recipes/decorations/cyan_toilet": {
     "criteria": {
       "has_ceiling_fan": "2026-12-13 17:04:59 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_slab": {
-    "criteria": {
-      "has_block": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_tile_stairs_from_reinforced_deepslate_bricks_stonecutting": {
-    "criteria": {
-      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_stairs": {
-    "criteria": {
-      "has_block": "2026-12-13 16:56:52 +0100"
     },
     "done": true
   },
@@ -13313,45 +13338,15 @@
     },
     "done": true
   },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_tiles_from_reinforced_deepslate_bricks_stonecutting": {
-    "criteria": {
-      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/pink_toilet": {
     "criteria": {
       "has_toilets": "2026-12-13 17:04:59 +0100"
     },
     "done": true
   },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_stairs_from_reinforced_deepslate_bricks_stonecutting": {
-    "criteria": {
-      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_tile_slab_from_reinforced_deepslate_bricks_stonecutting": {
-    "criteria": {
-      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/gray_toilet": {
     "criteria": {
       "has_toilets": "2026-12-13 17:04:59 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_oak_slab": {
-    "criteria": {
-      "has_block": "2026-12-13 17:11:37 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/building_blocks/reinforced_oak_stairs": {
-    "criteria": {
-      "has_block": "2026-12-13 17:11:37 +0100"
     },
     "done": true
   },
@@ -13373,12 +13368,6 @@
     },
     "done": true
   },
-  "securitycraft:recipes/building_blocks/reinforced_deepslate_brick_wall_from_reinforced_deepslate_bricks_stonecutting": {
-    "criteria": {
-      "has_reinforced_deepslate_bricks": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/decorations/light_gray_toilet": {
     "criteria": {
       "has_ceiling_fan": "2026-12-13 17:04:59 +0100"
@@ -13391,21 +13380,9 @@
     },
     "done": true
   },
-  "securitycraft:recipes/decorations/reinforced_deepslate_brick_wall": {
-    "criteria": {
-      "has_block": "2026-12-13 16:56:52 +0100"
-    },
-    "done": true
-  },
   "refurbished_furniture:recipes/misc/constructing/orange_toilet": {
     "criteria": {
       "has_toilets": "2026-12-13 17:04:59 +0100"
-    },
-    "done": true
-  },
-  "securitycraft:recipes/redstone/reinforced_oak_pressure_plate": {
-    "criteria": {
-      "has_block": "2026-12-13 17:11:37 +0100"
     },
     "done": true
   },
@@ -13436,6 +13413,222 @@
   "refurbished_furniture:recipes/decorations/yellow_toilet": {
     "criteria": {
       "has_ceiling_fan": "2026-12-13 17:04:59 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/redstone/reinforced_oak_button": {
+    "criteria": {
+      "has_block": "2026-12-13 17:11:37 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_oak_slab": {
+    "criteria": {
+      "has_block": "2026-12-13 17:11:37 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/building_blocks/reinforced_oak_stairs": {
+    "criteria": {
+      "has_block": "2026-12-13 17:11:37 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/redstone/reinforced_oak_pressure_plate": {
+    "criteria": {
+      "has_block": "2026-12-13 17:11:37 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/combat/crafting/appliances/netherite_backtank_from_netherite": {
+    "criteria": {
+      "has_item": "2026-12-14 15:52:24 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/combat/crafting/appliances/netherite_diving_helmet_from_netherite": {
+    "criteria": {
+      "has_item": "2026-12-14 15:52:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/netherite_armor": {
+    "criteria": {
+      "netherite_armor": "2026-12-14 15:53:24 +0100"
+    },
+    "done": true
+  },
+  "create:recipes/combat/crafting/appliances/netherite_diving_boots_from_netherite": {
+    "criteria": {
+      "has_item": "2026-12-14 15:53:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/obtain_netherite_hoe": {
+    "criteria": {
+      "netherite_hoe": "2026-12-14 15:56:07 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/honey_bottle": {
+    "criteria": {
+      "has_honey_block": "2026-12-15 21:34:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/allay_deliver_item_to_player": {
+    "criteria": {
+      "allay_deliver_item_to_player": "2026-12-15 21:38:31 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_cluster": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_slab": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_bricks": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/brimstone_brick_stairs_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "doggytalents:recipes/decorations/flatcap": {
+    "criteria": {
+      "has_white_carpet": "2026-12-15 22:39:39 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_stairs": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/black_dye": {
+    "criteria": {
+      "has_ink_sac": "2026-12-16 00:40:29 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_bud_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_quartz_block_from_quartz_block_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/brimstone_brick_slab_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_slab_from_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "refurbished_furniture:recipes/misc/constructing/plate": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_fumarole": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_brick_wall_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/chiseled_brimstone_bricks_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_pillar_from_quartz_block_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_pillar": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_stairs_from_quartz_block_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_bud": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/decorations/brimstone_cluster_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_quartz": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_quartz_block": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_bricks_from_quartz_block_stonecutting": {
+    "criteria": {
+      "has_quartz_block": "2026-12-15 23:27:24 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/brimstone_bricks_from_brimstone_stonecutting": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
+    },
+    "done": true
+  },
+  "biomesoplenty:recipes/building_blocks/brimstone_bricks": {
+    "criteria": {
+      "has_brimstone": "2026-12-15 23:53:37 +0100"
     },
     "done": true
   },
